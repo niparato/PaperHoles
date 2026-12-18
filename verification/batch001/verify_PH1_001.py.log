@@ -1,0 +1,134 @@
+{
+  "transition_table_qualification": "Independent exact check for PH1_001.\n\nThe user record omitted its transition table. The table below is an explicit\ncompletion, chosen independently, reproducing all displayed Q and policy values.\nIt is not a claim to have recovered the omitted original file.\n",
+  "P": [
+    [
+      "3/4",
+      "1/8",
+      "1/8"
+    ],
+    [
+      "3/4",
+      "1/8",
+      "1/8"
+    ],
+    [
+      "1/8",
+      "3/4",
+      "1/8"
+    ],
+    [
+      "1/8",
+      "3/4",
+      "1/8"
+    ],
+    [
+      "3/8",
+      "3/8",
+      "1/4"
+    ],
+    [
+      "1/8",
+      "1/8",
+      "3/4"
+    ]
+  ],
+  "R": [
+    "4",
+    "0",
+    "0",
+    "4",
+    "0",
+    "1"
+  ],
+  "gamma": "1/2",
+  "rho": [
+    "1/6",
+    "1/6",
+    "1/6",
+    "1/6",
+    "1/6",
+    "1/6"
+  ],
+  "eta": "1/10000",
+  "optimal_policy_1_based": [
+    1,
+    2,
+    1
+  ],
+  "optimal_J": "272/45",
+  "optimal_Q": [
+    "112/15",
+    "52/15",
+    "52/15",
+    "112/15",
+    "16/5",
+    "47/15"
+  ],
+  "LP_Q": [
+    "2205/319",
+    "929/319",
+    "941/319",
+    "2217/319",
+    "63/29",
+    "75/29"
+  ],
+  "LP_objective": "355/87",
+  "sup_Q_gap": "149/145",
+  "barrier_to_LP_bound": "9/1250",
+  "Theorem1_error_lower": "36989/36250",
+  "Theorem1_claim_upper": "9/1250",
+  "LP_greedy_policy_1_based": [
+    1,
+    2,
+    2
+  ],
+  "LP_greedy_J": "6",
+  "minimum_greedy_gap": "12/29",
+  "Theorem2_2_actual_gap": "2/45",
+  "Theorem2_2_claim_upper": "27/1250",
+  "Theorem2_1_gap_lower": "2563/1305",
+  "Theorem2_3_gap_lower": "167/87",
+  "Theorem2_1_3_claim_upper": "3/2500",
+  "numerical": {
+    "barrier_Q": [
+      6.91274293922327,
+      2.9128766354611906,
+      2.9505568195847944,
+      6.950285625688031,
+      2.1731631526398525,
+      2.586739502485285
+    ],
+    "dual_policy": [
+      [
+        0.6118774256583518,
+        0.3881225743416483
+      ],
+      [
+        0.299519287345577,
+        0.700480712654423
+      ],
+      [
+        0.35807417320079593,
+        0.6419258267992041
+      ]
+    ],
+    "dual_J": 4.079860779184307,
+    "primal_error": 1.0268368473601477,
+    "distance_to_LP": 0.0007493595364040928,
+    "dual_constraint_residual": 1.256855730602524e-12,
+    "dual_objective": 4.079860779189451
+  },
+  "two_state_closed_form": {
+    "P": "Every transition row is (1/2,1/2)",
+    "R": "(4,0;0,4)",
+    "rho": "Uniform 1/4",
+    "Qstar": "(8,4;4,8)",
+    "Qhat": "(6,2;2,6)",
+    "Qtilde": "Qhat + 8 eta times the all-ones vector",
+    "Theorem1_actual_error_eta_1e4": "2499/1250",
+    "Theorem1_claim_upper_eta_1e4": "2/625",
+    "dual_policy": "Uniform",
+    "Jstar": "8",
+    "Jdual": "4"
+  }
+}

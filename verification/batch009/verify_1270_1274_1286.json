@@ -1,0 +1,74 @@
+{
+  "PH2_1270": {
+    "FG": 1,
+    "GH": 6,
+    "GG": 6,
+    "FH": 3,
+    "triangle_left": 9,
+    "triangle_right": 7
+  },
+  "PH2_1286": {
+    "expected_size": "100/3",
+    "variance": "2/9",
+    "rhs": 1.4311729084242097,
+    "repaired_example": {
+      "weight": 0.9999991684719722,
+      "lhs": 6.999988358607611,
+      "rhs": 3.2422024491232655
+    }
+  },
+  "PH2_1274": {
+    "fixed_constants": {
+      "beta": 23.965858188431927,
+      "C1": 1.7334325226842533,
+      "gamma": 21.639596568420572,
+      "epsilon_min": 0.9481445276267975
+    },
+    "fixed": {
+      "runs": 200,
+      "included": 0,
+      "coverage": 0.0,
+      "all_pointwise_CIs_valid": 200,
+      "mean_CI": [
+        2.4852546314087642,
+        2.5148982906565602
+      ],
+      "minimum_lower": 2.4782566560633987,
+      "mean_alpha": 3.00384217687738,
+      "counts_min": [
+        1,
+        999
+      ],
+      "counts_max": [
+        1,
+        999
+      ]
+    },
+    "conditional_bayes": {
+      "runs": 400,
+      "included": 274,
+      "coverage": 0.685,
+      "all_pointwise_CIs_valid": 400,
+      "mean_CI": [
+        0.24009159567404542,
+        0.2568685879378114
+      ],
+      "minimum_lower": -0.25815274623416534,
+      "mean_alpha": 0.3592944435641513,
+      "counts_min": [
+        1,
+        1
+      ],
+      "counts_max": [
+        3999,
+        3999
+      ]
+    },
+    "bayes_constants": {
+      "beta": 29.95732273553991,
+      "gamma": 16.3533511530942,
+      "epsilon_min": 0.4607638037842368
+    },
+    "caveat": "Finite-horizon failures do not refute a literal existential epsilon_f statement. Conditioning on Assumption 2 is separately material. Classified proof gap."
+  }
+}

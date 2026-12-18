@@ -1,0 +1,145 @@
+{
+  "PH1_014_deterministic": {
+    "gamma": "9/10",
+    "prob_stay_at_1": "1",
+    "M": [
+      "0",
+      "1",
+      "0",
+      "1/10",
+      "1"
+    ],
+    "M4_actions": [
+      "1",
+      "29/100"
+    ],
+    "V": [
+      "0",
+      "0",
+      "0",
+      "-1/10",
+      "-19/50"
+    ],
+    "Q4": [
+      "-1",
+      "-19/50"
+    ],
+    "A4_all_successors": true
+  },
+  "PH1_014_full_support": {
+    "gamma": "9/10",
+    "prob_stay_at_1": "9/10",
+    "M": [
+      "0",
+      "9/19",
+      "0",
+      "1/10",
+      "1551/3800"
+    ],
+    "M4_actions": [
+      "10/19",
+      "29/100"
+    ],
+    "V": [
+      "0",
+      "0",
+      "0",
+      "-1/10",
+      "-19/50"
+    ],
+    "Q4": [
+      "-10/19",
+      "-19/50"
+    ],
+    "A4_all_successors": true
+  },
+  "PH1_023": {
+    "proportional_objective": "5",
+    "positive_competitor_objective": "11/2",
+    "KKT_7b_proportional": [
+      "1/2",
+      "1"
+    ],
+    "global_supremum": 6
+  },
+  "PH1_067": {
+    "witness": [
+      0,
+      1,
+      2,
+      6,
+      3,
+      4,
+      5
+    ],
+    "G": false,
+    "Gr": true,
+    "phi_original_semantics": false,
+    "equivalence_premise_counterexample": [
+      0,
+      1,
+      0,
+      4,
+      5
+    ],
+    "on_that_path_phi": true,
+    "on_that_path_G": false,
+    "restricted_MDP_complete_paths": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        6,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        1,
+        4,
+        5
+      ],
+      [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        0,
+        2,
+        4,
+        5
+      ],
+      [
+        0,
+        2,
+        6,
+        3,
+        4,
+        5
+      ]
+    ],
+    "restricted_MDP_prefix_count": 24,
+    "restricted_MDP_equivalence_phi_G": true,
+    "restricted_MDP_equivalence_phi_r_Gr": true,
+    "phi_r_witness": true
+  }
+}

@@ -1,0 +1,38 @@
+None = no failure at or before the specified limit.
+r=3/2  limit=30  fixed=8  adaptive=8  pairs=8
+  BFS: LLHHLHLH  family: LLHHLHLH
+  B MMS (integer scale): 0 2 3 5 6 7 8 10
+  surviving histories:   2 2 2 2 2 2 2 0
+r=5/2  limit=30  fixed=8  adaptive=8  pairs=8
+  BFS: LLLLHHLH  family: LLLLHHLH
+  B MMS (integer scale): 0 2 2 4 6 9 10 12
+  surviving histories:   2 2 4 4 4 4 4 0
+r=7/2  limit=30  fixed=10  adaptive=10  pairs=10
+  BFS: LLLLLLHHLH  family: LLLLLLHHLH
+  B MMS (integer scale): 0 2 2 4 4 6 9 13 14 17
+  surviving histories:   2 2 4 4 8 8 8 8 8 0
+r=9/2  limit=30  fixed=12  adaptive=12  pairs=12
+  BFS: LLLLLLLLHHLH  family: LLLLLLLLHHLH
+  B MMS (integer scale): 0 2 2 4 4 6 6 8 12 17 18 22
+  surviving histories:   2 2 4 4 8 8 16 16 16 16 16 0
+r=11/2  limit=30  fixed=14  adaptive=14  pairs=14
+  BFS: LLLLLLLLLLHHLH  family: LLLLLLLLLLHHLH
+  B MMS (integer scale): 0 2 2 4 4 6 6 8 8 10 15 21 22 27
+  surviving histories:   2 2 4 4 8 8 16 16 32 32 32 32 32 0
+r=13/2  limit=30  fixed=16  adaptive=16  pairs=16
+  BFS: LLLLLLLLLLLLHHLH  family: LLLLLLLLLLLLHHLH
+  B MMS (integer scale): 0 2 2 4 4 6 6 8 8 10 10 12 18 25 26 32
+  surviving histories:   2 2 4 4 8 8 16 16 32 32 64 64 64 64 64 0
+r=15/2  limit=30  fixed=18  adaptive=18  pairs=18
+  BFS: LLLLLLLLLLLLLLHHLH  family: LLLLLLLLLLLLLLHHLH
+  B MMS (integer scale): 0 2 2 4 4 6 6 8 8 10 10 12 12 14 21 29 30 37
+  surviving histories:   2 2 4 4 8 8 16 16 32 32 64 64 128 128 128 128 128 0
+r=1  limit=30  fixed=None  adaptive=None  pairs=None
+r=2  limit=30  fixed=None  adaptive=None  pairs=None
+r=3  limit=30  fixed=None  adaptive=None  pairs=None
+r=4  limit=30  fixed=None  adaptive=None  pairs=None
+r=5  limit=30  fixed=None  adaptive=None  pairs=None
+PASS: both original eight-item history counts.
+PASS: 278 ratios including 1, ties and open cells through n=30.
+PASS: greedy succeeds on every feasible word in the tested cells and horizon.
+Hidden scale r=3/2: 6,9,6,9 forces A first; 6,4,4,6 forces B first.

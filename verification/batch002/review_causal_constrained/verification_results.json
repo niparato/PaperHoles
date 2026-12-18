@@ -1,0 +1,88 @@
+{
+  "PH1_144": {
+    "Vr": [
+      "14/3",
+      "22/3"
+    ],
+    "Jr_expert": "6",
+    "Vc_bad": [
+      "2",
+      "2"
+    ],
+    "Jc_bad_expert": "2",
+    "Ar": [
+      [
+        "0",
+        "6"
+      ],
+      [
+        "0",
+        "-1"
+      ]
+    ],
+    "Ac": [
+      [
+        "0",
+        "1/2"
+      ],
+      [
+        "0",
+        "-3/4"
+      ]
+    ],
+    "Jr_alt": "11",
+    "Jc_bad_alt": "7/4",
+    "true_vertices": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1/12",
+        "1"
+      ]
+    ],
+    "bad_optimum": "34/3"
+  },
+  "PH1_150": {
+    "dual_lines": [
+      [
+        "6",
+        "-2"
+      ],
+      [
+        "4",
+        "0"
+      ],
+      [
+        "0",
+        "2"
+      ]
+    ],
+    "argmin_interval": [
+      1,
+      2
+    ],
+    "midpoint_value": 3,
+    "optimal_value": 4,
+    "infeasible_line": [
+      2,
+      -3
+    ]
+  },
+  "PH1_156": {
+    "MAG_count": 51,
+    "DAG_count": 14,
+    "joint_ancestors": 0,
+    "singleton_ancestors": [
+      9,
+      9
+    ],
+    "PAG_all_circles": true,
+    "relevant_connectors_XC1_C2Z": []
+  }
+}

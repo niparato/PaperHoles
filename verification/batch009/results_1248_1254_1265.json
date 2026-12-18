@@ -1,0 +1,78 @@
+{
+  "PH2_1248": {
+    "g_unsafe": "1/32",
+    "g_safe": "-11/32",
+    "estimate_interval": [
+      "-15/32",
+      "17/32"
+    ],
+    "inflation_n5120": 0.03679406320360858,
+    "Uplus_rational_strict_upper": "-163/480",
+    "unsafe_min_cost": "1/16",
+    "safe_cost_at_least": "1/8",
+    "success_probability_n_ge_5120": 0
+  },
+  "PH2_1254_record": {
+    "TV_Gc": "1/10",
+    "TV_A": "0",
+    "Y1_given_A1": [
+      "1/2",
+      "3/5"
+    ],
+    "Y1_given_B1": [
+      "1/2",
+      "1/2"
+    ],
+    "note": "The record verifies the proper-subset clause only for A, not for B."
+  },
+  "PH2_1254_strengthened": {
+    "P_e": [
+      "2/5",
+      "1/10",
+      "1/5",
+      "3/10"
+    ],
+    "P_eprime": [
+      "7/20",
+      "3/20",
+      "1/4",
+      "1/4"
+    ],
+    "TV_Gc": "1/10",
+    "TV_A": "0",
+    "TV_B": "0",
+    "Y1_given_A0_A1_B0_B1_e": [
+      "1/5",
+      "2/5",
+      "1/3",
+      "1/4"
+    ],
+    "Y1_given_A0_A1_B0_B1_eprime": [
+      "3/10",
+      "1/2",
+      "5/12",
+      "3/8"
+    ],
+    "TV_independent_spurious_Bernoulli_01_to_09": "4/5"
+  },
+  "PH2_1265": {
+    "N": 16,
+    "k": 65535,
+    "S": 512,
+    "tau_star": "3/256",
+    "endpoint_correlation_checks": 576,
+    "g0_norm_squared": "7/36",
+    "z_norm_squared": "7/589824",
+    "E_exact": "12971141321962887/93132257461547851562500",
+    "rhs_exact": "3/178954240",
+    "E_float": 1.3927656942406202e-07,
+    "rhs_float": 1.6764062142366674e-08,
+    "ratio": 8.308044210363418,
+    "D_float": 1.3927822235101304e-07,
+    "Theorem11_rhs": 6.70562485694667e-08,
+    "expected_D_ratio": 1.0385178512240232,
+    "ratio_N12": 1.9317433040069567,
+    "ratio_N13": 2.782050004944349,
+    "ratio_N20": 35.72358043055499
+  }
+}

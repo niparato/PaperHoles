@@ -1,0 +1,512 @@
+{
+  "scope": "独立した代数検算。数値・有理数チェックは、論文の全仮定、SDEの解の存在・一意性、暗号の定義の検証を代替しない。",
+  "arithmetic": "Python standard library; exact Fraction arithmetic throughout calculations",
+  "PH2_1086": {
+    "parameters": {
+      "alpha": {
+        "exact": "100",
+        "decimal": 100.0
+      },
+      "epsilon": {
+        "exact": "1/100",
+        "decimal": 0.01
+      },
+      "beta": {
+        "exact": "1/2",
+        "decimal": 0.5
+      }
+    },
+    "interval": {
+      "interior_density": {
+        "exact": "1/6",
+        "decimal": 0.16666666666666666
+      },
+      "mass_per_endpoint": {
+        "exact": "1/3",
+        "decimal": 0.3333333333333333
+      },
+      "normalization": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "boundary_mass": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "second_moment": {
+        "exact": "7/9",
+        "decimal": 0.7777777777777778
+      },
+      "target_second_moment": {
+        "exact": "1/3",
+        "decimal": 0.3333333333333333
+      },
+      "W2_lower_bound_from_2_Lipschitz_x_squared": {
+        "exact": "2/9",
+        "decimal": 0.2222222222222222
+      },
+      "integration_by_parts_checks": [
+        {
+          "coefficients_ascending": [
+            1
+          ],
+          "interior_integral": {
+            "exact": "0",
+            "decimal": 0.0
+          },
+          "boundary_integral": {
+            "exact": "0",
+            "decimal": 0.0
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "coefficients_ascending": [
+            0,
+            1
+          ],
+          "interior_integral": {
+            "exact": "0",
+            "decimal": 0.0
+          },
+          "boundary_integral": {
+            "exact": "0",
+            "decimal": 0.0
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "coefficients_ascending": [
+            0,
+            0,
+            1
+          ],
+          "interior_integral": {
+            "exact": "2/3",
+            "decimal": 0.6666666666666666
+          },
+          "boundary_integral": {
+            "exact": "-2/3",
+            "decimal": -0.6666666666666666
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "coefficients_ascending": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "interior_integral": {
+            "exact": "0",
+            "decimal": 0.0
+          },
+          "boundary_integral": {
+            "exact": "0",
+            "decimal": 0.0
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "coefficients_ascending": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "interior_integral": {
+            "exact": "4/3",
+            "decimal": 1.3333333333333333
+          },
+          "boundary_integral": {
+            "exact": "-4/3",
+            "decimal": -1.3333333333333333
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "coefficients_ascending": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "interior_integral": {
+            "exact": "0",
+            "decimal": 0.0
+          },
+          "boundary_integral": {
+            "exact": "0",
+            "decimal": 0.0
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "coefficients_ascending": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "interior_integral": {
+            "exact": "2",
+            "decimal": 2.0
+          },
+          "boundary_integral": {
+            "exact": "-2",
+            "decimal": -2.0
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "coefficients_ascending": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "interior_integral": {
+            "exact": "0",
+            "decimal": 0.0
+          },
+          "boundary_integral": {
+            "exact": "0",
+            "decimal": 0.0
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "coefficients_ascending": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "interior_integral": {
+            "exact": "8/3",
+            "decimal": 2.6666666666666665
+          },
+          "boundary_integral": {
+            "exact": "-8/3",
+            "decimal": -2.6666666666666665
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "coefficients_ascending": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "interior_integral": {
+            "exact": "26/3",
+            "decimal": 8.666666666666666
+          },
+          "boundary_integral": {
+            "exact": "-26/3",
+            "decimal": -8.666666666666666
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        }
+      ]
+    },
+    "disk": {
+      "volume_mass": {
+        "exact": "1/5",
+        "decimal": 0.2
+      },
+      "boundary_mass": {
+        "exact": "4/5",
+        "decimal": 0.8
+      },
+      "second_moment": {
+        "exact": "9/10",
+        "decimal": 0.9
+      },
+      "target_second_moment": {
+        "exact": "1/2",
+        "decimal": 0.5
+      },
+      "W2_lower_bound_from_2_Lipschitz_radius_squared": {
+        "exact": "1/5",
+        "decimal": 0.2
+      },
+      "radial_integration_by_parts_checks": [
+        {
+          "phi": "r^2",
+          "interior_integral": {
+            "exact": "4/5",
+            "decimal": 0.8
+          },
+          "boundary_integral": {
+            "exact": "-4/5",
+            "decimal": -0.8
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "phi": "r^4",
+          "interior_integral": {
+            "exact": "8/5",
+            "decimal": 1.6
+          },
+          "boundary_integral": {
+            "exact": "-8/5",
+            "decimal": -1.6
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "phi": "r^6",
+          "interior_integral": {
+            "exact": "12/5",
+            "decimal": 2.4
+          },
+          "boundary_integral": {
+            "exact": "-12/5",
+            "decimal": -2.4
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        },
+        {
+          "phi": "r^8",
+          "interior_integral": {
+            "exact": "16/5",
+            "decimal": 3.2
+          },
+          "boundary_integral": {
+            "exact": "-16/5",
+            "decimal": -3.2
+          },
+          "total": {
+            "exact": "0",
+            "decimal": 0.0
+          }
+        }
+      ]
+    },
+    "analytic_identity": "Integral L(phi) d(pi) = c[phi'(1)-phi'(-1)] + c[phi'(-1)-phi'(1)] = 0",
+    "limitation": "Polynomial checks illustrate the analytic integration-by-parts identity; they do not prove existence or uniqueness of an SDE solution."
+  },
+  "PH2_1091": {
+    "basis_order": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "H_tensor_H": [
+      [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "-1/2",
+        "1/2",
+        "-1/2"
+      ],
+      [
+        "1/2",
+        "1/2",
+        "-1/2",
+        "-1/2"
+      ],
+      [
+        "1/2",
+        "-1/2",
+        "-1/2",
+        "1/2"
+      ]
+    ],
+    "X_amplitudes_for_00": [
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2"
+    ],
+    "X_equal_probability_for_00": {
+      "exact": "1/2",
+      "decimal": 0.5
+    },
+    "universal_analytic_bound": "p_Z(00) >= 1-epsilon implies p_X(equal) <= min(1, 1/2 + sqrt(epsilon))",
+    "exact_rational_examples": [
+      {
+        "a": {
+          "exact": "1",
+          "decimal": 1.0
+        },
+        "b": {
+          "exact": "0",
+          "decimal": 0.0
+        },
+        "epsilon": {
+          "exact": "0",
+          "decimal": 0.0
+        },
+        "X_equal_probability": {
+          "exact": "1/2",
+          "decimal": 0.5
+        },
+        "common_state_upper_bound": {
+          "exact": "1/2",
+          "decimal": 0.5
+        }
+      },
+      {
+        "a": {
+          "exact": "999999999999/1000000000001",
+          "decimal": 0.999999999998
+        },
+        "b": {
+          "exact": "2000000/1000000000001",
+          "decimal": 1.999999999998e-06
+        },
+        "epsilon": {
+          "exact": "4000000000000/1000000000002000000000001",
+          "decimal": 3.999999999992e-12
+        },
+        "X_equal_probability": {
+          "exact": "1000004000001999996000001/2000000000004000000000002",
+          "decimal": 0.500002
+        },
+        "common_state_upper_bound": {
+          "exact": "1000004000001/2000000000002",
+          "decimal": 0.500002
+        }
+      },
+      {
+        "a": {
+          "exact": "9999/10001",
+          "decimal": 0.9998000199980002
+        },
+        "b": {
+          "exact": "200/10001",
+          "decimal": 0.019998000199980003
+        },
+        "epsilon": {
+          "exact": "40000/100020001",
+          "decimal": 0.0003999200119984002
+        },
+        "X_equal_probability": {
+          "exact": "104019601/200040002",
+          "decimal": 0.51999400099986
+        },
+        "common_state_upper_bound": {
+          "exact": "10401/20002",
+          "decimal": 0.51999800019998
+        }
+      },
+      {
+        "a": {
+          "exact": "3/5",
+          "decimal": 0.6
+        },
+        "b": {
+          "exact": "4/5",
+          "decimal": 0.8
+        },
+        "epsilon": {
+          "exact": "16/25",
+          "decimal": 0.64
+        },
+        "X_equal_probability": {
+          "exact": "49/50",
+          "decimal": 0.98
+        },
+        "common_state_upper_bound": {
+          "exact": "1",
+          "decimal": 1.0
+        }
+      },
+      {
+        "a": {
+          "exact": "0",
+          "decimal": 0.0
+        },
+        "b": {
+          "exact": "1",
+          "decimal": 1.0
+        },
+        "epsilon": {
+          "exact": "1",
+          "decimal": 1.0
+        },
+        "X_equal_probability": {
+          "exact": "1/2",
+          "decimal": 0.5
+        },
+        "common_state_upper_bound": {
+          "exact": "1",
+          "decimal": 1.0
+        }
+      }
+    ],
+    "limitation": "The universal bound uses the analytic trace-distance inequality. Finite examples do not establish the universal bound or validate the commitment attack's protocol assumptions."
+  },
+  "PH2_1105": {
+    "classification": "UNDECIDED",
+    "calculation_performed": false,
+    "reason": "No target claim or counterexample was supplied; none is invented here."
+  },
+  "all_assertions_passed": true
+}

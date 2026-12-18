@@ -1,0 +1,52 @@
+{
+  "small_exhaustive": [
+    {
+      "n": 4,
+      "k": 3,
+      "optimal_value": "5/8",
+      "algorithm_value": "5/12",
+      "gap": "5/24"
+    },
+    {
+      "n": 6,
+      "k": 5,
+      "optimal_value": "5/8",
+      "algorithm_value": "2/5",
+      "gap": "9/40"
+    },
+    {
+      "n": 8,
+      "k": 7,
+      "optimal_value": "5/8",
+      "algorithm_value": "11/28",
+      "gap": "13/56"
+    }
+  ],
+  "large_closed_form": [
+    {
+      "n": 626,
+      "k": 625,
+      "optimal_value": "5/8",
+      "algorithm_value": "469/1250",
+      "gap": "1249/5000",
+      "theorem_4_2_rhs": 0.03483435748948449,
+      "theorem_4_4_rhs": 0.1908343574894845,
+      "minimum_T": 16
+    },
+    {
+      "n": 100002,
+      "k": 100001,
+      "optimal_value": "5/8",
+      "algorithm_value": "75001/200002",
+      "gap": "200001/800008",
+      "theorem_4_2_rhs": 0.0005560123427413952,
+      "theorem_4_4_rhs": 0.01288883355344618,
+      "minimum_T": 26
+    }
+  ],
+  "rational_certificate": {
+    "gap": "1249/5000",
+    "theorem_4_2_strict_upper": "53/1250",
+    "theorem_4_4_strict_upper": "124/625"
+  }
+}

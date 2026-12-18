@@ -1,0 +1,93 @@
+paper_id	venue	title	class	external_confidence	case_file
+PH1_067	ICLR 2026	Automating the Refinement of Reinforcement Learnin	REAL_SECONDARY	中	cases/PH1_067.md
+PH1_128	AAAI 2026	Learning in Zero Sum Markov Games	PROOF_GAP	高	cases/PH1_128.md
+PH1_141	ICLR 2026	Policy Newton Algorithm in Reproducing Kernel	REAL_SECONDARY	中	cases/PH1_141.md
+PH1_236	AAAI 2026	Online Robust Planning Under Model Uncertainty	PROOF_GAP	高	cases/PH1_236.md
+PH2_0365	EC 2026	Flexible Demand Manipulation	REAL_SECONDARY	高	cases/PH2_0365.md
+PH2_0531	NeurIPS 2025	Fair Continuous Resource Allocation with Equality of Impact	PROOF_GAP	中	cases/PH2_0531.md
+PH2_0535	NeurIPS 2025	A Unified Framework for Variable Selection in Model-Based Clustering with Missing Not at Random	PROOF_GAP	高	cases/PH2_0535.md
+PH2_0621	AISTATS 2025	What and How does In-Context Learning Learn? Bayesian Model Averaging, Parameterization, and Generalization	PROOF_GAP	中	cases/PH2_0621.md
+PH2_0852	AISTATS 2025	Causal discovery in mixed additive noise models	PROOF_GAP	中	cases/PH2_0852.md
+PH2_1074	NeurIPS 2025	EVODiff: Entropy-aware Variance Optimized Diffusion Inference	PROOF_GAP	高	cases/PH2_1074.md
+PH2_1159	NeurIPS 2025	Online robust locally differentially private learning for nonparametric regression	REAL_SECONDARY	高	cases/PH2_1159.md
+PH2_1205	AISTATS 2026	Consistent PCA and Spectral Clustering	REAL_SECONDARY	中	cases/PH2_1205.md
+PH2_1234	NeurIPS 2025	Adam Reduces a Unique Form of Sharpness: Theoretical Insights Near the Minimizer Manifold	REAL_SECONDARY	中	cases/PH2_1234.md
+PH2_1274	UAI 2025	Finding Interior Optimum of Black-box Constrained Objective with Bayesian Optimization	PROOF_GAP	中	cases/PH2_1274.md
+PH2_1396	JMLR 2026	Embedding Network Autoregression for Time Series Analysis and Causal Peer Effect Inference	REAL_SECONDARY	中	cases/PH2_1396.md
+PH2_1412	NeurIPS 2025	Continuous-time Riemannian SGD and SVRG Flows on Wasserstein Probabilistic Space	PROOF_GAP	高	cases/PH2_1412.md
+PH2_1577	NeurIPS 2025	Scalable Valuation of Human Feedback through Provably Robust Model Alignment	PROOF_GAP	高	cases/PH2_1577.md
+PH2_1652	JMLR 2025	Towards Unified Native Spaces in Kernel Methods	REAL_SECONDARY	高	cases/PH2_1652.md
+PH2_1737	NeurIPS 2025	Unbalanced Optimal Total Variation Transport: A Theoretical Approach to Spatial Resource Allocation Problems	REAL_SECONDARY	高	cases/PH2_1737.md
+PH2_1771	JMLR 2026	Consistency of Augmentation Graph and Network Approximability in Contrastive Learning	PROOF_GAP	高	cases/PH2_1771.md
+PH2_1782	NeurIPS 2025	On the Convergence of Stochastic Smoothed Multi-Level Compositional Gradient Descent Ascent	REAL_SECONDARY	中	cases/PH2_1782.md
+PH2_1825	ICML 2026	Utility Boundary of Dataset Distillation: Scaling and Coverage Laws	PROOF_GAP	高	cases/PH2_1825.md
+PH2_1885	NeurIPS 2025	Provably Efficient RL under Episode-Wise Safety in Constrained MDPs with Linear Function Approximation	REAL_SECONDARY	高	cases/PH2_1885.md
+PH2_1886	UAI 2025	Pure and Strong Nash Equilibrium Computation in Compactly Representable Aggregate Games	REAL_SECONDARY	中	cases/PH2_1886.md
+PH2_2202	ICML 2026	Data- and Variance-dependent Regret Bounds for Online Tabular MDPs	PROOF_GAP	中	cases/PH2_2202.md
+PH2_2220	NeurIPS 2025	Adversarial generalization of unfolding (model-based) networks	PROOF_GAP	中	cases/PH2_2220.md
+PH2_2223	AISTATS 2025	Adversarial Training in High-Dimensional Regression: Generated Data and Neural Networks	PROOF_GAP	高	cases/PH2_2223.md
+PH2_2232	NeurIPS 2025	Generalization Bounds for Kolmogorov-Arnold Networks (KANs) and Enhanced KANs with Lower Lipschitz Complexity	REAL_SECONDARY	高	cases/PH2_2232.md
+PH2_2326	ICML 2025	ENSUR: Equitable and Statistically Unbiased Recommendation	REAL_SECONDARY	高	cases/PH2_2326.md
+PH2_2438	AISTATS 2026	Gradient Regularized Natural Gradients	REAL_SECONDARY	高	cases/PH2_2438.md
+PH2_2474	NeurIPS 2025	Estimating Hitting Times Locally at Scale	REAL_SECONDARY	高	cases/PH2_2474.md
+PH2_2478	AISTATS 2026	FedCCA: Federated Canonical Correlation Analysis	REAL_SECONDARY	高	cases/PH2_2478.md
+PH2_2479	ICML 2026	TRACE: Trajectory Recovery for Continuous Mechanism Evolution in Causal Representation Learning	PROOF_GAP	中	cases/PH2_2479.md
+PH2_2697	AISTATS 2025	Robust Offline Policy Learning with Observational Data from Multiple Sources	REAL_SECONDARY	高	cases/PH2_2697.md
+PH2_2707	COLT 2025	Computational Intractability of Strategizing against Online Learners	PROOF_GAP	高	cases/PH2_2707.md
+PH2_2800	ICML 2025	Optimization for Neural Operators can Benefit from Width	PROOF_GAP	中	cases/PH2_2800.md
+PH2_2818	ICML 2026	MIRO: MultI-Reward cOnditioned pretraining improves T2I quality and efficiency	REAL_SECONDARY	中	cases/PH2_2818.md
+PH2_2822	ICML 2026	DualCOIL: Offline Imitation Learning from Contrasting Demonstrations	REAL_SECONDARY	高	cases/PH2_2822.md
+PH2_2987	NeurIPS 2025	Structure-Aware Spectral Sparsification via Uniform Edge Sampling	REAL_SECONDARY	中	cases/PH2_2987.md
+PH2_3110	NeurIPS 2025	An Improved Algorithm for Adversarial Linear Contextual Bandits via Reduction	REAL_SECONDARY	高	cases/PH2_3110.md
+PH2_3153	ICML 2025	One-Pass Feature Evolvable Learning with Theoretical Guarantees	REAL_SECONDARY	高	cases/PH2_3153.md
+PH2_3273	NeurIPS 2025	Composing Linear Layers from Irreducibles	REAL_SECONDARY	中	cases/PH2_3273.md
+PH2_3762	ICML 2026	A Direct Second-Order Method for Solving Two-Player Zero-Sum Games	PROOF_GAP	高	cases/PH2_3762.md
+PH2_3949	ICML 2025	Efficient Bisection Projection to Ensure Neural-Network Solution Feasibility for Optimization over General Set	REAL_SECONDARY	高	cases/PH2_3949.md
+PH2_3997	ICML 2026	Harmful Overfitting in Sobolev Spaces	REAL_SECONDARY	高	cases/PH2_3997.md
+PH2_4025	JMLR 2026	Extrapolation-Aware Nonparametric Statistical Inference	REAL_SECONDARY	中	cases/PH2_4025.md
+PH2_4179	ICML 2025	Diversity By Design: Leveraging Distribution Matching for Offline Model-Based Optimization	REAL_SECONDARY	中	cases/PH2_4179.md
+PH2_4319	ICML 2026	Formalizing Learning from Language Feedback with Provable Guarantees	REAL_SECONDARY	中	cases/PH2_4319.md
+PH2_4484	UAI 2026	Approximation Rates for Schrödinger Bridge Potentials via Fixed-Point ERM	PROOF_GAP	高	cases/PH2_4484.md
+PH2_4584	NeurIPS 2025	High-order Interactions Modeling for Interpretable Multi-Agent Q-Learning	REAL_SECONDARY	高	cases/PH2_4584.md
+PH2_4647	ICML 2026	Zeroth-Order Non-Log-Concave Sampling with Variance Reduction and Applications to Inverse Problems	REAL_SECONDARY	中	cases/PH2_4647.md
+PH2_4707	ICML 2026	Learning Partial Concept Classes and Universal Rates Under Massart Noise	REAL_SECONDARY	中	cases/PH2_4707.md
+PH2_4905	ICML 2025	Mind the Gap: a Spectral Analysis of Rank Collapse and Signal Propagation in Attention Layers	REAL_SECONDARY	中	cases/PH2_4905.md
+PH2_5154	AISTATS 2025	Calm Composite Losses: Being Improper Yet Proper Composite	REAL_SECONDARY	中	cases/PH2_5154.md
+PH2_5280	NeurIPS 2025	HiPoNet: A Multi-View Simplicial Complex Network for High Dimensional Point-Cloud and Single-Cell data	REAL_SECONDARY	中	cases/PH2_5280.md
+PH2_5518	ICML 2025	A Square Peg in a Square Hole: Meta-Expert for Long-Tailed Semi-Supervised Learning	PROOF_GAP	高	cases/PH2_5518.md
+PH2_5772	AISTATS 2026	Near-Optimal Dropout-Robust Sortiton	REAL_SECONDARY	高	cases/PH2_5772.md
+PH2_5900	JMLR 2026	Accelerating Constrained Sampling: A Large Deviations Approach	REAL_SECONDARY	高	cases/PH2_5900.md
+PH2_5954	JMLR 2025	Reinforcement Learning for Infinite-Dimensional Systems	REAL_SECONDARY	中	cases/PH2_5954.md
+PH2_6077	ICML 2025	Optimal Survey Design for Private Mean Estimation	REAL_SECONDARY	高	cases/PH2_6077.md
+PH2_6143	NeurIPS 2025	Dynamics-Aligned Latent Imagination in Contextual World Models for Zero-Shot Generalization	PROOF_GAP	高	cases/PH2_6143.md
+PH2_6190	UAI 2026	Hyperbolic Belief Propagation	REAL_SECONDARY	高	cases/PH2_6190.md
+PH2_6251	ICML 2025	Measuring Representational Shifts in Continual Learning: A Linear Transformation Perspective	REAL_SECONDARY	中	cases/PH2_6251.md
+PH2_6284	UAI 2025	Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations	REAL_SECONDARY	高	cases/PH2_6284.md
+PH2_6286	ICML 2026	Merge to Remember: Sharpness-Aware Isotropic Merging for Continual Learning	REAL_SECONDARY	中	cases/PH2_6286.md
+PH2_6303	NeurIPS 2025	A Geometry-Aware Metric for Mode Collapse in Time Series Generative Models	REAL_SECONDARY	高	cases/PH2_6303.md
+PH2_6340	ICML 2025	Balancing Model Efficiency and Performance: Adaptive Pruner for Long-tailed Data	REAL_SECONDARY	中	cases/PH2_6340.md
+PH2_6418	ICML 2026	HDFlow: Hierarchical Diffusion-Flow Planning for Long-horizon Tasks	REAL_SECONDARY	高	cases/PH2_6418.md
+PH2_6524	ICML 2026	CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels	REAL_SECONDARY	高	cases/PH2_6524.md
+PH2_6543	NeurIPS 2025	Learning Chern Numbers of Multiband Topological Insulators with Gauge Equivariant Neural Networks	REAL_SECONDARY	高	cases/PH2_6543.md
+PH2_6563	NeurIPS 2025	AF-UMC: An Alignment-Free Fusion Framework for Unaligned Multi-View Clustering	REAL_SECONDARY	高	cases/PH2_6563.md
+PH2_6664	ICML 2025	Geometric Median (GM) Matching for Robust k-Subset Selection from Noisy Data	REAL_SECONDARY	高	cases/PH2_6664.md
+PH2_6780	NeurIPS 2025	GAMMA: Gated Multi-hop Message Passing for Homophily-Agnostic Node Representation in GNNs	REAL_SECONDARY	高	cases/PH2_6780.md
+PH2_6844	UAI 2025	Root Cause Analysis of Failures from Partial Causal Structures	PROOF_GAP	中	cases/PH2_6844.md
+PH2_6868	ICML 2025	HYGMA: Hypergraph Coordination Networks with Dynamic Grouping for Multi-Agent Reinforcement Learning	REAL_SECONDARY	中	cases/PH2_6868.md
+PH2_6889	ICML 2026	The Perception–Physics Paradox: Probing Scientific Alignment with TC-Bench	REAL_SECONDARY	中	cases/PH2_6889.md
+PH2_6951	ICML 2026	AdaS: Adaptive Gradient Descent for Spiking Transformers	REAL_SECONDARY	中	cases/PH2_6951.md
+PH2_7050	ICML 2025	Decoupled SGDA for Games with Intermittent Strategy Communication	REAL_SECONDARY	高	cases/PH2_7050.md
+PH2_7171	ICML 2025	Volume-Aware Distance for Robust Similarity Learning	REAL_SECONDARY	中	cases/PH2_7171.md
+PH2_7222	AISTATS 2025	Active Feature Acquisition for Personalised Treatment Assignment	REAL_SECONDARY	高	cases/PH2_7222.md
+PH2_7224	ICALP 2026	Connectivity Oracle Under Vertex Failures by Shortcutting Unbreakable Decomposition	REAL_SECONDARY	高	cases/PH2_7224.md
+PH2_7233	ICML 2026	Towards Rule-Based Knowledge Sharing in Federated Learning	REAL_SECONDARY	高	cases/PH2_7233.md
+PH2_8611	ICML 2026	SCOUT: Cyclic Causal Discovery Under Soft Interventions with Unknown Targets	PROOF_GAP	高	cases/PH2_8611.md
+PH2_8701	ICML 2025	Gradient Aligned Regression via Pairwise Losses	REAL_SECONDARY	中	cases/PH2_8701.md
+PH2_8808	UAI 2026	Implicit Learning for Reasoning in First-Order Probabilistic Logic	REAL_SECONDARY	高	cases/PH2_8808.md
+PH2_9068	ICML 2025	SGD Jittering: A Training Strategy for Robust and Accurate Model-Based Architectures	REAL_SECONDARY	中	cases/PH2_9068.md
+PH2_9075	ICML 2025	GPEN: Global Position Encoding Network for Enhanced Subgraph Representation Learning	REAL_SECONDARY	中	cases/PH2_9075.md
+PH2_9216	ICML 2026	Conditional Clifford-Steerable CNNs for PDE Modeling	REAL_SECONDARY	高	cases/PH2_9216.md
+PH2_9645	ICML 2026	Non-Parametric Optimization for Scalable Learning in Stochastic Decision Problems	REAL_SECONDARY	高	cases/PH2_9645.md
+PH2_9880	ICML 2026	Learning to Watch: Active Video Anomaly Understanding via Interleaved Policy Optimization	REAL_SECONDARY	高	cases/PH2_9880.md
+PH2_9938	IJCAI 2026	PID-Controlled Constrained RL for Hub-based Joint Pricing, Dispatching, and Routing with Service Guarantees	PROOF_GAP	中	cases/PH2_9938.md
+PH3_10352	DM 2026	On metacyclic p-group codes	REAL_SECONDARY	中	cases/PH3_10352.md

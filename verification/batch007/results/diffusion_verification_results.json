@@ -1,0 +1,39 @@
+{
+  "PH2_1057": {
+    "reference_drifts": [
+      "+3 sin(x)",
+      "-3 sin(x)"
+    ],
+    "sigma": 1,
+    "T": 1,
+    "initial_laws": "N(0,1)",
+    "theorem_candidate": 2.1183529001086367,
+    "initial_variance_half_comparator": 1.988719670875947,
+    "fixed_initial_OU_kappa": 1.15,
+    "fixed_initial_OU_comparator": 2.055003097009238,
+    "OU_quad_error_estimate": 2.2815117539756604e-14,
+    "geometric_barycenter_spectral": [
+      {
+        "cutoff": 16,
+        "Z": 0.21967343841090595,
+        "objective": 1.515613206259133,
+        "truncation_mass_bound_excluding_roundoff": 3.2840593145512963e-10
+      },
+      {
+        "cutoff": 32,
+        "Z": 0.21967343841090345,
+        "objective": 1.5156132062591443,
+        "truncation_mass_bound_excluding_roundoff": 5.4431236993865665e-27
+      }
+    ]
+  },
+  "PH2_1074": {
+    "symbolic_eq43_minus_eq44": "0",
+    "gaussian_example_input_scale": "4/5",
+    "both_output_scales": "3/5",
+    "both_conditional_variances": "9/25",
+    "noise_sum_of_component_variances": "61/45",
+    "noise_twice_covariance": "-224/225",
+    "note": "The Gaussian example does NOT satisfy independence of both decompositions. It refutes the proof's independence inference, not a conditional theorem under that extra assumption."
+  }
+}

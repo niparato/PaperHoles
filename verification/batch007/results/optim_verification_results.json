@@ -1,0 +1,51 @@
+{
+  "PH2_0994": {
+    "mu_f": 1,
+    "pullback_metric": "101/100",
+    "mu_F_Euclidean": "1/100",
+    "mu_F_intrinsic": "1/101",
+    "Theorem3_lower_bound": "201/101"
+  },
+  "PH2_1100": {
+    "gamma": 0.25,
+    "fine_branch_count": 5,
+    "sample_v_exponent": 2.321928094887362,
+    "total_exponent": 4.321928094887362,
+    "claimed_exponent": 3
+  },
+  "PH2_1120": {
+    "alpha_power_lower": 0.1353352832366127,
+    "xi0_coefficient_abs_lower": 0.4060058497098381,
+    "values": [
+      {
+        "I": 100,
+        "alpha_power_I": 0.17034019237002834,
+        "r_power_I": 0.0006919925085203456,
+        "xi0_coefficient_formula": -0.6687636401392064,
+        "xi0_coefficient_recursion": -0.6687636401392069,
+        "center_contraction": 0.24844301685582923,
+        "endpoint_noise_bound": 0.7515569831441707
+      },
+      {
+        "I": 1000,
+        "alpha_power_I": 0.13885371588562057,
+        "r_power_I": 0.00036309955995937165,
+        "xi0_coefficient_formula": -0.5539591358458312,
+        "xi0_coefficient_recursion": -0.5539591358458341,
+        "center_contraction": 0.2491830259900914,
+        "endpoint_noise_bound": 0.7508169740099085
+      },
+      {
+        "I": 10000,
+        "alpha_power_I": 0.13568715387396257,
+        "r_power_I": 0.0003381542460223183,
+        "xi0_coefficient_formula": -0.5423023334290746,
+        "xi0_coefficient_recursion": -0.5423023334290743,
+        "center_contraction": 0.24923915294644977,
+        "endpoint_noise_bound": 0.7507608470535502
+      }
+    ],
+    "per_candidate_success_upper": "exp(2)*sqrt(2*epsilon)/3",
+    "all_candidate_success_upper": "n*K*exp(2)*sqrt(2*epsilon)/3"
+  }
+}
