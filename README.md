@@ -1,7 +1,7 @@
 # PaperHoles
 
 学会の会議録と雑誌に載った論文のうち、主結果 (要旨か序論で貢献として挙げた定理など) が、論文の仮定を満たす具体的な例で崩れると判定した物の記録です。
-AI・強化学習・理論計算機科学の会議録と、組合せ論の雑誌の論文 10,889 本を対象にしました。
+AI・強化学習・理論計算機科学の会議録と、組合せ論の雑誌の論文 10,956 本を対象にしました。
 
 ## AI を使っています
 
@@ -12,14 +12,15 @@ AI・強化学習・理論計算機科学の会議録と、組合せ論の雑誌
 
 This repository lists published papers whose main results appear to fail on explicit counterexamples. The search and the reviews were done by AI models, and every entry was also kept by an independent external AI review that re-read the paper. No human expert has checked these entries, so they may contain mistakes. Please check each counterexample against the paper before relying on it. Corrections from authors and readers are welcome as Issues.
 
-## 数 (2026-12-18 時点)
+## 数 (2026-12-20 時点)
 
 | 弾 | 対象にした論文 | 主結果への反例 | うち外部の査読の確信が高い物 | 主結果ではない誤り |
 |---|---:|---:|---:|---:|
 | 第 1 弾 (強化学習を中心にした会議録) | 287 | 17 | 13 | 4 |
 | 第 2 弾 (AI と理論計算機科学の会議録と雑誌) | 9,712 | 441 | 420 | 87 |
 | 第 3 弾 (組合せ論の雑誌) | 890 | 1 | 1 | 1 |
-| 計 | 10,889 | 459 | 434 | 92 |
+| 第 4 弾 (2025〜26 年の受賞論文と NeurIPS 2026 のオーラル) | 67 | 4 | 4 | 0 |
+| 計 | 10,956 | 463 | 438 | 92 |
 
 ## case ファイルの見方
 
@@ -32,7 +33,7 @@ This repository lists published papers whose main results appear to fail on expl
 - 本文の「探索 A〜D」は、別々に行った AI の穴探しの印です。論文の PDF と元の資料は入れていません。
 - 一部の論文には、反例を計算し直した台本があります ([検算の台本](verification/))。
 
-## 主結果への反例：459 本
+## 主結果への反例：463 本
 
 [表 (TSV)](real-main.tsv)
 
@@ -509,6 +510,15 @@ This repository lists published papers whose main results appear to fail on expl
 | ID | 論文 | 掲載先 | 外部の査読の確信 |
 |---|---|---|---|
 | [PH3_10537](cases/PH3_10537.md) | Unimodality and cluster algebras from surfaces | EuJC 2026 | 高 |
+
+### 第 4 弾 (2025〜26 年の受賞論文と NeurIPS 2026 のオーラル)：4 本
+
+| ID | 論文 | 掲載先 | 外部の査読の確信 |
+|---|---|---|---|
+| [PH4_0016](cases/PH4_0016.md) | Gaussian Process Limit Reveals Structural Benefits of Graph Transformers | UAI 2026 | 高 |
+| [PH4_0021](cases/PH4_0021.md) | Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training | NeurIPS 2025 | 高 |
+| [PH4_1017](cases/PH4_1017.md) | Binding Multiple Modalities via Multimodal Wasserstein Barycenter | NeurIPS 2026 | 高 |
+| [PH4_1106](cases/PH4_1106.md) | Can In-Context Learning Support Intrinsic Curiosity? | NeurIPS 2026 | 高 |
 
 ## 主結果ではないが、外部の査読でも誤りとされた物：92 本
 

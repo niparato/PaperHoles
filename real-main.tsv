@@ -458,3 +458,7 @@ PH2_9864	JMLR 2025	Efficient Online Prediction for High-Dimensional Time Series 
 PH2_9957	ISAAC 2025	Compressibility Measures and Succinct Data Structures for Piecewise Linear Approximations	高	高	cases/PH2_9957.md
 PH2_9989	UAI 2026	A Sobering Look at Tabular Data Generation via Probabilistic Circuits	高	高	cases/PH2_9989.md
 PH3_10537	EuJC 2026	Unimodality and cluster algebras from surfaces	高	高	cases/PH3_10537.md
+PH4_0016	UAI 2026	Gaussian Process Limit Reveals Structural Benefits of Graph Transformers	高	高	cases/PH4_0016.md
+PH4_0021	NeurIPS 2025	Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training	高	高	cases/PH4_0021.md
+PH4_1017	NeurIPS 2026	Binding Multiple Modalities via Multimodal Wasserstein Barycenter	高	高	cases/PH4_1017.md
+PH4_1106	NeurIPS 2026	Can In-Context Learning Support Intrinsic Curiosity?	高	高	cases/PH4_1106.md
