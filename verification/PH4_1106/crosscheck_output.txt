@@ -1,0 +1,34 @@
+$ python crosscheck_search.py J 2,3,4
+binary t=2^-16: R/t = 0.999993244608976443  I/t = 0.000244140457051609459  J/t = 0.999749104151924834
+c* = 0.504976212227839  u* = 3.921553634567505  C = 1.1609977867894038698
+M=2: max J/sqrt(k eps) found = 1.160991  (C = 1.160998)
+M=3: max J/sqrt(k eps) found = 1.160993  (C = 1.160998)
+M=4: max J/sqrt(k eps) found = 1.160994  (C = 1.160998)
+construction M=2 eps=0.0001: J/sqrt(k eps) = 1.093067
+construction M=2 eps=1e-08: J/sqrt(k eps) = 1.159656
+construction M=2 eps=1e-12: J/sqrt(k eps) = 1.160978
+construction M=4 eps=0.0001: J/sqrt(k eps) = 1.117213
+construction M=4 eps=1e-08: J/sqrt(k eps) = 1.160177
+construction M=4 eps=1e-12: J/sqrt(k eps) = 1.160986
+PASS: no experiment exceeded J <= C sqrt((M-1) eps) for M in [2, 3, 4]
+
+$ python crosscheck_search.py J 5
+binary t=2^-16: R/t = 0.999993244608976443  I/t = 0.000244140457051609459  J/t = 0.999749104151924834
+c* = 0.504976212227839  u* = 3.921553634567505  C = 1.1609977867894038698
+M=5: max J/sqrt(k eps) found = 1.160954  (C = 1.160998)
+construction M=2 eps=0.0001: J/sqrt(k eps) = 1.093067
+construction M=2 eps=1e-08: J/sqrt(k eps) = 1.159656
+construction M=2 eps=1e-12: J/sqrt(k eps) = 1.160978
+construction M=4 eps=0.0001: J/sqrt(k eps) = 1.117213
+construction M=4 eps=1e-08: J/sqrt(k eps) = 1.160177
+construction M=4 eps=1e-12: J/sqrt(k eps) = 1.160986
+PASS: no experiment exceeded J <= C sqrt((M-1) eps) for M in [5]
+
+$ python crosscheck_search.py R
+binary t=2^-16: R/t = 0.999993244608976443  I/t = 0.000244140457051609459  J/t = 0.999749104151924834
+c* = 0.504976212227839  u* = 3.921553634567505  C = 1.1609977867894038698
+M=2: max R/sqrt(M eps) found = 1.147549   (x sqrt2 = sup R/sqrt(eps) = 1.622879)
+M=3: max R/sqrt(M eps) found = 1.253562
+M=4: max R/sqrt(M eps) found = 1.271628
+M=5: max R/sqrt(M eps) found = 1.264911
+M=6: max R/sqrt(M eps) found = 1.249556

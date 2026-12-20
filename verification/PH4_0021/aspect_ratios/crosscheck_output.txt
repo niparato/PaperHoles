@@ -1,0 +1,37 @@
+$ python crosscheck_equations.py
+paper a, b, v, c0 = 9/2 9/2 5/4 27/4
+actual beta, c = 81/16 63/8  a_i = [81/64, 81/4]  v_i = [7/32, 8]
+PASS: section 6 polynomial coefficients and the lower bound (1+x)(2-23xy+68x^2y^2)
+PASS: q0 >= 1/18 gives q0 - q > 7/5310 at w = 1
+P= 1.0 N=         1.0  q=0.063355307251  q0=0.072682945386  1/q-1/q0=2.02561  eq19 residual=0.0
+P= 8.0 N=        64.0  q=0.077756873175  q0=0.099246198351  1/q-1/q0=2.78465  eq19 residual=-8.7e-40
+P=64.0 N=         8.0  q=0.10561690422  q0=0.11863224207  1/q-1/q0=1.03877  eq19 residual=4.3e-40
+P=64.0 N= 33.71935316  q=0.097898985979  q0=0.11287375687  1/q-1/q0=1.35516  eq19 residual=3.3e-39
+P=64.0 N=        64.0  q=0.093644470704  q0=0.11139152638  1/q-1/q0=1.70134  eq19 residual=1.3e-38
+P=64.0 N=      4096.0  q=0.08445289576  q0=0.10943638086  1/q-1/q0=2.70319  eq19 residual=2.5e-39
+grid P,N in 1e-3..1e4 (29x29): min 1/q-1/q0 = 1.023159 at P=1e+04 N=1000 (q0-q=0.0133814)
+PASS: 1/q - 1/q0 > 7/16 and q0 - q > 7/5310 on the whole grid
+
+$ python crosscheck_matrix.py 1 1 250,500,1000,2000,4000 3
+P=1.0 N=1.0: actual(mixture) 0.063355  paper 0.072683
+d=  250 mixture  q = 0.070249 +- 0.001630  (3 runs, 0s)
+d=  250 gaussian q = 0.078149 +- 0.000637  (3 runs, 0s)
+d=  500 mixture  q = 0.064555 +- 0.001281  (3 runs, 0s)
+d=  500 gaussian q = 0.074246 +- 0.000296  (3 runs, 0s)
+d= 1000 mixture  q = 0.063743 +- 0.000697  (3 runs, 1s)
+d= 1000 gaussian q = 0.074165 +- 0.000172  (3 runs, 1s)
+d= 2000 mixture  q = 0.063913 +- 0.000340  (3 runs, 3s)
+d= 2000 gaussian q = 0.073345 +- 0.000094  (3 runs, 3s)
+d= 4000 mixture  q = 0.064781 +- 0.000768  (3 runs, 16s)
+d= 4000 gaussian q = 0.072938 +- 0.000021  (3 runs, 16s)
+
+$ python crosscheck_matrix.py 1 4 500,1000,1500,2000 3
+P=1.0 N=4.0: actual(mixture) 0.055636  paper 0.069772
+d=  500 mixture  q = 0.057618 +- 0.000593  (3 runs, 0s)
+d=  500 gaussian q = 0.071236 +- 0.000202  (3 runs, 0s)
+d= 1000 mixture  q = 0.056149 +- 0.000811  (3 runs, 2s)
+d= 1000 gaussian q = 0.070202 +- 0.000218  (3 runs, 1s)
+d= 1500 mixture  q = 0.056176 +- 0.000279  (3 runs, 3s)
+d= 1500 gaussian q = 0.070243 +- 0.000063  (3 runs, 3s)
+d= 2000 mixture  q = 0.056507 +- 0.000192  (3 runs, 6s)
+d= 2000 gaussian q = 0.070364 +- 0.000120  (3 runs, 6s)
