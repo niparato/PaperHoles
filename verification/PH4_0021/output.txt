@@ -1,0 +1,4 @@
+$ python verify_ph4_0021_fig4.py
+theorem needs >= 63/64 = 0.984375
+actual matrix gives <= 10072/10721 = 0.939465
+PASS: 63/64 <= 62/71 + 10/151 is false, so eq. (19) cannot hold at P = 64, N = 8

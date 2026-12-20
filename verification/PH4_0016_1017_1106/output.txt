@@ -1,0 +1,16 @@
+$ python verify_ph4_0016_1017_1106.py --barybind <BaryBind のコミット f2e0554 の写し>
+0016   eq.53: 103/20 17/20   eq.75-76: 83/20 -3/20
+       F=1: sqrt(l)*r_l at l=100000 = 0.8660078
+1017 A true, shared, LHS, RHS: 11/12 13/12 1/4 -16
+1017 B squared W1, RHS: 64/225 0
+1017 + unique barycenter: W1^2 lower vs sign-fixed RHS upper: 1/256 1/1152
+1106   BIG, residual, abductive, sum, gap: 1 1 2 2 0
+1106   BIG, residual, abductive, sum, gap: 2 2 2 2 0
+1106   BIG, residual, abductive, sum, gap: 1 1 1 1 0
+1106   BIG, residual, abductive, sum, gap: 2 2 1 1 0
+1106 C LHS, printed RHS, corrected RHS: 3/4 2/3 3/4
+1106 + n = 4 BIG = 1/2 reward > 4 bits
+1106 + n = 16 BIG = 1/2048 reward > 16 bits
+1106 + n = 64 BIG = 1/144115188075855872 reward > 64 bits
+BaryBind source matched. Main loss keys: ['loss_itc', 'loss_itm', 'loss_area']
+PASS
