@@ -1,0 +1,357 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[paper=a4paper,left=18.8mm,right=18.8mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{amsmath,xcolor,booktabs,fontspec,unicode-math,graphicx}
+\usepackage[colorlinks=true,urlcolor=teal,bookmarks=false]{hyperref}
+\setmainfont{Noto Serif CJK JP}
+\setsansfont{Noto Sans CJK JP}
+\setmonofont{DejaVu Sans Mono}[Scale=0.90]
+\setmathfont{Latin Modern Math}
+\newfontfamily\latin{DejaVu Sans}[Scale=0.94]
+\definecolor{ink}{HTML}{132F44}
+\definecolor{teal}{HTML}{006F6A}
+\definecolor{blue}{HTML}{285BA5}
+\definecolor{graytext}{HTML}{456074}
+\definecolor{paper}{HTML}{EEF6F5}
+\definecolor{line}{HTML}{BDCFCF}
+\XeTeXlinebreaklocale "ja"
+\XeTeXlinebreakskip=0pt plus 1pt
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.8pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\bodyfont}{\fontsize{10.95pt}{18pt}\selectfont\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}}
+\newcommand{\dense}{\fontsize{10.48pt}{16.9pt}\selectfont\setlength{\abovedisplayskip}{4pt}\setlength{\belowdisplayskip}{4pt}\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}}
+\newcommand{\ttl}[1]{\par{\sffamily\bfseries\fontsize{20pt}{27pt}\selectfont #1\par}\vspace{3pt}}
+\newcommand{\sect}[1]{\par\vspace{4pt}{\sffamily\bfseries\color{teal}\fontsize{12.2pt}{16pt}\selectfont #1\par}\nobreak}
+\newcommand{\boldjp}[1]{{\sffamily\bfseries #1}}
+\newcommand{\note}[1]{\par{\sffamily\fontsize{9.05pt}{14.2pt}\selectfont\color{graytext}#1\par}}
+\newcommand{\result}[1]{\par\begingroup\setlength{\fboxsep}{8pt}\colorbox{paper}{\parbox{\dimexpr\linewidth-16pt\relax}{\centering\color{teal}$\displaystyle #1$}}\endgroup\par}
+\newcommand{\nextpage}{\newpage\bodyfont}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\sq}{\sqrt3}
+\providecommand{\m}{\mathcal M}
+\providecommand{\dd}{\mathrm d}
+\begin{document}
+\color{ink}\bodyfont
+\ttl{有限層に残る識別信号は、いつ消えるか}
+{\sffamily\fontsize{11.5pt}{18pt}\selectfont
+母集団 2-CSBM の線形 GAT カーネルで、臨界点 $F=1$ は過平滑化する側に入る。有限層では常に階数 2 でも、正規化した極限は階数 1 になる。\par}
+\result{r_{\ell+1}=\frac{F r_\ell}{1+c r_\ell^2},\qquad c=\frac{F+1}{3},\qquad
+\frac{1}{r_\ell^2}=\frac43\ell+\frac13\log\ell+\frac43 C+O\!\left(\frac{\log\ell}{\ell}\right)\quad(F=1)}
+反例 B の初期値 $r_0=4/5$ では、第 100 層でも $r_{100}\simeq0.08560$、正規化後の群内・群間の差は $1-\gamma_{100}\simeq0.15770$ ある。各量が初めて 1\% を下回るのは第 7,497 層と第 29,697 層である。\par
+\vspace{1pt}
+\noindent\includegraphics[width=\linewidth]{results/PH4_0016_scaling.png}\par
+\note{\boldjp{図の読み方}\quad A の点は厳密に確定した通過層。B の帯は第 3 頁の上下界。C の実線は極限関数、記号は有限の $\eps$ での反復値。D は $x=2\ell\log F$ を図中の 7 点に固定したときの最大相対誤差で、連続区間の上限ではない。}
+\sect{適用範囲}
+以下では $0<r_0<\infty$ を固定する。対象は論文の式 (53) から始まる決定論的な更新である。有限幅の学習済みネットワークの精度や、標本グラフ上のランダムな挙動を直接推定するものではない。自然対数を用いる。
+
+\nextpage
+\ttl{原論文の仮定と、閉形式が破れる箇所}
+\sect{掲載版とプレプリントの照合}
+{\sffamily\fontsize{9.4pt}{13.9pt}\selectfont
+\renewcommand{\arraystretch}{1.32}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ll@{}}
+\toprule
+対象 & UAI 2026 掲載版（通し頁） & arXiv v1（PDF 頁）\\
+\midrule
+母集団、平均対角、階数の主張 & pp. 291–293、系 2、表 2–3 & pp. 6–8、系 2、表 2–3\\
+線形 GAT の更新 & pp. 299–300、定理 7、系 8–9 & pp. 14–15、定理 6、系 7–8\\
+ブロック更新と閉形式 & pp. 319–322、系 38 & pp. 32–35、系 37\\
+\bottomrule
+\end{tabular*}\par}
+両版とも系 2 は $F\ge1$ に等号を含め、正規化極限の階数を 2 とする。掲載版 p. 322 は $p/q=2\pm\sqrt3$ も明記した不等式に含める。一方、付録 F.1 のガウス混合は合成データの生成条件である。第 4 節では母集団のブロック定数カーネルを直接仮定する。
+
+\boldjp{線形化の解釈}\quad 掲載版の定理 7 は独立ガウス事前分布と幅・ヘッド数の発散を扱う。系 8 の ReLU を系 9 の恒等写像で置き換え、表 2 と式 (53) に従い attention と出力側も線形とする。分散をすべて 1 とすれば全体係数は 1。一般の正の共通係数も比から消える。この計算は定理 7 自体の分布収束を仮定せず、印刷されたカーネル式を検査する。
+\sect{二つの固有方向に分ける}
+群の大きさを $m$、全成分 1 の $m\times m$ 行列を $J$ とし、$B(x,y)=\bigl(\begin{smallmatrix}xJ&yJ\\yJ&xJ\end{smallmatrix}\bigr)$ と書く。対角も $p$ の $A=B(p,q)$ と $K=B(x,y)$ を採用する。$K^{(0)}=XX^\top/d_{\rm in}$ で、群の和・差方向の固有値は $mS,m\Delta$、ただし $S=x+y,\ \Delta=x-y$。$J^2=mJ$ と式 (53) から
+\[
+\begin{aligned}
+K'&=K\odot(AKA)+A(K\odot K)A,\\
+S'&=m^2[(p+q)^2S^2+(p^2+q^2)\Delta^2],\qquad
+\Delta'=2m^2(p^2-pq+q^2)S\Delta .
+\end{aligned}
+\]
+$p,q\in[0,1]$、$p+q>0$、$S_0,\Delta_0>0$ なら両成分は毎層正である。割り算で第 1 頁の式を得る。
+\[
+r=\frac{\Delta}{S},\qquad
+F=2\frac{p^2-pq+q^2}{(p+q)^2}
+=\frac12+\frac32\left(\frac{p-q}{p+q}\right)^2,\qquad
+c=\frac{p^2+q^2}{(p+q)^2}.
+\]
+\sect{反例 B では係数の消去だけが問題ではない}
+式 (64) の係数 $\alpha_\ell$ は $\alpha_\ell=[2m^2(p^2-pq+q^2)]^2\alpha_{\ell-1}$ を満たす。式 (68) で一般に欠けるのはこの倍率である。反例 B では倍率が 1 で、この消去は成立する。しかし式 (71) は $S_1=m^2(p+q)^2 S_0^2=4$ を強制し、式 (60) の $m^2(p^2+q^2)\Delta_0^2=128/75$ が消える。第 1 層で既に解ではない。
+
+\boldjp{退化例}\quad $S_0>0,\ \Delta_0=0$ なら $r_\ell=0$ が続く。$S_0=0<\Delta_0$ なら $r_0$ は未定義で、第 1 層から $r_\ell=0$。$p=q=0$ または初期カーネルが零なら第 1 層の平均対角による正規化はできない。
+
+\nextpage
+\ttl{臨界点での有限層評価と対数補正}
+\sect{反復を必要としない上下界}
+$F=1$ では $c=2/3$。逆数を二乗し、$u_j=1/r_j^2$、$z_j=3u_j/4$ と置くと
+\[
+u_{j+1}=u_j+\frac43+\frac4{9u_j},\qquad
+z_{j+1}=z_j+1+\frac1{4z_j}=z_j\left(1+\frac1{2z_j}\right)^2.
+\]
+$\ell\ge1$ に対し $v=z_0+\ell$ と書く。次の上下界は任意の $z_0>0$ に適用できる。
+\[
+L_\ell=v+\frac14\log\frac{v}{z_0},\qquad
+U_\ell=v+\frac1{4z_0}+\frac14\log\frac{v-1}{z_0}.
+\]
+\result{L_\ell\le z_\ell\le U_\ell,\qquad
+\frac{\sq}{2\sqrt{U_\ell}}\le r_\ell\le\frac{\sq}{2\sqrt{L_\ell}}}
+\boldjp{証明}\quad $z_j\ge z_0+j$ なので、$z_\ell-v$ は $\frac14\sum_{j<\ell}1/(z_0+j)$ 以下。第 0 項を除く和を減少関数の積分で上から押さえると $U_\ell$ を得る。下界には $t=1/(2z_j)$ を使う。
+\[
+z_{j+1}-z_j-1-\frac14\log\frac{z_{j+1}}{z_j}
+=\frac12(t-\log(1+t))\ge0.
+\]
+和を取り、右辺を 0 で押さえ、$\log z_\ell\ge\log v$ を代入すればよい。特に $z_\ell=\ell+\frac14\log\ell+O(1)$。
+\sect{定数項の尾を有限層から保証する}
+$P(z)=z-\frac14\log z+1/(16z)$ とする。上式から $P(z_{j+1})-P(z_j)-1$ は
+\[
+\frac12\int_0^t\frac{w}{1+w}\,\dd w-\frac{t^2(2+t)}{8(1+t)^2}.
+\]
+積分項（前の $1/2$ を含む）は $t^2/[4(1+t)]$ 以上 $t^2/4$ 以下である。従って差は非負かつ $t^3(3+2t)/[8(1+t)^2]\le3/(64z_j^3)$ 以下。$z_{\ell+k}\ge z_\ell+k$ を用い、最初の 1 項と積分で和を押さえると、$C=\lim_{j\to\infty}[P(z_j)-j]$ が存在して
+\result{0\le C-\bigl(P(z_\ell)-\ell\bigr)\le \frac3{64}\left(\frac1{z_\ell^3}+\frac1{2z_\ell^2}\right).}
+\sect{漸近展開}
+$B_\ell=\frac14\log\ell+C$ と置く。直前の評価で $\log z_\ell$ を $\log\ell$ の周りに展開すると、まず $z_\ell-\ell=B_\ell+O(\log\ell/\ell)$。これを再代入して
+\[
+z_\ell=\ell+B_\ell+\frac{B_\ell/4-1/16}{\ell}
++O\!\left(\frac{\log^2\ell}{\ell^2}\right),\qquad
+r_\ell=\frac{\sq}{2\sqrt\ell}\left[1-\frac{B_\ell}{2\ell}+O\!\left(\frac{\log^2\ell}{\ell^2}\right)\right].
+\]
+$u_\ell$ での対数係数は $1/3$、$r_\ell$ の主項に対する相対補正の対数係数は $-1/8$ となる。
+\[
+u_\ell=\frac43\ell+\frac13\log\ell+\frac43C+\frac{\log\ell+4C-1}{12\ell}+O\!\left(\frac{\log^2\ell}{\ell^2}\right).
+\]
+
+\nextpage
+\ttl{反例 B での数値保証と階数の解釈}
+\sect{仮定の内側で臨界点を実現する}
+$m=2$、$p=(3+\sq)/12$、$q=(3-\sq)/12$ なら $0<q<p<1$、$p+q=1/2$、$p^2+q^2=1/6$、$p/q=2+\sq$。各行の和は 1 で、$F=1$ である。特徴行 $(1,2,2,0,0)$ と $(1,0,0,2,2)$ を各群の 2 頂点に与えれば $XX^\top/5=B(9/5,1/5)$。非零固有値は $4,16/5$、$r_0=4/5$、$z_0=75/64$ となる。行列のまま式 (53) を計算すると $K^{(1)}=B(334/75,94/75)$ である。
+
+平均対角で割ると $K^{(\ell)}/x_\ell=B(1,\gamma_\ell)$ で、その二つの固有値は $2m/(1+r_\ell)$ と $2mr_\ell/(1+r_\ell)$。付録 F.2 の各点ごとの正規化 $K_{ij}/\sqrt{K_{ii}K_{jj}}$ も同じになる。従って
+\[
+\gamma_\ell=\frac{y_\ell}{x_\ell}=\frac{1-r_\ell}{1+r_\ell},\qquad
+1-\gamma_\ell=\frac{2r_\ell}{1+r_\ell}
+=\frac{\sq}{\sqrt\ell}-\frac3{2\ell}+O\!\left(\frac{\log\ell}{\ell^{3/2}}\right).
+\]
+有限の $\ell$ では第 2 の固有値も正である。極限でのみ 0 となり、全成分 1 の行列に収束する。論文の式が予測する $\gamma_\infty=1/9$ は初期値の比に一致する。
+\sect{臨界点の反復値}
+{\sffamily\fontsize{9.65pt}{13.7pt}\selectfont
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular*}{\linewidth}{@{}r@{\extracolsep{\fill}}rrr@{}}
+\toprule
+層 $\ell$ & $r_\ell$ & $1-\gamma_\ell$ & $z_\ell-\ell$\\
+\midrule
+100 & 0.0856012607 & 0.1577029500 & 2.35308613\\
+1,000 & 0.0273461743 & 0.0532365330 & 2.92419737\\
+7,496 & 0.0100003819 & 0.0198027289 & 3.42722804\\
+\color{teal}7,497 & \color{teal}0.0099997152 & 0.0198014218 & 3.42726138\\
+29,696 & 0.0050252084 & 0.0100001639 & 3.77131245\\
+\color{teal}29,697 & 0.0050251238 & \color{teal}0.0099999964 & 3.77132086\\
+1,000,000 & 0.0008660234 & 0.0017305481 & 4.65046963\\
+\bottomrule
+\end{tabular*}\par}
+\note{表示は丸め値。判定には $r_\ell<1/100\iff z_\ell>7500$ と $1-\gamma_\ell<1/100\iff z_\ell>3\cdot199^2/4$ を使用した。$z_\ell$ は狭義増加なので、各閾値の前後 2 層の区間で初回通過が確定する。}
+\sect{丸めと無限尾を別々に評価する}
+$Q=2^{160}$ とし、$z_j$ の両端を分母 $Q$ の整数で持つ。写像は $z\ge1/2$ で増加する。下端の分子 $A$ を $A+Q+\lfloor Q^2/(4A)\rfloor$ に、上端は切り上げで更新する。平方根には整数平方根を使う。対数は 2 の冪を取り出し、$1\le y\le2$、$w=(y-1)/(y+1)$ で $2\sum_{k=0}^{51}w^{2k+1}/(2k+1)$ によって評価する。残りは $0$ 以上 $2w^{105}/[105(1-w^2)]$ 以下。第 $10^6$ 層と第 3 頁の尾の評価から
+\result{1.196590894016131<C<1.196590894016156.}
+
+\nextpage
+\ttl{全パラメータで使える有限層の上下界}
+\sect{幾何級数と残差への分解}
+$1/2\le F\le2$、$0<r_0<\infty$ とする。$s=F^2$、$a=(F+1)/2$、$d=s-1$、$b=1/4$ と置き、引き続き $z_j=3/(4r_j^2)$ を使う。逆二乗の漸化式は
+\[
+s z_{j+1}=z_j+a+\frac{a^2}{4z_j}=z_j+a^2+b\left(\frac{a^2}{z_j}-d\right).
+\]
+$H_j=\sum_{k=0}^{j-1}s^k$、$D_j=s^j z_j-a^2 H_j$ と置く。$H_0=0$、$D_0=z_0$ で、$H_j$ は $s=1$ なら $j$、それ以外は $(s^j-1)/d$ である。$h_j=s^j/H_j$ とすると
+\[
+D_{j+1}-D_j=b s^j\left(\frac{a^2}{z_j}-d\right)
+=b\left(h_j-\frac{h_j^2D_j}{a^2+D_j/H_j}\right).\tag{1}
+\]
+最初の等式は $j\ge0$、最後は $j\ge1$ に対して成り立つ。最後の変形には $s^j=1+dH_j$ を使った。
+\sect{正の下界と対数的な上界}
+$s\le1$ では $D_j$ は増加する。$s>1$ のとき $Z=a^2/d=(F+1)/[4(F-1)]$ は $z$ の固定点である。$z_j\le Z$ なら (1) の最初の式が非負。$z_j\ge Z$ なら $Z\ge a/2$ と $z$ の更新写像の単調性から $z_{j+1}\ge Z$、従って $D_{j+1}\ge s^{j+1}Z-a^2H_{j+1}=Z$ である。よって
+\[
+D_j\ge D_{\min}=\begin{cases}z_0 & s\le1,\\ \min(z_0,Z)&s>1.\end{cases}
+\]
+(1) から $D_{j+1}-D_j\le b h_j$。$0<h_j\le s$ であり、$\log(1+t)$ の凹性により $h_j\le s\log(1+h_j)/\log(1+s)$。$\log(1+h_j)=\log H_{j+1}-\log H_j$ を足し合わせると
+\[
+D_\ell\le D_{\max}(\ell)=z_0+b(a^2/z_0-d)+\frac{bs}{\log(1+s)}\log H_\ell .
+\]
+従って、反復を行わずに計算できる両側評価は次式となる。
+\result{\frac{\sq F^\ell}{2\sqrt{a^2H_\ell+D_{\max}(\ell)}}\le r_\ell\le
+\frac{\sq F^\ell}{2\sqrt{a^2H_\ell+D_{\min}}}\qquad(\ell\ge1)}
+\sect{臨界点に近づく任意の経路}
+$\ell\to\infty$ と $F\to1$ が同時に起きれば $H_\ell\to\infty$ である。実際、任意個の最初の項だけでも、その個数に収束する。上の二つの端点の比から、経路によらず
+\[
+r_\ell=\frac{\sq F^\ell}{2a\sqrt{H_\ell}}
+\left[1+O_{r_0}\!\left(\frac{1+\log H_\ell}{H_\ell}\right)\right].
+\]
+これは $\ell|F-1|$ が発散する場合も含む。$F^\ell$ の指数を $\exp(\pm\eps\ell)$ と置き換えるには追加の誤差管理が必要になる。
+
+\nextpage
+\ttl{臨界窓の対数補正を一様に求める}
+\dense
+$\lambda=\log s$、$x=\ell\lambda=2\ell\log F$ とし、$\m=\ell(e^x-1)/x$ と置く。$x=0$ では $\m=\ell$。任意の固定した $T>0$ と $|x|\le T$ に対して、$r_0$ を固定すると一様に
+\result{e^x z_\ell=\m+b\log\m+C+O_{T,r_0}\!\left(\frac{\log^2\ell}{\ell}\right),\qquad b=\frac14.}
+$C$ は臨界点で得た定数そのものである。右辺の誤差項を省き $r_\ell$ に戻した近似の相対誤差は $O_{T,r_0}(\log^2\ell/\ell^2)$ になる。以下では定数の添字を省く。
+\sect{証明 1　対数の主項を取り出す}
+$j\ge1$ で $R_j=D_{j+1}-D_j-b\log(1+h_j)$ と置く。(1) を使えば
+\[
+R_j=b\left[h_j-\log(1+h_j)-\frac{h_j^2D_j}{a^2+D_j/H_j}\right],
+\qquad D_\ell-b\log H_\ell=D_1+\sum_{j=1}^{\ell-1}R_j.\tag{2}
+\]
+$|\lambda|\ell\le T$ なら、$1\le j\le\ell$ で $H_j\asymp j$、$h_j=O(1/j)$。第 5 頁より $D_j=O(\log(2j))$ であり、$0\le h-\log(1+h)\le h^2/2$ だから $R_j=O(\log(2j)/j^2)$。特に $\lambda=0$ での右辺の無限和は、第 3 頁の $\lim(z_\ell-\ell-b\log\ell)=C$ に等しい。
+\sect{証明 2　パラメータによる残差の変化}
+プライムを $\lambda$ による微分とする。$H'_j=O(j^2)$ なので $h'_j,(1/H_j)'=O(1)$。$B_j=a^2+D_j/H_j$ は正の定数で下から押さえられる。(1) の右辺を $D_j$ で偏微分すると $-bh_j^2a^2/B_j^2=O(j^{-2})$。$D_j$ を固定した $\lambda$ 偏微分では $B_j$ の偏微分が $O(\log(2j))$ で、右辺全体は $O(1)$。従ってある定数 $K$ に対し
+\[
+|D'_{j+1}|\le (1+K/j^2)|D'_j|+K,\qquad |D'_j|=O(j).
+\]
+後者は $\prod_{k\ge1}(1+K/k^2)<\infty$ と $D'_1=O(1)$ による。これで $B'_j=O(\log(2j))$。また $(h_j-\log(1+h_j))'=h_j h'_j/(1+h_j)$ なので、(2) を微分して $R'_j=O(\log(2j)/j)$ を得る。$0$ と $\lambda$ を結ぶ区間にも同じ評価が使える。平均値の定理と $\lambda=0$ での尾の和より
+\[
+|D_\ell-b\log H_\ell-C|
+\le K'\left[|\lambda|\left(1+\sum_{j<\ell,\ j\ge1}\frac{\log(2j)}{j}\right)
++\sum_{j\ge\ell}\frac{\log(2j)}{j^2}\right]
+=O\!\left(\frac{\log^2\ell}{\ell}\right).
+\]
+\sect{証明 3　幾何級数の定数項が消える}
+$H_\ell/\m=\lambda/(e^\lambda-1)=1+O(1/\ell)$ である。さらに
+\[
+\frac{a^2H_\ell}{\m}=\frac{\lambda}{4}\coth\!\left(\frac{\lambda}{4}\right)=1+O(\ell^{-2})
+\]
+が原点での連続延長を含めて成り立つ。$\m\asymp\ell$ なので、$a^2 H_\ell$ と $\m$ の差は $O(1/\ell)$。これを $e^x z_\ell=a^2H_\ell+D_\ell$ に代入すれば結論を得る。
+\sect{図 D で比較した近似式}
+\[
+r_{\rm lead}=\frac{\sqrt{3e^x}}{2\sqrt{\m}},\qquad
+r_{\rm corr}=\frac{\sqrt{3e^x}}{2\sqrt{\m+b\log\m+C}} .
+\]
+
+\nextpage
+\ttl{二つの極限と収束の速さ}
+\sect{深さとともに臨界点へ近づく場合}
+第 6 頁で $x$ を固定し、主項を取り出すと
+\[
+2\sqrt{\ell/3}\,r_\ell=\sqrt{\frac{x}{1-e^{-x}}}\bigl[1+O_T(\log\ell/\ell)\bigr]
+\]
+となる。原点の値は 1。$F=1\pm\eps$、$\eps\downarrow0$、$\eps\ell\to t\in(0,\infty)$ なら $x\to\pm2t$ なので
+\result{\frac{r_\ell}{\sqrt\eps}\ \longrightarrow\
+\begin{cases}\displaystyle\sqrt{\frac{3}{2(e^{2t}-1)}}&F=1-\eps,\\[6pt]
+\displaystyle\sqrt{\frac{3}{2(1-e^{-2t})}}&F=1+\eps.\end{cases}}
+$\ell=\lfloor t/\eps\rfloor$ なら任意の $0<t_0\le t\le t_1<\infty$ で誤差は一様に $O(\eps\log(1/\eps))$。両関数とも $t\downarrow0$ で $\sq/(2\sqrt t)$ に漸近する。$t\to\infty$ では下側は $\sqrt{3/2}\,e^{-t}$ に漸近し、上側は $\sqrt{3/2}$ との差が $\sqrt{3/2}\,e^{-2t}/2$ に漸近する。これらは極限関数の性質である。
+\sect{パラメータを固定して深くする場合}
+$f(r)=Fr/(1+cr^2)$ は $r>0$ で $0<f(r)\le F/(2\sqrt c)\le1$。後者は $(3F+2)(F-2)\le0$ と同値。$0\le r\le1$ で $f'(r)=F(1-cr^2)/(1+cr^2)^2\ge0$ であり、$f(r)-r$ の符号は $F-1-cr^2$ で決まる。従って第 1 層以降は固定点を飛び越えない。
+
+\boldjp{下側}\quad $F=1-\eps<1$ では $r_j\le r_0F^j$。$\log(1+cr_j^2)\le cr_j^2$ を用いれば
+\[
+r_0 F^\ell\exp\!\left(-cr_0^2\frac{1-F^{2\ell}}{1-F^2}\right)\le r_\ell\le r_0F^\ell,\qquad
+r_\ell=A_-F^\ell\bigl[1+O_F(F^{2\ell})\bigr].
+\]
+ここで $A_-=r_0\prod_{j\ge0}(1+cr_j^2)^{-1}>0$。積の対数の尾は幾何級数で押さえられる。
+
+\boldjp{上側}\quad $1<F=1+\eps<2$ で $r_*=\sqrt{3\eps/(2+\eps)}$ とすると $r_\ell\to r_*$。固定点に到達しない軌道では
+\[
+\frac{r_{j+1}-r_*}{r_j-r_*}=\frac{1-cr_*r_j}{1+cr_j^2}\longrightarrow
+\rho=\frac{2-F}{F}=\frac{1-\eps}{1+\eps}\in(0,1).
+\]
+やがて比の絶対値は $(1+\rho)/2$ 以下なので誤差は絶対総和可能。この比を $\rho$ で割った量と 1 との差は $O_F(|r_j-r_*|)$。積は非零値に収束し、$r_\ell-r_*\sim A_+\rho^\ell$ を得る。再び積の尾を見れば相対誤差は $O_F(\rho^\ell)$。$r_0=r_*$ または $1/(cr_*)$ なら第 1 層で既に固定点にある。
+
+\boldjp{緩和層数}\quad 誤差が漸近的に $1/e$ 倍となる層数は、下側で $-1/\log(1-\eps)\sim1/\eps$、上側で $1/\log[(1+\eps)/(1-\eps)]\sim1/(2\eps)$。端点 $F=2$ では $\gamma_\ell=\gamma_0^{2^\ell}$ が厳密に成り立つ。
+
+\nextpage
+\ttl{指数減衰の係数にも現れる臨界定数}
+
+初期値を固定し、前頁の $A_\pm$ を $\eps\downarrow0$ で評価する。$J_\eps=C+\frac14\log[1/(2\eps)]$、$E_\eps=\eps^2\log^2(1/\eps)$ と書く。上側では十分小さい $\eps$ に対して $r_0>r_*$ かつ $r_1>r_*$ となる。
+\result{\frac{A_-}{\sqrt{3\eps/2}}=1-\eps(J_\eps-\tfrac14)+O(E_\eps),\qquad
+\frac{2A_+}{r_*}=1-2\eps J_\eps+O(E_\eps)}
+\sect{下側の係数}
+$s<1$ なら $h_j\le1/j$、$H_j\le j$ で、(2) の $R_j$ は全域で $O(\log(2j)/j^2)$。$N=\lfloor1/|\lambda|\rfloor$ まで第 6 頁の微分評価を用い、それ以降はこの可和な尾で押さえる。$D_j$ は有界単調なので
+\[
+D_\infty=b\log H_\infty+C+O\bigl(\eps\log^2(1/\eps)\bigr),\qquad H_\infty=(1-s)^{-1}.
+\]
+第 5 頁の分解から $A_-=\sq/(2\sqrt{a^2H_\infty+D_\infty})$。ここで $a^2H_\infty=1/(2\eps)-1/4$、$\log H_\infty=\log[1/(2\eps)]+O(\eps)$。平方根の逆数を展開すれば第 1 式を得る。
+\sect{上側の係数}
+$s>1$、$Z=a^2/d=1/(2\eps)+1/4$ とする。$z_0$ は固定なので十分小さい $\eps$ では $z_j<Z$ が全層で成立する。更新式から
+\[
+z_{j+1}-Z=\frac{z_j-Z}{s}\left(1-\frac d{4z_j}\right),\qquad
+\frac{Z-z_{j+1}}{\rho(Z-z_j)}=1-w_j,\qquad
+w_j=\frac{s^{-j}(D_{j+1}-D_j)}{Z(1-\eps^2)}.
+\]
+$0\le w_j<1$ であり、$r_\ell/r_*=(z_\ell/Z)^{-1/2}$ を展開すれば $2A_+/r_*=(1-z_0/Z)\prod_{j\ge0}(1-w_j)$。次の重み付き和が必要になる。
+\[
+\sum_{j\ge0}s^{-j}(D_{j+1}-D_j)
+=C-z_0+b\log(1/d)+O\bigl(\eps\log^2(1/\eps)\bigr).\tag{3}
+\]
+実際、$h_j=d+d/(s^j-1)\le d+1/j$、$\log H_j\le\log j+j\lambda$ なので、(2) から
+$s^{-j}|R_j|\le K\log(2j)/j^2$。ここで $e^{-j\lambda}(1+j\lambda)^3$ の有界性を使った。$j\le N$ では $(s^{-j}R_j)'=O(\log(2j)/j)$。下側と同様に分割すると $D_1-z_0+\sum_{j\ge1}s^{-j}R_j=C-z_0+O(\eps\log^2(1/\eps))$。
+
+対数項は部分和を取って添字をずらすと $\sum_{j\ge1}s^{-j}\log(1+h_j)=d\sum_{j\ge1}s^{-j}\log H_j$。$\log H_j=\log(1/d)+g(j\lambda)$、$g(t)=\log(e^t-1)$ で、重み $d s^{-j}$ は区間 $[(j-1)\lambda,j\lambda]$ 上の $e^{-t}$ の積分に等しい。$u=e^{-t}$ により $\int_0^\infty e^{-t}g(t)\,\dd t=\int_0^1\log[(1-u)/u]\,\dd u=0$。$0<g'(t)\le1+1/t$ より右端和の誤差は最初の区間で $\int_0^\lambda[\lambda+\log(\lambda/t)]\,\dd t$ 以下、残りは $\lambda\int_\lambda^\infty e^{-t}(1+1/t)\,\dd t$ 以下。これで (3) が従う。
+
+最後に $\sum w_j=O(\eps\log(1/\eps))$ で、積と $1-\sum w_j$ の差は $O(E_\eps)$。(3) と $1/Z=2\eps+O(\eps^2)$ を代入すると $z_0$ が消え、第 2 式を得る。
+
+\nextpage
+\ttl{閾値を初めて下回る層数}
+$F=1+\sigma\eps$、$\sigma\in\{-1,+1\}$ とし、$N_\sigma(k,\eps)=\min\{\ell\ge0:r_\ell<k\sqrt\eps\}$ と定める。$k$ は固定した正数で、上側ではまず $k>\sqrt{3/2}$ とする。このとき
+\result{N_\sigma(k,\eps)=\frac{t_\sigma}{\eps}-\frac14\log\frac1\eps+O(1),\qquad
+t_\sigma=-\frac{1}{2\sigma}\log\!\left(1-\frac{3\sigma}{2k^2}\right).}
+\sect{両側で対数係数が同じになる理由}
+$t=\eps\ell$ が $(0,\infty)$ のコンパクト区間を動くとき、$x=2\sigma t+O(\eps)$。第 6 頁の式にこれを代入すると一様に
+\[
+z_\ell=\frac{G_\sigma(t)}{\eps}+\frac{e^{-2\sigma t}}4\log\frac1\eps+O(1),\qquad
+G_\sigma(t)=\frac{1-e^{-2\sigma t}}{2\sigma}.
+\]
+閾値の条件は $z_\ell>3/(4k^2\eps)$。$G_\sigma(t_\sigma)=3/(4k^2)$ であり、$G_\sigma'(t_\sigma)=e^{-2\sigma t_\sigma}$ は正である。$\ell=t_\sigma/\eps-\frac14\log(1/\eps)+v$ と置き $t_\sigma$ でテイラー展開すると
+\[
+z_\ell-\frac{3}{4k^2\eps}=e^{-2\sigma t_\sigma}v+O(1).
+\]
+ここで任意の固定した $v$ の範囲でテイラーの剰余は $o(1)$、元の $O(1)$ は $t_\sigma$ の近傍で一様である。十分大きな正負の定数を $v$ に選び、層番号を外向きに整数化して符号を分けられる。初期値は固定なので十分小さい $\eps$ では第 1 層以降 $r_\ell$ は減少し、初回通過がこの間に入る。
+\sect{上側で閾値が固定点の主項に一致する場合}
+$k=\sqrt{3/2}$ のとき、条件は $Z-z_\ell<1/4$ に等しい。第 8 頁の積の各因子は $(0,1]$ にあり、部分積は無限積と 1 の間に入る。従って $Z-z_\ell=Z\rho^\ell[1+O(\eps\log(1/\eps))]$ が全層で一様に成り立つ。$-\log\rho=2\eps+O(\eps^3)$ を使うと
+\[
+N_+(\sqrt{3/2},\eps)=\frac{\log(2/\eps)}{2\eps}+O(\log(1/\eps)).
+\]
+$0<k<\sqrt{3/2}$ なら、十分小さい $\eps$ では閾値が $r_*$ より低くなり通過しない。
+\sect{区間演算で求めた初回通過層}
+{\sffamily\fontsize{9.7pt}{13.5pt}\selectfont
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+$r_0=4/5,\ k=\sq$ & $\eps=10^{-1}$ & $10^{-2}$ & $10^{-3}$ & $10^{-4}$ & $10^{-5}$ & $10^{-6}$\\
+\midrule
+下側 $N_-$ & 1 & 19 & 201 & 2,025 & 20,270 & 202,729\\
+上側 $N_+$ & 2 & 33 & 344 & 3,463 & 34,654 & 346,570\\
+\bottomrule
+\end{tabular*}\par}
+\note{各列で $z_\ell>1/(4\eps)$ と直前の不成立を保証した。検証コードでは $z\mapsto(2z+a)^2/(4sz)$ の単調性を区間ごとに確認し、両端を外向きに丸めている。}
+
+\nextpage
+\ttl{検算の範囲と再現方法}
+\sect{厳密計算}
+\boldjp{行列からの照合}\quad 反例 A の $p=7/16,q=1/16$ と反例 B の根号を含む入力を $\mathbb Q(\sqrt3)$ の元として持つ。4 行 5 列の $X$ から Gram 行列を作り、4 行 4 列のまま式 (53) の二項を別々に計算する。各層で全成分がブロック形かを調べ、$r_\ell$ の直接反復と第 8 層まで有理数で一致することを確認した。第 1 層は A で $(103/20,17/20)$、B で $(334/75,94/75)$ となる。
+
+\boldjp{境界値と不等式}\quad 9 通りの $F$、4 通りの $r_0$、8 層の計 288 組について、(1) と上下界の導出に使う有理式を検算した。臨界点では第 $10^6$ 層まで区間を更新し、13 個の指定層で評価値を保存した。第 9 頁の 12 例では初回通過の前後を同様に確定した。これらの有限個の検算は各命題の証明とは独立である。
+\sect{高精度での数値比較}
+有効数字 64 桁の十進演算で $r$ を直接反復した。各層数について $x\in\{0,\pm1,\pm2,\pm4\}$、$F=\exp(x/(2\ell))$ とし、$|\widehat r/r_\ell-1|$ の最大値を示す。表は丸め値である。
+
+{\sffamily\fontsize{10pt}{14pt}\selectfont
+\renewcommand{\arraystretch}{1.29}
+\begin{tabular*}{\linewidth}{@{}r@{\extracolsep{\fill}}rr@{}}
+\toprule
+層数 & 主項のみ & 対数項と定数を加算\\
+\midrule
+100 & $4.100\times10^{-2}$ & $1.072\times10^{-3}$\\
+1,000 & $5.248\times10^{-3}$ & $2.083\times10^{-5}$\\
+10,000 & $6.415\times10^{-4}$ & $3.324\times10^{-7}$\\
+100,000 & $7.586\times10^{-5}$ & $4.824\times10^{-9}$\\
+\bottomrule
+\end{tabular*}\par}
+また $\eps=0.1$ から $0.0002$ までの 9 点の両側で、$\ell=\lfloor15/\eps\rfloor$ における誤差の隣接比と漸近倍率の差は、絶対値で最大 $7.20\times10^{-15}$ 未満だった。数値的な一致はこの標本に限られる。
+\sect{実行方法}
+Python 3.10 以降で、同梱のスクリプトを次のように実行する。図の再生成時だけ NumPy と Matplotlib を使う。作図を省く場合は末尾の \texttt{--plot} を外す。
+\par{\ttfamily\color{blue}python verify\_ph4\_0016.py --out results --plot\par}
+\sect{参照した資料}
+{\fontsize{9.45pt}{14.5pt}\selectfont
+\href{https://proceedings.mlr.press/v337/ayday26a.html}{\boldjp{Ayday, Yang \& Ghoshdastidar (2026)}}\quad Gaussian Process Limit Reveals Structural Benefits of Graph Transformers. UAI 2026, PMLR 337, pp. 287–327. \href{https://raw.githubusercontent.com/mlresearch/v337/main/assets/ayday26a/ayday26a.pdf}{掲載版 PDF}\quad
+\href{https://arxiv.org/pdf/2603.17569v1}{arXiv:2603.17569v1}\par
+\href{https://github.com/niparato/PaperHoles/blob/330f3f7862999f618cf430b67ec8e03d79f78827/cases/PH4_0016.md}{\boldjp{PaperHoles / PH4\_0016.md}}\quad 2026 年 12 月 20 日の独立検証節、反例 A・B。参照したコミットは \texttt{330f3f78}。本稿の追加評価は同節の修正漸化式から導いた。\par}
+\end{document}

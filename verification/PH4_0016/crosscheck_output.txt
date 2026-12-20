@@ -1,0 +1,29 @@
+$ python crosscheck_ph4_0016.py
+counterexample B: S1 (60) = 428/75, S1 (71) = 4, diff = 128/75, alpha ratio = 1
+counterexample A: S1 (60) = 6, S1 (71) = 4, diff = 2, alpha ratio = 1849/1024
+layer 1 from (53): x1 = 4.4533333333333333333 (334/75 = 4.4533333333333333333 )  y1 = 1.2533333333333333333
+matrix (53) vs scalar recurrence, 8 layers: max |r diff| = 2.67e-51
+l=    100: r = 0.08560126067571613  1-y/x = 0.15770295  L<=z<=U ok  C in [1.196589648281197, 1.196591929220646]  (u - expansion) l^2/log^2 l = nan
+l=   1000: r = 0.02734617425664328  1-y/x = 0.053236533  L<=z<=U ok  C in [1.196590881068118, 1.196590904415611]  (u - expansion) l^2/log^2 l = -0.02005
+l=  10000: r = 0.008658739212573002  1-y/x = 0.01716881811  L<=z<=U ok  C in [1.196590893886024, 1.196590894120282]  (u - expansion) l^2/log^2 l = -0.01742
+l= 100000: r = 0.00273855699229832  1-y/x = 0.00546215556  L<=z<=U ok  C in [1.196590894014843, 1.196590894017186]  (u - expansion) l^2/log^2 l = -0.01591
+l=1000000: r = 0.000866023390079041  1-y/x = 0.001730548085  L<=z<=U ok  C in [1.196590894016132, 1.196590894016155]  (u - expansion) l^2/log^2 l = -0.01493
+first layer with r < 0.01: 7497  first layer with 1 - y/x < 0.01: 29697
+one-step bound: min(P(z')-P(z)-1) = 2.6041e-20  max ratio to 3/(64 z^3) = 0.555555
+one-step bound holds on the grid z = 10^-2 .. 10^8 (1001 points)
+gamma recurrence: first layer with 1 - gamma < 0.01 = 29697
+scaling eps=0.001 t=0.5: F=1-eps 0.9303095 vs 0.934326;  F=1+eps 1.537705 vs 1.540443
+scaling eps=0.001 t=1.0: F=1-eps 0.4828612 vs 0.4845374;  F=1+eps 1.316222 vs 1.317109
+scaling eps=0.001 t=2.0: F=1-eps 0.1666949 vs 0.1672903;  F=1+eps 1.235745 vs 1.236117
+scaling eps=0.0001 t=0.5: F=1-eps 0.933838 vs 0.934326;  F=1+eps 1.540117 vs 1.540443
+scaling eps=0.0001 t=1.0: F=1-eps 0.4843372 vs 0.4845374;  F=1+eps 1.317008 vs 1.317109
+scaling eps=0.0001 t=2.0: F=1-eps 0.1672208 vs 0.1672903;  F=1+eps 1.236079 vs 1.236117
+first layer with r < sqrt(3 eps), eps=1e-2: lower 19, upper 33  (table 19, 33)
+first layer with r < sqrt(3 eps), eps=1e-3: lower 201, upper 344  (table 201, 344)
+first layer with r < sqrt(3 eps), eps=1e-4: lower 2025, upper 3463  (table 2025, 3463)
+first layer with r < sqrt(3 eps), eps=1e-5: lower 20270, upper 34654  (table 20270, 34654)
+first layer with r < sqrt(3 eps), eps=1e-6: lower 202729, upper 346570  (table 202729, 346570)
+uniform expansion, depth 100: max rel. error main term 0.0772, with log and C 0.00214
+uniform expansion, depth 1000: max rel. error main term 0.0104, with log and C 4.17e-5
+uniform expansion, depth 10000: max rel. error main term 0.00128, with log and C 6.65e-7
+PASS

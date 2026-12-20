@@ -1,0 +1,14 @@
+PH4_0016 | exact arithmetic
+A: 4x4 matrix in Q(sqrt(3)), layers 1..8 exact, x1=103/20, y1=17/20
+B: 4x4 matrix in Q(sqrt(3)), layers 1..8 exact, x1=334/75, y1=94/75
+General rational finite-layer checks: 288
+Independent normalized kernel update: gamma checked at 13 layers
+r < 1/100, 1-gamma < 1/100: first layers 7497 29697
+C enclosed: 1.196590894016131 1.196590894016156
+4C/3 enclosed: 1.595454525354842 1.595454525354874
+r(100) enclosed: 0.0856012606757161 0.0856012606757162
+Certified first layers for r < sqrt(3*eps): 12 cases, m=10..10^6
+PH4_0016 | numerical diagnostics, not interval bounds
+Scaling window diagnostics: 28 rows. Max relative errors at n=10000: 6.41470E-4 3.32409E-7
+Geometric-rate diagnostics: 18 rows. Max ratio error: 7.19395E-15
+PASS
