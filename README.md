@@ -531,10 +531,10 @@ This repository lists published papers whose main results appear to fail on expl
 
 | ID | 論文 | 掲載先 | 分類 | 格下げした段 | 外部の査読の確信 |
 |---|---|---|---|---|---|
-| [PH1_067](cases/PH1_067.md) | Automating the Refinement of Reinforcement Learnin | ICLR 2026 | 直せば戻る反例 | 外部の査読 | 中 |
-| [PH1_128](cases/PH1_128.md) | Learning in Zero Sum Markov Games | AAAI 2026 | 証明の穴 | 外部の査読 | 高 |
-| [PH1_141](cases/PH1_141.md) | Policy Newton Algorithm in Reproducing Kernel | ICLR 2026 | 直せば戻る反例 | 外部の査読 | 中 |
-| [PH1_236](cases/PH1_236.md) | Online Robust Planning Under Model Uncertainty | AAAI 2026 | 証明の穴 | 外部の査読 | 高 |
+| [PH1_067](cases/PH1_067.md) | Automating the Refinement of Reinforcement Learning Specifications | ICLR 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH1_128](cases/PH1_128.md) | Learning in Zero-Sum Markov Games: Relaxing Strong Reachability and Mixing Time Assumptions | AAAI 2026 | 証明の穴 | 外部の査読 | 高 |
+| [PH1_141](cases/PH1_141.md) | Policy Newton Algorithm in Reproducing Kernel Hilbert Space | ICLR 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH1_236](cases/PH1_236.md) | Online Robust Planning Under Model Uncertainty: A Sample-Based Approach | AAAI 2026 | 証明の穴 | 外部の査読 | 高 |
 | [PH2_0365](cases/PH2_0365.md) | Flexible Demand Manipulation | EC 2026 | 直せば戻る反例 | 外部の査読 | 高 |
 | [PH2_0419](cases/PH2_0419.md) | FDR-SVM: A Federated Distributionally Robust Support Vector Machine via a Mixture of Wasserstein Balls Ambiguity Set | UAI 2025 | 直せば戻る反例 | 抜き取り検査 | - |
 | [PH2_0531](cases/PH2_0531.md) | Fair Continuous Resource Allocation with Equality of Impact | NeurIPS 2025 | 証明の穴 | 外部の査読 | 中 |

@@ -1,8 +1,8 @@
 paper_id	venue	title	class	external_confidence	case_file	downgraded_by
-PH1_067	ICLR 2026	Automating the Refinement of Reinforcement Learnin	REAL_SECONDARY	中	cases/PH1_067.md	外部の査読
-PH1_128	AAAI 2026	Learning in Zero Sum Markov Games	PROOF_GAP	高	cases/PH1_128.md	外部の査読
-PH1_141	ICLR 2026	Policy Newton Algorithm in Reproducing Kernel	REAL_SECONDARY	中	cases/PH1_141.md	外部の査読
-PH1_236	AAAI 2026	Online Robust Planning Under Model Uncertainty	PROOF_GAP	高	cases/PH1_236.md	外部の査読
+PH1_067	ICLR 2026	Automating the Refinement of Reinforcement Learning Specifications	REAL_SECONDARY	中	cases/PH1_067.md	外部の査読
+PH1_128	AAAI 2026	Learning in Zero-Sum Markov Games: Relaxing Strong Reachability and Mixing Time Assumptions	PROOF_GAP	高	cases/PH1_128.md	外部の査読
+PH1_141	ICLR 2026	Policy Newton Algorithm in Reproducing Kernel Hilbert Space	REAL_SECONDARY	中	cases/PH1_141.md	外部の査読
+PH1_236	AAAI 2026	Online Robust Planning Under Model Uncertainty: A Sample-Based Approach	PROOF_GAP	高	cases/PH1_236.md	外部の査読
 PH2_0365	EC 2026	Flexible Demand Manipulation	REAL_SECONDARY	高	cases/PH2_0365.md	外部の査読
 PH2_0419	UAI 2025	FDR-SVM: A Federated Distributionally Robust Support Vector Machine via a Mixture of Wasserstein Balls Ambiguity Set	REAL_SECONDARY	-	cases/PH2_0419.md	抜き取り検査
 PH2_0531	NeurIPS 2025	Fair Continuous Resource Allocation with Equality of Impact	PROOF_GAP	中	cases/PH2_0531.md	外部の査読
