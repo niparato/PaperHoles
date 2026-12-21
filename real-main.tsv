@@ -26,7 +26,6 @@ PH2_0385	AISTATS 2026	Optimal Local Convergence Rates of Stochastic First-Order 
 PH2_0392	NeurIPS 2025	Tight Lower Bounds and Improved Convergence in Performative Prediction	高	高	cases/PH2_0392.md
 PH2_0407	AISTATS 2026	Beyond Pooling: Matching for Robust Generalization Under Data Heterogeneity	高	高	cases/PH2_0407.md
 PH2_0414	NeurIPS 2025	A Bayesian Approach to Contextual Dynamic Pricing using the Proportional Hazards Model with Discrete Price Data	高	高	cases/PH2_0414.md
-PH2_0419	UAI 2025	FDR-SVM: A Federated Distributionally Robust Support Vector Machine via a Mixture of Wasserstein Balls Ambiguity Set	中	高	cases/PH2_0419.md
 PH2_0441	NeurIPS 2025	Strategyproof Reinforcement Learning from Human Feedback	高	高	cases/PH2_0441.md
 PH2_0443	COLT 2025	Tight Bounds for Noisy Computation of High-Influence Functions, Connectivity, and Threshold	高	高	cases/PH2_0443.md
 PH2_0483	NeurIPS 2025	Risk Bounds For Distributional Regression	高	高	cases/PH2_0483.md
@@ -139,7 +138,6 @@ PH2_2193	AISTATS 2025	Ordered $\mathcalV$-information Growth: A Fresh Perspectiv
 PH2_2212	ICML 2026	Sharp Concentration Bounds for Bundle-Valued Statistics on Manifolds	高	高	cases/PH2_2212.md
 PH2_2247	ICML 2025	Improved Sample Complexity for Private Nonsmooth Nonconvex Optimization	高	高	cases/PH2_2247.md
 PH2_2248	COLT 2026	Recovery of Planted Subgraphs	高	高	cases/PH2_2248.md
-PH2_2301	ICML 2026	Learning General Causal Structures with Hidden Dynamic Process for Climate Analysis	高	中	cases/PH2_2301.md
 PH2_2307	NeurIPS 2025	Accelerating Model-Free Optimization via Averaging of Cost Samples	中	高	cases/PH2_2307.md
 PH2_2309	AISTATS 2026	Convexified Message-Passing Graph Neural Networks	高	高	cases/PH2_2309.md
 PH2_2310	NeurIPS 2025	Composite Flow Matching for Reinforcement Learning with Shifted-Dynamics Data	中	中	cases/PH2_2310.md
@@ -219,7 +217,6 @@ PH2_3741	ICML 2026	A General Framework for Dynamic Consistent Submodular Maximiz
 PH2_3756	ICML 2026	Geometric Coherence Learning for Structuring Value Functions in Plain MDPs	高	高	cases/PH2_3756.md
 PH2_3773	AISTATS 2025	Conditional diffusions for amortized neural posterior estimation	高	高	cases/PH2_3773.md
 PH2_3824	AISTATS 2026	A Modularized Framework for Piecewise-Stationary Restless Bandits	高	高	cases/PH2_3824.md
-PH2_3825	JMLR 2025	Implicit vs Unfolded Graph Neural Networks	高	高	cases/PH2_3825.md
 PH2_3862	ICML 2026	Resilient Coresets and Clustering	高	高	cases/PH2_3862.md
 PH2_3866	ICML 2026	Kernel-based Maximum-of-difference Test for Two-sample Comparison	高	高	cases/PH2_3866.md
 PH2_3917	ICML 2025	Linear Bandits with Partially Observable Features	高	高	cases/PH2_3917.md
@@ -267,7 +264,6 @@ PH2_4538	ICML 2026	FlatLand: Personalized Graph Federated Learning via Tailored 
 PH2_4541	ICML 2026	The Geometry of Projection Heads: Conditioning, Invariance, and Collapse	高	高	cases/PH2_4541.md
 PH2_4544	ICML 2026	Multi-agent imitation learning with function approximation: linear Markov games and beyond	高	高	cases/PH2_4544.md
 PH2_4545	NeurIPS 2025	Learning to Generalize: An Information Perspective on Neural Processes	高	高	cases/PH2_4545.md
-PH2_4548	ALT 2026	Complexity of Vector-valued Prediction: From Linear Models to Stochastic Convex Optimization	高	高	cases/PH2_4548.md
 PH2_4556	ICML 2026	Convex Basins in Single-Index Model Loss Landscapes: Applications to Robust Recovery under Strong Adversarial Corruption	高	高	cases/PH2_4556.md
 PH2_4557	ICML 2026	Formal Concept Lattices are Good Semantic Scaffolds for Concept-Based Learning	高	中	cases/PH2_4557.md
 PH2_4561	ICML 2025	Observation Interference in Partially Observable Assistance Games	高	高	cases/PH2_4561.md
@@ -346,7 +342,6 @@ PH2_6007	UAI 2026	Long term sequential decision making under risk	高	高	cases/
 PH2_6012	NeurIPS 2025	$O(\sqrt{T})$ Static Regret and Instance Dependent Constraint Violation for Constrained Online Convex Optimization	高	高	cases/PH2_6012.md
 PH2_6016	NeurIPS 2025	Aligning by Misaligning: Boundary-aware Curriculum Learning for Multimodal Alignment	高	高	cases/PH2_6016.md
 PH2_6031	ICML 2025	On the Clean Generalization and Robust Overfitting in Adversarial Training from Two Theoretical Views: Representation Complexity and Training Dynamics	高	高	cases/PH2_6031.md
-PH2_6050	JMLR 2026	Clustering and Pruning in Causal Data Fusion	高	高	cases/PH2_6050.md
 PH2_6116	NeurIPS 2025	Multi-View Oriented GPLVM: Expressiveness and Efficiency	高	高	cases/PH2_6116.md
 PH2_6133	ICML 2025	Guarantees of a Preconditioned Subgradient Algorithm for Overparameterized Asymmetric Low-rank Matrix Recovery	高	高	cases/PH2_6133.md
 PH2_6186	AISTATS 2026	Incoherence in Goal-Conditioned Autoregressive Models	高	高	cases/PH2_6186.md
@@ -454,7 +449,6 @@ PH2_9568	ICML 2026	Cross-task Calibration for Asynchronous Federated Continual L
 PH2_9608	ICML 2025	When Maximum Entropy Misleads Policy Optimization	高	高	cases/PH2_9608.md
 PH2_9678	ITCS 2026	Symmetric Algebraic Circuits and Homomorphism Polynomials	高	高	cases/PH2_9678.md
 PH2_9797	ICML 2025	On the Statistical Mechanisms of Distributional Compositional Generalization	高	高	cases/PH2_9797.md
-PH2_9864	JMLR 2025	Efficient Online Prediction for High-Dimensional Time Series via Joint Tensor Tucker Decomposition	高	高	cases/PH2_9864.md
 PH2_9957	ISAAC 2025	Compressibility Measures and Succinct Data Structures for Piecewise Linear Approximations	高	高	cases/PH2_9957.md
 PH2_9989	UAI 2026	A Sobering Look at Tabular Data Generation via Probabilistic Circuits	高	高	cases/PH2_9989.md
 PH3_10537	EuJC 2026	Unimodality and cluster algebras from surfaces	高	高	cases/PH3_10537.md

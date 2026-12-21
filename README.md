@@ -6,21 +6,22 @@ AI・強化学習・理論計算機科学の会議録と、組合せ論の雑誌
 ## AI を使っています
 
 - 反例と証明の穴を探す作業と、その査読は、複数の AI が行いました。
-- ここに載せたのは、主結果への反例と判定した論文のうち、論文を読み直す外部の査読 (別の AI) でも反例が維持された物と、主結果は崩れないが外部の査読でも誤り (直せば戻る反例か証明の穴) とされた物だけです。
+- ここに載せたのは、主結果への反例と判定した論文のうち、論文を読み直す外部の査読 (別の AI) でも反例が維持された物と、主結果は崩れないが外部の査読か抜き取り検査で誤り (直せば戻る反例か証明の穴) とされた物だけです。
+- 2026-12-21 時点の一覧の 463 本から無作為に 60 本を選び、別の AI が論文の本文から反例を正確な計算で確かめ直しました。54 本 (90%、95% 信頼区間 80%〜95%) は主結果への反例のまま残りました。残りの 6 本は主結果への反例の一覧から外しました。4 本は主結果ではない誤りで、2 本は反例が論文の前提を破っていました。
 - 人の専門家による確認はしていません。誤りを含みうるので、引用や判断の前に、各 case ファイルの反例を論文と照らして確かめてください。
 - 誤りに気づいた方や著者の方は、Issue で知らせてください。
 
-This repository lists published papers whose main results appear to fail on explicit counterexamples. The search and the reviews were done by AI models, and every entry was also kept by an independent external AI review that re-read the paper. No human expert has checked these entries, so they may contain mistakes. Please check each counterexample against the paper before relying on it. Corrections from authors and readers are welcome as Issues.
+This repository lists published papers whose main results appear to fail on explicit counterexamples. The search and the reviews were done by AI models, and every entry was also kept by an independent external AI review that re-read the paper. A random sample of 60 of the 463 entries listed on 2026-12-21 was re-checked by another AI from the paper text with exact computation: 54 were kept (90%, 95% interval 80% to 95%), and the other 6 were moved out of the main list. No human expert has checked these entries, so they may contain mistakes. Please check each counterexample against the paper before relying on it. Corrections from authors and readers are welcome as Issues.
 
-## 数 (2026-12-20 時点)
+## 数 (2026-12-21 時点)
 
 | 弾 | 対象にした論文 | 主結果への反例 | うち外部の査読の確信が高い物 | 主結果ではない誤り |
 |---|---:|---:|---:|---:|
 | 第 1 弾 (強化学習を中心にした会議録) | 287 | 17 | 13 | 4 |
-| 第 2 弾 (AI と理論計算機科学の会議録と雑誌) | 9,712 | 441 | 420 | 87 |
+| 第 2 弾 (AI と理論計算機科学の会議録と雑誌) | 9,712 | 435 | 415 | 91 |
 | 第 3 弾 (組合せ論の雑誌) | 890 | 1 | 1 | 1 |
 | 第 4 弾 (2025〜26 年の受賞論文と NeurIPS 2026 のオーラル) | 67 | 4 | 4 | 0 |
-| 計 | 10,956 | 463 | 438 | 92 |
+| 計 | 10,956 | 457 | 433 | 96 |
 
 ## case ファイルの見方
 
@@ -30,10 +31,11 @@ This repository lists published papers whose main results appear to fail on expl
 - 反論: 反例と、その計算
 - 反対尋問: 別の査読者が、反例を崩そうとして確かめた記録
 - 外部の査読: 論文を読み直した外部の査読の判定と確信
+- 抜き取り検査: 無作為に選んで確かめ直した結果 (一部の case だけ)
 - 本文の「探索 A〜D」は、別々に行った AI の穴探しの印です。論文の PDF と元の資料は入れていません。
 - 一部の論文には、反例を計算し直した台本があります ([検算の台本](verification/))。
 
-## 主結果への反例：463 本
+## 主結果への反例：457 本
 
 [表 (TSV)](real-main.tsv)
 
@@ -59,7 +61,7 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH1_233](cases/PH1_233.md) | Finite-time Convergence Analysis of Actor-Critic with Evolving Reward | ICML 2026 | 高 |
 | [PH1_286](cases/PH1_286.md) | Procurement Auctions with Predictions: Improved Frugality for Facility Location | NeurIPS 2025 | 高 |
 
-### 第 2 弾 (AI と理論計算機科学の会議録と雑誌)：441 本
+### 第 2 弾 (AI と理論計算機科学の会議録と雑誌)：435 本
 
 | ID | 論文 | 掲載先 | 外部の査読の確信 |
 |---|---|---|---|
@@ -73,7 +75,6 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_0392](cases/PH2_0392.md) | Tight Lower Bounds and Improved Convergence in Performative Prediction | NeurIPS 2025 | 高 |
 | [PH2_0407](cases/PH2_0407.md) | Beyond Pooling: Matching for Robust Generalization Under Data Heterogeneity | AISTATS 2026 | 高 |
 | [PH2_0414](cases/PH2_0414.md) | A Bayesian Approach to Contextual Dynamic Pricing using the Proportional Hazards Model with Discrete Price Data | NeurIPS 2025 | 高 |
-| [PH2_0419](cases/PH2_0419.md) | FDR-SVM: A Federated Distributionally Robust Support Vector Machine via a Mixture of Wasserstein Balls Ambiguity Set | UAI 2025 | 高 |
 | [PH2_0441](cases/PH2_0441.md) | Strategyproof Reinforcement Learning from Human Feedback | NeurIPS 2025 | 高 |
 | [PH2_0443](cases/PH2_0443.md) | Tight Bounds for Noisy Computation of High-Influence Functions, Connectivity, and Threshold | COLT 2025 | 高 |
 | [PH2_0483](cases/PH2_0483.md) | Risk Bounds For Distributional Regression | NeurIPS 2025 | 高 |
@@ -186,7 +187,6 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_2212](cases/PH2_2212.md) | Sharp Concentration Bounds for Bundle-Valued Statistics on Manifolds | ICML 2026 | 高 |
 | [PH2_2247](cases/PH2_2247.md) | Improved Sample Complexity for Private Nonsmooth Nonconvex Optimization | ICML 2025 | 高 |
 | [PH2_2248](cases/PH2_2248.md) | Recovery of Planted Subgraphs | COLT 2026 | 高 |
-| [PH2_2301](cases/PH2_2301.md) | Learning General Causal Structures with Hidden Dynamic Process for Climate Analysis | ICML 2026 | 中 |
 | [PH2_2307](cases/PH2_2307.md) | Accelerating Model-Free Optimization via Averaging of Cost Samples | NeurIPS 2025 | 高 |
 | [PH2_2309](cases/PH2_2309.md) | Convexified Message-Passing Graph Neural Networks | AISTATS 2026 | 高 |
 | [PH2_2310](cases/PH2_2310.md) | Composite Flow Matching for Reinforcement Learning with Shifted-Dynamics Data | NeurIPS 2025 | 中 |
@@ -266,7 +266,6 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_3756](cases/PH2_3756.md) | Geometric Coherence Learning for Structuring Value Functions in Plain MDPs | ICML 2026 | 高 |
 | [PH2_3773](cases/PH2_3773.md) | Conditional diffusions for amortized neural posterior estimation | AISTATS 2025 | 高 |
 | [PH2_3824](cases/PH2_3824.md) | A Modularized Framework for Piecewise-Stationary Restless Bandits | AISTATS 2026 | 高 |
-| [PH2_3825](cases/PH2_3825.md) | Implicit vs Unfolded Graph Neural Networks | JMLR 2025 | 高 |
 | [PH2_3862](cases/PH2_3862.md) | Resilient Coresets and Clustering | ICML 2026 | 高 |
 | [PH2_3866](cases/PH2_3866.md) | Kernel-based Maximum-of-difference Test for Two-sample Comparison | ICML 2026 | 高 |
 | [PH2_3917](cases/PH2_3917.md) | Linear Bandits with Partially Observable Features | ICML 2025 | 高 |
@@ -314,7 +313,6 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_4541](cases/PH2_4541.md) | The Geometry of Projection Heads: Conditioning, Invariance, and Collapse | ICML 2026 | 高 |
 | [PH2_4544](cases/PH2_4544.md) | Multi-agent imitation learning with function approximation: linear Markov games and beyond | ICML 2026 | 高 |
 | [PH2_4545](cases/PH2_4545.md) | Learning to Generalize: An Information Perspective on Neural Processes | NeurIPS 2025 | 高 |
-| [PH2_4548](cases/PH2_4548.md) | Complexity of Vector-valued Prediction: From Linear Models to Stochastic Convex Optimization | ALT 2026 | 高 |
 | [PH2_4556](cases/PH2_4556.md) | Convex Basins in Single-Index Model Loss Landscapes: Applications to Robust Recovery under Strong Adversarial Corruption | ICML 2026 | 高 |
 | [PH2_4557](cases/PH2_4557.md) | Formal Concept Lattices are Good Semantic Scaffolds for Concept-Based Learning | ICML 2026 | 中 |
 | [PH2_4561](cases/PH2_4561.md) | Observation Interference in Partially Observable Assistance Games | ICML 2025 | 高 |
@@ -393,7 +391,6 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_6012](cases/PH2_6012.md) | $O(\sqrt{T})$ Static Regret and Instance Dependent Constraint Violation for Constrained Online Convex Optimization | NeurIPS 2025 | 高 |
 | [PH2_6016](cases/PH2_6016.md) | Aligning by Misaligning: Boundary-aware Curriculum Learning for Multimodal Alignment | NeurIPS 2025 | 高 |
 | [PH2_6031](cases/PH2_6031.md) | On the Clean Generalization and Robust Overfitting in Adversarial Training from Two Theoretical Views: Representation Complexity and Training Dynamics | ICML 2025 | 高 |
-| [PH2_6050](cases/PH2_6050.md) | Clustering and Pruning in Causal Data Fusion | JMLR 2026 | 高 |
 | [PH2_6116](cases/PH2_6116.md) | Multi-View Oriented GPLVM: Expressiveness and Efficiency | NeurIPS 2025 | 高 |
 | [PH2_6133](cases/PH2_6133.md) | Guarantees of a Preconditioned Subgradient Algorithm for Overparameterized Asymmetric Low-rank Matrix Recovery | ICML 2025 | 高 |
 | [PH2_6186](cases/PH2_6186.md) | Incoherence in Goal-Conditioned Autoregressive Models | AISTATS 2026 | 高 |
@@ -501,7 +498,6 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_9608](cases/PH2_9608.md) | When Maximum Entropy Misleads Policy Optimization | ICML 2025 | 高 |
 | [PH2_9678](cases/PH2_9678.md) | Symmetric Algebraic Circuits and Homomorphism Polynomials | ITCS 2026 | 高 |
 | [PH2_9797](cases/PH2_9797.md) | On the Statistical Mechanisms of Distributional Compositional Generalization | ICML 2025 | 高 |
-| [PH2_9864](cases/PH2_9864.md) | Efficient Online Prediction for High-Dimensional Time Series via Joint Tensor Tucker Decomposition | JMLR 2025 | 高 |
 | [PH2_9957](cases/PH2_9957.md) | Compressibility Measures and Succinct Data Structures for Piecewise Linear Approximations | ISAAC 2025 | 高 |
 | [PH2_9989](cases/PH2_9989.md) | A Sobering Look at Tabular Data Generation via Probabilistic Circuits | UAI 2026 | 高 |
 
@@ -520,104 +516,117 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH4_1017](cases/PH4_1017.md) | Binding Multiple Modalities via Multimodal Wasserstein Barycenter | NeurIPS 2026 | 高 |
 | [PH4_1106](cases/PH4_1106.md) | Can In-Context Learning Support Intrinsic Curiosity? | NeurIPS 2026 | 高 |
 
-## 主結果ではないが、外部の査読でも誤りとされた物：92 本
+## 主結果ではないが、外部の査読か抜き取り検査で誤りとされた物：96 本
 
-主結果への反例と判定していたが、外部の査読で、主結果までは崩れない (自然な直しで戻る、または証明の一歩に穴がある) と判定された論文です。番号付きの主張が印刷どおりでは成り立たない点は、外部の査読でも認められています。[表 (TSV)](secondary.tsv)
+主結果への反例と判定していたが、外部の査読か抜き取り検査で、主結果までは崩れない (自然な直しで戻る、または証明の一歩に穴がある) と判定された論文です。番号付きの主張が印刷どおりでは成り立たない点は、格下げを決めた外部の査読か抜き取り検査でも認められています。[表 (TSV)](secondary.tsv)
 
-| ID | 論文 | 掲載先 | 分類 | 外部の査読の確信 |
-|---|---|---|---|---|
-| [PH1_067](cases/PH1_067.md) | Automating the Refinement of Reinforcement Learnin | ICLR 2026 | 直せば戻る反例 | 中 |
-| [PH1_128](cases/PH1_128.md) | Learning in Zero Sum Markov Games | AAAI 2026 | 証明の穴 | 高 |
-| [PH1_141](cases/PH1_141.md) | Policy Newton Algorithm in Reproducing Kernel | ICLR 2026 | 直せば戻る反例 | 中 |
-| [PH1_236](cases/PH1_236.md) | Online Robust Planning Under Model Uncertainty | AAAI 2026 | 証明の穴 | 高 |
-| [PH2_0365](cases/PH2_0365.md) | Flexible Demand Manipulation | EC 2026 | 直せば戻る反例 | 高 |
-| [PH2_0531](cases/PH2_0531.md) | Fair Continuous Resource Allocation with Equality of Impact | NeurIPS 2025 | 証明の穴 | 中 |
-| [PH2_0535](cases/PH2_0535.md) | A Unified Framework for Variable Selection in Model-Based Clustering with Missing Not at Random | NeurIPS 2025 | 証明の穴 | 高 |
-| [PH2_0621](cases/PH2_0621.md) | What and How does In-Context Learning Learn? Bayesian Model Averaging, Parameterization, and Generalization | AISTATS 2025 | 証明の穴 | 中 |
-| [PH2_0852](cases/PH2_0852.md) | Causal discovery in mixed additive noise models | AISTATS 2025 | 証明の穴 | 中 |
-| [PH2_1074](cases/PH2_1074.md) | EVODiff: Entropy-aware Variance Optimized Diffusion Inference | NeurIPS 2025 | 証明の穴 | 高 |
-| [PH2_1159](cases/PH2_1159.md) | Online robust locally differentially private learning for nonparametric regression | NeurIPS 2025 | 直せば戻る反例 | 高 |
-| [PH2_1205](cases/PH2_1205.md) | Consistent PCA and Spectral Clustering | AISTATS 2026 | 直せば戻る反例 | 中 |
-| [PH2_1234](cases/PH2_1234.md) | Adam Reduces a Unique Form of Sharpness: Theoretical Insights Near the Minimizer Manifold | NeurIPS 2025 | 直せば戻る反例 | 中 |
-| [PH2_1274](cases/PH2_1274.md) | Finding Interior Optimum of Black-box Constrained Objective with Bayesian Optimization | UAI 2025 | 証明の穴 | 中 |
-| [PH2_1396](cases/PH2_1396.md) | Embedding Network Autoregression for Time Series Analysis and Causal Peer Effect Inference | JMLR 2026 | 直せば戻る反例 | 中 |
-| [PH2_1412](cases/PH2_1412.md) | Continuous-time Riemannian SGD and SVRG Flows on Wasserstein Probabilistic Space | NeurIPS 2025 | 証明の穴 | 高 |
-| [PH2_1577](cases/PH2_1577.md) | Scalable Valuation of Human Feedback through Provably Robust Model Alignment | NeurIPS 2025 | 証明の穴 | 高 |
-| [PH2_1652](cases/PH2_1652.md) | Towards Unified Native Spaces in Kernel Methods | JMLR 2025 | 直せば戻る反例 | 高 |
-| [PH2_1737](cases/PH2_1737.md) | Unbalanced Optimal Total Variation Transport: A Theoretical Approach to Spatial Resource Allocation Problems | NeurIPS 2025 | 直せば戻る反例 | 高 |
-| [PH2_1771](cases/PH2_1771.md) | Consistency of Augmentation Graph and Network Approximability in Contrastive Learning | JMLR 2026 | 証明の穴 | 高 |
-| [PH2_1782](cases/PH2_1782.md) | On the Convergence of Stochastic Smoothed Multi-Level Compositional Gradient Descent Ascent | NeurIPS 2025 | 直せば戻る反例 | 中 |
-| [PH2_1825](cases/PH2_1825.md) | Utility Boundary of Dataset Distillation: Scaling and Coverage Laws | ICML 2026 | 証明の穴 | 高 |
-| [PH2_1885](cases/PH2_1885.md) | Provably Efficient RL under Episode-Wise Safety in Constrained MDPs with Linear Function Approximation | NeurIPS 2025 | 直せば戻る反例 | 高 |
-| [PH2_1886](cases/PH2_1886.md) | Pure and Strong Nash Equilibrium Computation in Compactly Representable Aggregate Games | UAI 2025 | 直せば戻る反例 | 中 |
-| [PH2_2202](cases/PH2_2202.md) | Data- and Variance-dependent Regret Bounds for Online Tabular MDPs | ICML 2026 | 証明の穴 | 中 |
-| [PH2_2220](cases/PH2_2220.md) | Adversarial generalization of unfolding (model-based) networks | NeurIPS 2025 | 証明の穴 | 中 |
-| [PH2_2223](cases/PH2_2223.md) | Adversarial Training in High-Dimensional Regression: Generated Data and Neural Networks | AISTATS 2025 | 証明の穴 | 高 |
-| [PH2_2232](cases/PH2_2232.md) | Generalization Bounds for Kolmogorov-Arnold Networks (KANs) and Enhanced KANs with Lower Lipschitz Complexity | NeurIPS 2025 | 直せば戻る反例 | 高 |
-| [PH2_2326](cases/PH2_2326.md) | ENSUR: Equitable and Statistically Unbiased Recommendation | ICML 2025 | 直せば戻る反例 | 高 |
-| [PH2_2438](cases/PH2_2438.md) | Gradient Regularized Natural Gradients | AISTATS 2026 | 直せば戻る反例 | 高 |
-| [PH2_2474](cases/PH2_2474.md) | Estimating Hitting Times Locally at Scale | NeurIPS 2025 | 直せば戻る反例 | 高 |
-| [PH2_2478](cases/PH2_2478.md) | FedCCA: Federated Canonical Correlation Analysis | AISTATS 2026 | 直せば戻る反例 | 高 |
-| [PH2_2479](cases/PH2_2479.md) | TRACE: Trajectory Recovery for Continuous Mechanism Evolution in Causal Representation Learning | ICML 2026 | 証明の穴 | 中 |
-| [PH2_2697](cases/PH2_2697.md) | Robust Offline Policy Learning with Observational Data from Multiple Sources | AISTATS 2025 | 直せば戻る反例 | 高 |
-| [PH2_2707](cases/PH2_2707.md) | Computational Intractability of Strategizing against Online Learners | COLT 2025 | 証明の穴 | 高 |
-| [PH2_2800](cases/PH2_2800.md) | Optimization for Neural Operators can Benefit from Width | ICML 2025 | 証明の穴 | 中 |
-| [PH2_2818](cases/PH2_2818.md) | MIRO: MultI-Reward cOnditioned pretraining improves T2I quality and efficiency | ICML 2026 | 直せば戻る反例 | 中 |
-| [PH2_2822](cases/PH2_2822.md) | DualCOIL: Offline Imitation Learning from Contrasting Demonstrations | ICML 2026 | 直せば戻る反例 | 高 |
-| [PH2_2987](cases/PH2_2987.md) | Structure-Aware Spectral Sparsification via Uniform Edge Sampling | NeurIPS 2025 | 直せば戻る反例 | 中 |
-| [PH2_3110](cases/PH2_3110.md) | An Improved Algorithm for Adversarial Linear Contextual Bandits via Reduction | NeurIPS 2025 | 直せば戻る反例 | 高 |
-| [PH2_3153](cases/PH2_3153.md) | One-Pass Feature Evolvable Learning with Theoretical Guarantees | ICML 2025 | 直せば戻る反例 | 高 |
-| [PH2_3273](cases/PH2_3273.md) | Composing Linear Layers from Irreducibles | NeurIPS 2025 | 直せば戻る反例 | 中 |
-| [PH2_3762](cases/PH2_3762.md) | A Direct Second-Order Method for Solving Two-Player Zero-Sum Games | ICML 2026 | 証明の穴 | 高 |
-| [PH2_3949](cases/PH2_3949.md) | Efficient Bisection Projection to Ensure Neural-Network Solution Feasibility for Optimization over General Set | ICML 2025 | 直せば戻る反例 | 高 |
-| [PH2_3997](cases/PH2_3997.md) | Harmful Overfitting in Sobolev Spaces | ICML 2026 | 直せば戻る反例 | 高 |
-| [PH2_4025](cases/PH2_4025.md) | Extrapolation-Aware Nonparametric Statistical Inference | JMLR 2026 | 直せば戻る反例 | 中 |
-| [PH2_4179](cases/PH2_4179.md) | Diversity By Design: Leveraging Distribution Matching for Offline Model-Based Optimization | ICML 2025 | 直せば戻る反例 | 中 |
-| [PH2_4319](cases/PH2_4319.md) | Formalizing Learning from Language Feedback with Provable Guarantees | ICML 2026 | 直せば戻る反例 | 中 |
-| [PH2_4484](cases/PH2_4484.md) | Approximation Rates for Schrödinger Bridge Potentials via Fixed-Point ERM | UAI 2026 | 証明の穴 | 高 |
-| [PH2_4584](cases/PH2_4584.md) | High-order Interactions Modeling for Interpretable Multi-Agent Q-Learning | NeurIPS 2025 | 直せば戻る反例 | 高 |
-| [PH2_4647](cases/PH2_4647.md) | Zeroth-Order Non-Log-Concave Sampling with Variance Reduction and Applications to Inverse Problems | ICML 2026 | 直せば戻る反例 | 中 |
-| [PH2_4707](cases/PH2_4707.md) | Learning Partial Concept Classes and Universal Rates Under Massart Noise | ICML 2026 | 直せば戻る反例 | 中 |
-| [PH2_4905](cases/PH2_4905.md) | Mind the Gap: a Spectral Analysis of Rank Collapse and Signal Propagation in Attention Layers | ICML 2025 | 直せば戻る反例 | 中 |
-| [PH2_5154](cases/PH2_5154.md) | Calm Composite Losses: Being Improper Yet Proper Composite | AISTATS 2025 | 直せば戻る反例 | 中 |
-| [PH2_5280](cases/PH2_5280.md) | HiPoNet: A Multi-View Simplicial Complex Network for High Dimensional Point-Cloud and Single-Cell data | NeurIPS 2025 | 直せば戻る反例 | 中 |
-| [PH2_5518](cases/PH2_5518.md) | A Square Peg in a Square Hole: Meta-Expert for Long-Tailed Semi-Supervised Learning | ICML 2025 | 証明の穴 | 高 |
-| [PH2_5772](cases/PH2_5772.md) | Near-Optimal Dropout-Robust Sortiton | AISTATS 2026 | 直せば戻る反例 | 高 |
-| [PH2_5900](cases/PH2_5900.md) | Accelerating Constrained Sampling: A Large Deviations Approach | JMLR 2026 | 直せば戻る反例 | 高 |
-| [PH2_5954](cases/PH2_5954.md) | Reinforcement Learning for Infinite-Dimensional Systems | JMLR 2025 | 直せば戻る反例 | 中 |
-| [PH2_6077](cases/PH2_6077.md) | Optimal Survey Design for Private Mean Estimation | ICML 2025 | 直せば戻る反例 | 高 |
-| [PH2_6143](cases/PH2_6143.md) | Dynamics-Aligned Latent Imagination in Contextual World Models for Zero-Shot Generalization | NeurIPS 2025 | 証明の穴 | 高 |
-| [PH2_6190](cases/PH2_6190.md) | Hyperbolic Belief Propagation | UAI 2026 | 直せば戻る反例 | 高 |
-| [PH2_6251](cases/PH2_6251.md) | Measuring Representational Shifts in Continual Learning: A Linear Transformation Perspective | ICML 2025 | 直せば戻る反例 | 中 |
-| [PH2_6284](cases/PH2_6284.md) | Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations | UAI 2025 | 直せば戻る反例 | 高 |
-| [PH2_6286](cases/PH2_6286.md) | Merge to Remember: Sharpness-Aware Isotropic Merging for Continual Learning | ICML 2026 | 直せば戻る反例 | 中 |
-| [PH2_6303](cases/PH2_6303.md) | A Geometry-Aware Metric for Mode Collapse in Time Series Generative Models | NeurIPS 2025 | 直せば戻る反例 | 高 |
-| [PH2_6340](cases/PH2_6340.md) | Balancing Model Efficiency and Performance: Adaptive Pruner for Long-tailed Data | ICML 2025 | 直せば戻る反例 | 中 |
-| [PH2_6418](cases/PH2_6418.md) | HDFlow: Hierarchical Diffusion-Flow Planning for Long-horizon Tasks | ICML 2026 | 直せば戻る反例 | 高 |
-| [PH2_6524](cases/PH2_6524.md) | CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels | ICML 2026 | 直せば戻る反例 | 高 |
-| [PH2_6543](cases/PH2_6543.md) | Learning Chern Numbers of Multiband Topological Insulators with Gauge Equivariant Neural Networks | NeurIPS 2025 | 直せば戻る反例 | 高 |
-| [PH2_6563](cases/PH2_6563.md) | AF-UMC: An Alignment-Free Fusion Framework for Unaligned Multi-View Clustering | NeurIPS 2025 | 直せば戻る反例 | 高 |
-| [PH2_6664](cases/PH2_6664.md) | Geometric Median (GM) Matching for Robust k-Subset Selection from Noisy Data | ICML 2025 | 直せば戻る反例 | 高 |
-| [PH2_6780](cases/PH2_6780.md) | GAMMA: Gated Multi-hop Message Passing for Homophily-Agnostic Node Representation in GNNs | NeurIPS 2025 | 直せば戻る反例 | 高 |
-| [PH2_6844](cases/PH2_6844.md) | Root Cause Analysis of Failures from Partial Causal Structures | UAI 2025 | 証明の穴 | 中 |
-| [PH2_6868](cases/PH2_6868.md) | HYGMA: Hypergraph Coordination Networks with Dynamic Grouping for Multi-Agent Reinforcement Learning | ICML 2025 | 直せば戻る反例 | 中 |
-| [PH2_6889](cases/PH2_6889.md) | The Perception–Physics Paradox: Probing Scientific Alignment with TC-Bench | ICML 2026 | 直せば戻る反例 | 中 |
-| [PH2_6951](cases/PH2_6951.md) | AdaS: Adaptive Gradient Descent for Spiking Transformers | ICML 2026 | 直せば戻る反例 | 中 |
-| [PH2_7050](cases/PH2_7050.md) | Decoupled SGDA for Games with Intermittent Strategy Communication | ICML 2025 | 直せば戻る反例 | 高 |
-| [PH2_7171](cases/PH2_7171.md) | Volume-Aware Distance for Robust Similarity Learning | ICML 2025 | 直せば戻る反例 | 中 |
-| [PH2_7222](cases/PH2_7222.md) | Active Feature Acquisition for Personalised Treatment Assignment | AISTATS 2025 | 直せば戻る反例 | 高 |
-| [PH2_7224](cases/PH2_7224.md) | Connectivity Oracle Under Vertex Failures by Shortcutting Unbreakable Decomposition | ICALP 2026 | 直せば戻る反例 | 高 |
-| [PH2_7233](cases/PH2_7233.md) | Towards Rule-Based Knowledge Sharing in Federated Learning | ICML 2026 | 直せば戻る反例 | 高 |
-| [PH2_8611](cases/PH2_8611.md) | SCOUT: Cyclic Causal Discovery Under Soft Interventions with Unknown Targets | ICML 2026 | 証明の穴 | 高 |
-| [PH2_8701](cases/PH2_8701.md) | Gradient Aligned Regression via Pairwise Losses | ICML 2025 | 直せば戻る反例 | 中 |
-| [PH2_8808](cases/PH2_8808.md) | Implicit Learning for Reasoning in First-Order Probabilistic Logic | UAI 2026 | 直せば戻る反例 | 高 |
-| [PH2_9068](cases/PH2_9068.md) | SGD Jittering: A Training Strategy for Robust and Accurate Model-Based Architectures | ICML 2025 | 直せば戻る反例 | 中 |
-| [PH2_9075](cases/PH2_9075.md) | GPEN: Global Position Encoding Network for Enhanced Subgraph Representation Learning | ICML 2025 | 直せば戻る反例 | 中 |
-| [PH2_9216](cases/PH2_9216.md) | Conditional Clifford-Steerable CNNs for PDE Modeling | ICML 2026 | 直せば戻る反例 | 高 |
-| [PH2_9645](cases/PH2_9645.md) | Non-Parametric Optimization for Scalable Learning in Stochastic Decision Problems | ICML 2026 | 直せば戻る反例 | 高 |
-| [PH2_9880](cases/PH2_9880.md) | Learning to Watch: Active Video Anomaly Understanding via Interleaved Policy Optimization | ICML 2026 | 直せば戻る反例 | 高 |
-| [PH2_9938](cases/PH2_9938.md) | PID-Controlled Constrained RL for Hub-based Joint Pricing, Dispatching, and Routing with Service Guarantees | IJCAI 2026 | 証明の穴 | 中 |
-| [PH3_10352](cases/PH3_10352.md) | On metacyclic p-group codes | DM 2026 | 直せば戻る反例 | 中 |
+| ID | 論文 | 掲載先 | 分類 | 格下げした段 | 外部の査読の確信 |
+|---|---|---|---|---|---|
+| [PH1_067](cases/PH1_067.md) | Automating the Refinement of Reinforcement Learnin | ICLR 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH1_128](cases/PH1_128.md) | Learning in Zero Sum Markov Games | AAAI 2026 | 証明の穴 | 外部の査読 | 高 |
+| [PH1_141](cases/PH1_141.md) | Policy Newton Algorithm in Reproducing Kernel | ICLR 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH1_236](cases/PH1_236.md) | Online Robust Planning Under Model Uncertainty | AAAI 2026 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_0365](cases/PH2_0365.md) | Flexible Demand Manipulation | EC 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_0419](cases/PH2_0419.md) | FDR-SVM: A Federated Distributionally Robust Support Vector Machine via a Mixture of Wasserstein Balls Ambiguity Set | UAI 2025 | 直せば戻る反例 | 抜き取り検査 | - |
+| [PH2_0531](cases/PH2_0531.md) | Fair Continuous Resource Allocation with Equality of Impact | NeurIPS 2025 | 証明の穴 | 外部の査読 | 中 |
+| [PH2_0535](cases/PH2_0535.md) | A Unified Framework for Variable Selection in Model-Based Clustering with Missing Not at Random | NeurIPS 2025 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_0621](cases/PH2_0621.md) | What and How does In-Context Learning Learn? Bayesian Model Averaging, Parameterization, and Generalization | AISTATS 2025 | 証明の穴 | 外部の査読 | 中 |
+| [PH2_0852](cases/PH2_0852.md) | Causal discovery in mixed additive noise models | AISTATS 2025 | 証明の穴 | 外部の査読 | 中 |
+| [PH2_1074](cases/PH2_1074.md) | EVODiff: Entropy-aware Variance Optimized Diffusion Inference | NeurIPS 2025 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_1159](cases/PH2_1159.md) | Online robust locally differentially private learning for nonparametric regression | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_1205](cases/PH2_1205.md) | Consistent PCA and Spectral Clustering | AISTATS 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_1234](cases/PH2_1234.md) | Adam Reduces a Unique Form of Sharpness: Theoretical Insights Near the Minimizer Manifold | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_1274](cases/PH2_1274.md) | Finding Interior Optimum of Black-box Constrained Objective with Bayesian Optimization | UAI 2025 | 証明の穴 | 外部の査読 | 中 |
+| [PH2_1396](cases/PH2_1396.md) | Embedding Network Autoregression for Time Series Analysis and Causal Peer Effect Inference | JMLR 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_1412](cases/PH2_1412.md) | Continuous-time Riemannian SGD and SVRG Flows on Wasserstein Probabilistic Space | NeurIPS 2025 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_1577](cases/PH2_1577.md) | Scalable Valuation of Human Feedback through Provably Robust Model Alignment | NeurIPS 2025 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_1652](cases/PH2_1652.md) | Towards Unified Native Spaces in Kernel Methods | JMLR 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_1737](cases/PH2_1737.md) | Unbalanced Optimal Total Variation Transport: A Theoretical Approach to Spatial Resource Allocation Problems | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_1771](cases/PH2_1771.md) | Consistency of Augmentation Graph and Network Approximability in Contrastive Learning | JMLR 2026 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_1782](cases/PH2_1782.md) | On the Convergence of Stochastic Smoothed Multi-Level Compositional Gradient Descent Ascent | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_1825](cases/PH2_1825.md) | Utility Boundary of Dataset Distillation: Scaling and Coverage Laws | ICML 2026 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_1885](cases/PH2_1885.md) | Provably Efficient RL under Episode-Wise Safety in Constrained MDPs with Linear Function Approximation | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_1886](cases/PH2_1886.md) | Pure and Strong Nash Equilibrium Computation in Compactly Representable Aggregate Games | UAI 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_2202](cases/PH2_2202.md) | Data- and Variance-dependent Regret Bounds for Online Tabular MDPs | ICML 2026 | 証明の穴 | 外部の査読 | 中 |
+| [PH2_2220](cases/PH2_2220.md) | Adversarial generalization of unfolding (model-based) networks | NeurIPS 2025 | 証明の穴 | 外部の査読 | 中 |
+| [PH2_2223](cases/PH2_2223.md) | Adversarial Training in High-Dimensional Regression: Generated Data and Neural Networks | AISTATS 2025 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_2232](cases/PH2_2232.md) | Generalization Bounds for Kolmogorov-Arnold Networks (KANs) and Enhanced KANs with Lower Lipschitz Complexity | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_2326](cases/PH2_2326.md) | ENSUR: Equitable and Statistically Unbiased Recommendation | ICML 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_2438](cases/PH2_2438.md) | Gradient Regularized Natural Gradients | AISTATS 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_2474](cases/PH2_2474.md) | Estimating Hitting Times Locally at Scale | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_2478](cases/PH2_2478.md) | FedCCA: Federated Canonical Correlation Analysis | AISTATS 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_2479](cases/PH2_2479.md) | TRACE: Trajectory Recovery for Continuous Mechanism Evolution in Causal Representation Learning | ICML 2026 | 証明の穴 | 外部の査読 | 中 |
+| [PH2_2697](cases/PH2_2697.md) | Robust Offline Policy Learning with Observational Data from Multiple Sources | AISTATS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_2707](cases/PH2_2707.md) | Computational Intractability of Strategizing against Online Learners | COLT 2025 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_2800](cases/PH2_2800.md) | Optimization for Neural Operators can Benefit from Width | ICML 2025 | 証明の穴 | 外部の査読 | 中 |
+| [PH2_2818](cases/PH2_2818.md) | MIRO: MultI-Reward cOnditioned pretraining improves T2I quality and efficiency | ICML 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_2822](cases/PH2_2822.md) | DualCOIL: Offline Imitation Learning from Contrasting Demonstrations | ICML 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_2987](cases/PH2_2987.md) | Structure-Aware Spectral Sparsification via Uniform Edge Sampling | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_3110](cases/PH2_3110.md) | An Improved Algorithm for Adversarial Linear Contextual Bandits via Reduction | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_3153](cases/PH2_3153.md) | One-Pass Feature Evolvable Learning with Theoretical Guarantees | ICML 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_3273](cases/PH2_3273.md) | Composing Linear Layers from Irreducibles | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_3762](cases/PH2_3762.md) | A Direct Second-Order Method for Solving Two-Player Zero-Sum Games | ICML 2026 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_3825](cases/PH2_3825.md) | Implicit vs Unfolded Graph Neural Networks | JMLR 2025 | 直せば戻る反例 | 抜き取り検査 | - |
+| [PH2_3949](cases/PH2_3949.md) | Efficient Bisection Projection to Ensure Neural-Network Solution Feasibility for Optimization over General Set | ICML 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_3997](cases/PH2_3997.md) | Harmful Overfitting in Sobolev Spaces | ICML 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_4025](cases/PH2_4025.md) | Extrapolation-Aware Nonparametric Statistical Inference | JMLR 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_4179](cases/PH2_4179.md) | Diversity By Design: Leveraging Distribution Matching for Offline Model-Based Optimization | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_4319](cases/PH2_4319.md) | Formalizing Learning from Language Feedback with Provable Guarantees | ICML 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_4484](cases/PH2_4484.md) | Approximation Rates for Schrödinger Bridge Potentials via Fixed-Point ERM | UAI 2026 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_4584](cases/PH2_4584.md) | High-order Interactions Modeling for Interpretable Multi-Agent Q-Learning | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_4647](cases/PH2_4647.md) | Zeroth-Order Non-Log-Concave Sampling with Variance Reduction and Applications to Inverse Problems | ICML 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_4707](cases/PH2_4707.md) | Learning Partial Concept Classes and Universal Rates Under Massart Noise | ICML 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_4905](cases/PH2_4905.md) | Mind the Gap: a Spectral Analysis of Rank Collapse and Signal Propagation in Attention Layers | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_5154](cases/PH2_5154.md) | Calm Composite Losses: Being Improper Yet Proper Composite | AISTATS 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_5280](cases/PH2_5280.md) | HiPoNet: A Multi-View Simplicial Complex Network for High Dimensional Point-Cloud and Single-Cell data | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_5518](cases/PH2_5518.md) | A Square Peg in a Square Hole: Meta-Expert for Long-Tailed Semi-Supervised Learning | ICML 2025 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_5772](cases/PH2_5772.md) | Near-Optimal Dropout-Robust Sortiton | AISTATS 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_5900](cases/PH2_5900.md) | Accelerating Constrained Sampling: A Large Deviations Approach | JMLR 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_5954](cases/PH2_5954.md) | Reinforcement Learning for Infinite-Dimensional Systems | JMLR 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_6050](cases/PH2_6050.md) | Clustering and Pruning in Causal Data Fusion | JMLR 2026 | 直せば戻る反例 | 抜き取り検査 | - |
+| [PH2_6077](cases/PH2_6077.md) | Optimal Survey Design for Private Mean Estimation | ICML 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_6143](cases/PH2_6143.md) | Dynamics-Aligned Latent Imagination in Contextual World Models for Zero-Shot Generalization | NeurIPS 2025 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_6190](cases/PH2_6190.md) | Hyperbolic Belief Propagation | UAI 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_6251](cases/PH2_6251.md) | Measuring Representational Shifts in Continual Learning: A Linear Transformation Perspective | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_6284](cases/PH2_6284.md) | Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations | UAI 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_6286](cases/PH2_6286.md) | Merge to Remember: Sharpness-Aware Isotropic Merging for Continual Learning | ICML 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_6303](cases/PH2_6303.md) | A Geometry-Aware Metric for Mode Collapse in Time Series Generative Models | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_6340](cases/PH2_6340.md) | Balancing Model Efficiency and Performance: Adaptive Pruner for Long-tailed Data | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_6418](cases/PH2_6418.md) | HDFlow: Hierarchical Diffusion-Flow Planning for Long-horizon Tasks | ICML 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_6524](cases/PH2_6524.md) | CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels | ICML 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_6543](cases/PH2_6543.md) | Learning Chern Numbers of Multiband Topological Insulators with Gauge Equivariant Neural Networks | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_6563](cases/PH2_6563.md) | AF-UMC: An Alignment-Free Fusion Framework for Unaligned Multi-View Clustering | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_6664](cases/PH2_6664.md) | Geometric Median (GM) Matching for Robust k-Subset Selection from Noisy Data | ICML 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_6780](cases/PH2_6780.md) | GAMMA: Gated Multi-hop Message Passing for Homophily-Agnostic Node Representation in GNNs | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_6844](cases/PH2_6844.md) | Root Cause Analysis of Failures from Partial Causal Structures | UAI 2025 | 証明の穴 | 外部の査読 | 中 |
+| [PH2_6868](cases/PH2_6868.md) | HYGMA: Hypergraph Coordination Networks with Dynamic Grouping for Multi-Agent Reinforcement Learning | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_6889](cases/PH2_6889.md) | The Perception–Physics Paradox: Probing Scientific Alignment with TC-Bench | ICML 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_6951](cases/PH2_6951.md) | AdaS: Adaptive Gradient Descent for Spiking Transformers | ICML 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_7050](cases/PH2_7050.md) | Decoupled SGDA for Games with Intermittent Strategy Communication | ICML 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_7171](cases/PH2_7171.md) | Volume-Aware Distance for Robust Similarity Learning | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_7222](cases/PH2_7222.md) | Active Feature Acquisition for Personalised Treatment Assignment | AISTATS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_7224](cases/PH2_7224.md) | Connectivity Oracle Under Vertex Failures by Shortcutting Unbreakable Decomposition | ICALP 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_7233](cases/PH2_7233.md) | Towards Rule-Based Knowledge Sharing in Federated Learning | ICML 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_8611](cases/PH2_8611.md) | SCOUT: Cyclic Causal Discovery Under Soft Interventions with Unknown Targets | ICML 2026 | 証明の穴 | 外部の査読 | 高 |
+| [PH2_8701](cases/PH2_8701.md) | Gradient Aligned Regression via Pairwise Losses | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_8808](cases/PH2_8808.md) | Implicit Learning for Reasoning in First-Order Probabilistic Logic | UAI 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_9068](cases/PH2_9068.md) | SGD Jittering: A Training Strategy for Robust and Accurate Model-Based Architectures | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_9075](cases/PH2_9075.md) | GPEN: Global Position Encoding Network for Enhanced Subgraph Representation Learning | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_9216](cases/PH2_9216.md) | Conditional Clifford-Steerable CNNs for PDE Modeling | ICML 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_9645](cases/PH2_9645.md) | Non-Parametric Optimization for Scalable Learning in Stochastic Decision Problems | ICML 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_9864](cases/PH2_9864.md) | Efficient Online Prediction for High-Dimensional Time Series via Joint Tensor Tucker Decomposition | JMLR 2025 | 直せば戻る反例 | 抜き取り検査 | - |
+| [PH2_9880](cases/PH2_9880.md) | Learning to Watch: Active Video Anomaly Understanding via Interleaved Policy Optimization | ICML 2026 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_9938](cases/PH2_9938.md) | PID-Controlled Constrained RL for Hub-based Joint Pricing, Dispatching, and Routing with Service Guarantees | IJCAI 2026 | 証明の穴 | 外部の査読 | 中 |
+| [PH3_10352](cases/PH3_10352.md) | On metacyclic p-group codes | DM 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+
+## 抜き取り検査で取り下げた物：2 本
+
+これまで主結果への反例として載せていましたが、抜き取り検査で、反例が論文の前提を破っていると分かった論文です。case ファイルは外しました。
+
+| ID | 論文 | 掲載先 | 理由 |
+|---|---|---|---|
+| PH2_2301 | Learning General Causal Structures with Hidden Dynamic Process for Climate Analysis | ICML 2026 | 反例は付録の記号の表 (Table 6) にある制約 d_z ≤ d_x を破っていた。2 次元の例も、推定したモデルが忠実性 (faithfulness) を満たさない。証明の中の微分の扱いには、計算で確かめられる誤りがある。ただ、全部の前提を満たす反例は見つからなかったので、主結果への反例から取り下げる。 |
+| PH2_4548 | Complexity of Vector-valued Prediction: From Linear Models to Stochastic Convex Optimization | ALT 2026 | 論文自身の変換が作る入力はノルムが √2 で、論文が置いた「入力のノルムは 1 以下」の前提を破る。反例はこの変換をそのまま使っていたので、全部の前提を満たす例にならない。入力を √2 で割って前提に合わせても主張は崩れるが、それは変換を変えた別の主張になるので、主結果への反例から取り下げる。 |
 
 ## ライセンス
 
