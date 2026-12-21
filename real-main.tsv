@@ -237,6 +237,7 @@ PH2_4230	ICML 2025	Contextual Bandits for Unbounded Context Distributions	高	�
 PH2_4266	JMLR 2025	Simplex Constrained Sparse Optimization via Tail Screening	高	高	cases/PH2_4266.md
 PH2_4290	AISTATS 2025	Emergence of Globally Attracting Fixed Points in Deep Neural Networks With Nonlinear Activations	高	高	cases/PH2_4290.md
 PH2_4299	ICML 2026	Certificates for Complex-Compatible Learned Cochain Laplacians	高	高	cases/PH2_4299.md
+PH2_4304	NeurIPS 2025	Sketched Gaussian Mechanism for Private Federated Learning	高	高	cases/PH2_4304.md
 PH2_4306	ICML 2025	Extracting Rare Dependence Patterns via Adaptive Sample Reweighting	高	高	cases/PH2_4306.md
 PH2_4318	NeurIPS 2025	Stepsize anything: A unified learning rate schedule for budgeted-iteration training	高	高	cases/PH2_4318.md
 PH2_4327	NeurIPS 2025	Contrastive Learning with Data Misalignment: Feature Purity, Training Dynamics and Theoretical Generalization Guarantees	高	高	cases/PH2_4327.md
@@ -361,11 +362,13 @@ PH2_6544	CONCUR 2026	Mean-Payoff-Parity and Lifting Strategies from MDPs to 2-Pl
 PH2_6551	UAI 2026	Optimal Conformal Prediction under Epistemic Uncertainty	高	高	cases/PH2_6551.md
 PH2_6564	ICML 2026	Dynamics Are Learned, Not Told: Semi-Supervised Discovery of Latent Dynamics Geometries For Zero-Shot Policy Adaptation	高（別担当の独立反対尋問で維持）	高	cases/PH2_6564.md
 PH2_6568	ICML 2025	Be a Goldfish: Forgetting Bad Conditioning in Sparse Linear Regression via Variational Autoencoders	中	高	cases/PH2_6568.md
+PH2_6573	NeurIPS 2025	Bridging Symmetry and Robustness: On the Role of Equivariance in Enhancing Adversarial Robustness	高	高	cases/PH2_6573.md
 PH2_6606	UAI 2026	Beyond Bounds: Quantifying the Probability of Counterfactual Fairness	高	高	cases/PH2_6606.md
 PH2_6609	UAI 2025	Probabilistic Explanations for Regression Models	高	高	cases/PH2_6609.md
 PH2_6680	NeurIPS 2025	AuroRA: Breaking Low-Rank Bottleneck of LoRA with Nonlinear Mapping	高	高	cases/PH2_6680.md
 PH2_6709	NeurIPS 2025	Plug-and-play Feature Causality Decomposition for Multimodal Representation Learning	記録なし	中	cases/PH2_6709.md
 PH2_6781	ICML 2026	Towards Pareto-Optimal Tool-Integrated Agents with Pareto Ranking Policy Optimization	中	高	cases/PH2_6781.md
+PH2_6787	ICML 2026	Constrained Flow Optimization via Sequential Fine-Tuning for Molecular Design	高	高	cases/PH2_6787.md
 PH2_6792	ICML 2026	Value Aggregation with Uncertainty in Online Decentralized MARL	高	高	cases/PH2_6792.md
 PH2_6810	ICML 2025	Neural Representational Consistency Emerges from Probabilistic Neural-Behavioral Representation Alignment	中	高	cases/PH2_6810.md
 PH2_6833	ICML 2026	Likelihood over Estimation: Robust Quadratic Discriminant Analysis for Heavy-Tailed Distributions with Theory and Evidence	高	高	cases/PH2_6833.md
@@ -415,12 +418,15 @@ PH2_8125	IJCAI 2026	Abstracting the Indistinguishable in ASP	高	高	cases/PH2_8
 PH2_8149	ICML 2026	Solving Imperfect-Recall Games via Sum-of-Squares Optimization	高	高	cases/PH2_8149.md
 PH2_8154	ICDT 2025	Parallel Query Processing with Heterogeneous Machines	高	高	cases/PH2_8154.md
 PH2_8157	ICML 2026	Distributional Active Inference	高	高	cases/PH2_8157.md
+PH2_8278	ICML 2026	Vulnerable Agent Identification in Large-Scale Multi-Agent Reinforcement Learning	高	高	cases/PH2_8278.md
 PH2_8293	ICML 2026	Information Geometry Loss for Time Series Forecasting	高	中	cases/PH2_8293.md
 PH2_8318	AAAI 2026	Robust SDE Parameter Estimation Under Missing Time Information Setting	高	中	cases/PH2_8318.md
 PH2_8336	ICML 2025	R3DM: Enabling Role Discovery and Diversity Through Dynamics Models in Multi-agent Reinforcement Learning	高（独立反対尋問で維持）	高	cases/PH2_8336.md
+PH2_8342	AAAI 2026	AT-Field: Rethinking the Games in Adversarial Training	中	中	cases/PH2_8342.md
 PH2_8345	ICML 2025	The Power of Random Features and the Limits of Distribution-Free Gradient Descent	高	高	cases/PH2_8345.md
 PH2_8349	ICML 2025	Latent Variable Causal Discovery under Selection Bias	高（別の査読者が独立に構成した非退化ガウス例を、扇形積分と両側グラフカットから再計算）	高	cases/PH2_8349.md
 PH2_8441	CONCUR 2025	Expectation in Stochastic Games with Prefix-Independent Objectives	高	高	cases/PH2_8441.md
+PH2_8442	AAMAS 2026	Reconstructing Network Outbreaks under Group Surveillance	高	中	cases/PH2_8442.md
 PH2_8476	ICML 2026	Mitigating Gradient Pathology in PINNs through Aligned Constraint	高	高	cases/PH2_8476.md
 PH2_8477	NeurIPS 2025	NormFit: A Lightweight Solution for Few-Shot Federated Learning with Non-IID Data	高	高	cases/PH2_8477.md
 PH2_8508	ICML 2026	Federated Learning with Unlabeled Clients: Personalization Can Happen in Low Dimensions	高	高	cases/PH2_8508.md
@@ -434,6 +440,7 @@ PH2_8704	UAI 2026	Reliable Conformal Prediction for Ordinal Classification Using
 PH2_8719	ICML 2026	Distributionally Robust Causal Abstractions	高	高	cases/PH2_8719.md
 PH2_8780	ICML 2025	BSO: Binary Spiking Online Optimization Algorithm	高	高	cases/PH2_8780.md
 PH2_8793	ICML 2026	Computationally-efficient Graph Modeling with Refined Graph Random Features	高	高	cases/PH2_8793.md
+PH2_8883	NeurIPS 2025	Real-World Reinforcement Learning of Active Perception Behaviors	高	高	cases/PH2_8883.md
 PH2_8915	JMLR 2026	STDE++: Polynomial-Time Amortization for Linear Differential Operators	高	高	cases/PH2_8915.md
 PH2_8923	ICML 2025	Commute Graph Neural Networks	高	高	cases/PH2_8923.md
 PH2_9027	ICML 2026	Neural-HSS: Hierarchical Semi-Separable Neural PDE Solver	高（次元非依存の rank-only 全最小解回復、別反対尋問で維持）	高	cases/PH2_9027.md
@@ -443,9 +450,11 @@ PH2_9118	ICALP 2026	Testing Sparse Functions over the Reals	高	高	cases/PH2_91
 PH2_9153	AAAI 2026	A Differential Perspective on Distributional Reinforcement Learning	高	高	cases/PH2_9153.md
 PH2_9255	ICML 2025	Model Uncertainty Quantification by Conformal Prediction in Continual Learning	高	高	cases/PH2_9255.md
 PH2_9370	AISTATS 2025	Score matching for bridges without learning time-reversals	高	高	cases/PH2_9370.md
+PH2_9439	ICML 2026	Safety-Efficacy Trade Off: Robustness against Data-Poisoning	高	高	cases/PH2_9439.md
 PH2_9535	ICML 2025	Transfer Q-Learning with Composite MDP Structures	高	高	cases/PH2_9535.md
 PH2_9558	ICML 2025	Behavior-Regularized Diffusion Policy Optimization for Offline Reinforcement Learning	高	高	cases/PH2_9558.md
 PH2_9568	ICML 2026	Cross-task Calibration for Asynchronous Federated Continual Learning	高	高	cases/PH2_9568.md
+PH2_9599	ICML 2026	Contrastive Reasoning Alignment: Reinforcement Learning from Hidden Representations	高	高	cases/PH2_9599.md
 PH2_9608	ICML 2025	When Maximum Entropy Misleads Policy Optimization	高	高	cases/PH2_9608.md
 PH2_9678	ITCS 2026	Symmetric Algebraic Circuits and Homomorphism Polynomials	高	高	cases/PH2_9678.md
 PH2_9797	ICML 2025	On the Statistical Mechanisms of Distributional Compositional Generalization	高	高	cases/PH2_9797.md

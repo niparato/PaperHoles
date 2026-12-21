@@ -18,10 +18,10 @@ This repository lists published papers whose main results appear to fail on expl
 | 弾 | 対象にした論文 | 主結果への反例 | うち外部の査読の確信が高い物 | 主結果ではない誤り |
 |---|---:|---:|---:|---:|
 | 第 1 弾 (強化学習を中心にした会議録) | 287 | 17 | 13 | 4 |
-| 第 2 弾 (AI と理論計算機科学の会議録と雑誌) | 9,712 | 435 | 415 | 91 |
+| 第 2 弾 (AI と理論計算機科学の会議録と雑誌) | 9,712 | 444 | 422 | 92 |
 | 第 3 弾 (組合せ論の雑誌) | 890 | 1 | 1 | 1 |
 | 第 4 弾 (2025〜26 年の受賞論文と NeurIPS 2026 のオーラル) | 67 | 4 | 4 | 0 |
-| 計 | 10,956 | 457 | 433 | 96 |
+| 計 | 10,956 | 466 | 440 | 97 |
 
 ## case ファイルの見方
 
@@ -35,7 +35,7 @@ This repository lists published papers whose main results appear to fail on expl
 - 本文の「探索 A〜D」は、別々に行った AI の穴探しの印です。論文の PDF と元の資料は入れていません。
 - 一部の論文には、反例を計算し直した台本があります ([検算の台本](verification/))。
 
-## 主結果への反例：457 本
+## 主結果への反例：466 本
 
 [表 (TSV)](real-main.tsv)
 
@@ -61,7 +61,7 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH1_233](cases/PH1_233.md) | Finite-time Convergence Analysis of Actor-Critic with Evolving Reward | ICML 2026 | 高 |
 | [PH1_286](cases/PH1_286.md) | Procurement Auctions with Predictions: Improved Frugality for Facility Location | NeurIPS 2025 | 高 |
 
-### 第 2 弾 (AI と理論計算機科学の会議録と雑誌)：435 本
+### 第 2 弾 (AI と理論計算機科学の会議録と雑誌)：444 本
 
 | ID | 論文 | 掲載先 | 外部の査読の確信 |
 |---|---|---|---|
@@ -286,6 +286,7 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_4266](cases/PH2_4266.md) | Simplex Constrained Sparse Optimization via Tail Screening | JMLR 2025 | 高 |
 | [PH2_4290](cases/PH2_4290.md) | Emergence of Globally Attracting Fixed Points in Deep Neural Networks With Nonlinear Activations | AISTATS 2025 | 高 |
 | [PH2_4299](cases/PH2_4299.md) | Certificates for Complex-Compatible Learned Cochain Laplacians | ICML 2026 | 高 |
+| [PH2_4304](cases/PH2_4304.md) | Sketched Gaussian Mechanism for Private Federated Learning | NeurIPS 2025 | 高 |
 | [PH2_4306](cases/PH2_4306.md) | Extracting Rare Dependence Patterns via Adaptive Sample Reweighting | ICML 2025 | 高 |
 | [PH2_4318](cases/PH2_4318.md) | Stepsize anything: A unified learning rate schedule for budgeted-iteration training | NeurIPS 2025 | 高 |
 | [PH2_4327](cases/PH2_4327.md) | Contrastive Learning with Data Misalignment: Feature Purity, Training Dynamics and Theoretical Generalization Guarantees | NeurIPS 2025 | 高 |
@@ -410,11 +411,13 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_6551](cases/PH2_6551.md) | Optimal Conformal Prediction under Epistemic Uncertainty | UAI 2026 | 高 |
 | [PH2_6564](cases/PH2_6564.md) | Dynamics Are Learned, Not Told: Semi-Supervised Discovery of Latent Dynamics Geometries For Zero-Shot Policy Adaptation | ICML 2026 | 高 |
 | [PH2_6568](cases/PH2_6568.md) | Be a Goldfish: Forgetting Bad Conditioning in Sparse Linear Regression via Variational Autoencoders | ICML 2025 | 高 |
+| [PH2_6573](cases/PH2_6573.md) | Bridging Symmetry and Robustness: On the Role of Equivariance in Enhancing Adversarial Robustness | NeurIPS 2025 | 高 |
 | [PH2_6606](cases/PH2_6606.md) | Beyond Bounds: Quantifying the Probability of Counterfactual Fairness | UAI 2026 | 高 |
 | [PH2_6609](cases/PH2_6609.md) | Probabilistic Explanations for Regression Models | UAI 2025 | 高 |
 | [PH2_6680](cases/PH2_6680.md) | AuroRA: Breaking Low-Rank Bottleneck of LoRA with Nonlinear Mapping | NeurIPS 2025 | 高 |
 | [PH2_6709](cases/PH2_6709.md) | Plug-and-play Feature Causality Decomposition for Multimodal Representation Learning | NeurIPS 2025 | 中 |
 | [PH2_6781](cases/PH2_6781.md) | Towards Pareto-Optimal Tool-Integrated Agents with Pareto Ranking Policy Optimization | ICML 2026 | 高 |
+| [PH2_6787](cases/PH2_6787.md) | Constrained Flow Optimization via Sequential Fine-Tuning for Molecular Design | ICML 2026 | 高 |
 | [PH2_6792](cases/PH2_6792.md) | Value Aggregation with Uncertainty in Online Decentralized MARL | ICML 2026 | 高 |
 | [PH2_6810](cases/PH2_6810.md) | Neural Representational Consistency Emerges from Probabilistic Neural-Behavioral Representation Alignment | ICML 2025 | 高 |
 | [PH2_6833](cases/PH2_6833.md) | Likelihood over Estimation: Robust Quadratic Discriminant Analysis for Heavy-Tailed Distributions with Theory and Evidence | ICML 2026 | 高 |
@@ -464,12 +467,15 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_8149](cases/PH2_8149.md) | Solving Imperfect-Recall Games via Sum-of-Squares Optimization | ICML 2026 | 高 |
 | [PH2_8154](cases/PH2_8154.md) | Parallel Query Processing with Heterogeneous Machines | ICDT 2025 | 高 |
 | [PH2_8157](cases/PH2_8157.md) | Distributional Active Inference | ICML 2026 | 高 |
+| [PH2_8278](cases/PH2_8278.md) | Vulnerable Agent Identification in Large-Scale Multi-Agent Reinforcement Learning | ICML 2026 | 高 |
 | [PH2_8293](cases/PH2_8293.md) | Information Geometry Loss for Time Series Forecasting | ICML 2026 | 中 |
 | [PH2_8318](cases/PH2_8318.md) | Robust SDE Parameter Estimation Under Missing Time Information Setting | AAAI 2026 | 中 |
 | [PH2_8336](cases/PH2_8336.md) | R3DM: Enabling Role Discovery and Diversity Through Dynamics Models in Multi-agent Reinforcement Learning | ICML 2025 | 高 |
+| [PH2_8342](cases/PH2_8342.md) | AT-Field: Rethinking the Games in Adversarial Training | AAAI 2026 | 中 |
 | [PH2_8345](cases/PH2_8345.md) | The Power of Random Features and the Limits of Distribution-Free Gradient Descent | ICML 2025 | 高 |
 | [PH2_8349](cases/PH2_8349.md) | Latent Variable Causal Discovery under Selection Bias | ICML 2025 | 高 |
 | [PH2_8441](cases/PH2_8441.md) | Expectation in Stochastic Games with Prefix-Independent Objectives | CONCUR 2025 | 高 |
+| [PH2_8442](cases/PH2_8442.md) | Reconstructing Network Outbreaks under Group Surveillance | AAMAS 2026 | 中 |
 | [PH2_8476](cases/PH2_8476.md) | Mitigating Gradient Pathology in PINNs through Aligned Constraint | ICML 2026 | 高 |
 | [PH2_8477](cases/PH2_8477.md) | NormFit: A Lightweight Solution for Few-Shot Federated Learning with Non-IID Data | NeurIPS 2025 | 高 |
 | [PH2_8508](cases/PH2_8508.md) | Federated Learning with Unlabeled Clients: Personalization Can Happen in Low Dimensions | ICML 2026 | 高 |
@@ -483,6 +489,7 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_8719](cases/PH2_8719.md) | Distributionally Robust Causal Abstractions | ICML 2026 | 高 |
 | [PH2_8780](cases/PH2_8780.md) | BSO: Binary Spiking Online Optimization Algorithm | ICML 2025 | 高 |
 | [PH2_8793](cases/PH2_8793.md) | Computationally-efficient Graph Modeling with Refined Graph Random Features | ICML 2026 | 高 |
+| [PH2_8883](cases/PH2_8883.md) | Real-World Reinforcement Learning of Active Perception Behaviors | NeurIPS 2025 | 高 |
 | [PH2_8915](cases/PH2_8915.md) | STDE++: Polynomial-Time Amortization for Linear Differential Operators | JMLR 2026 | 高 |
 | [PH2_8923](cases/PH2_8923.md) | Commute Graph Neural Networks | ICML 2025 | 高 |
 | [PH2_9027](cases/PH2_9027.md) | Neural-HSS: Hierarchical Semi-Separable Neural PDE Solver | ICML 2026 | 高 |
@@ -492,9 +499,11 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_9153](cases/PH2_9153.md) | A Differential Perspective on Distributional Reinforcement Learning | AAAI 2026 | 高 |
 | [PH2_9255](cases/PH2_9255.md) | Model Uncertainty Quantification by Conformal Prediction in Continual Learning | ICML 2025 | 高 |
 | [PH2_9370](cases/PH2_9370.md) | Score matching for bridges without learning time-reversals | AISTATS 2025 | 高 |
+| [PH2_9439](cases/PH2_9439.md) | Safety-Efficacy Trade Off: Robustness against Data-Poisoning | ICML 2026 | 高 |
 | [PH2_9535](cases/PH2_9535.md) | Transfer Q-Learning with Composite MDP Structures | ICML 2025 | 高 |
 | [PH2_9558](cases/PH2_9558.md) | Behavior-Regularized Diffusion Policy Optimization for Offline Reinforcement Learning | ICML 2025 | 高 |
 | [PH2_9568](cases/PH2_9568.md) | Cross-task Calibration for Asynchronous Federated Continual Learning | ICML 2026 | 高 |
+| [PH2_9599](cases/PH2_9599.md) | Contrastive Reasoning Alignment: Reinforcement Learning from Hidden Representations | ICML 2026 | 高 |
 | [PH2_9608](cases/PH2_9608.md) | When Maximum Entropy Misleads Policy Optimization | ICML 2025 | 高 |
 | [PH2_9678](cases/PH2_9678.md) | Symmetric Algebraic Circuits and Homomorphism Polynomials | ITCS 2026 | 高 |
 | [PH2_9797](cases/PH2_9797.md) | On the Statistical Mechanisms of Distributional Compositional Generalization | ICML 2025 | 高 |
@@ -516,7 +525,7 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH4_1017](cases/PH4_1017.md) | Binding Multiple Modalities via Multimodal Wasserstein Barycenter | NeurIPS 2026 | 高 |
 | [PH4_1106](cases/PH4_1106.md) | Can In-Context Learning Support Intrinsic Curiosity? | NeurIPS 2026 | 高 |
 
-## 主結果ではないが、外部の査読か抜き取り検査で誤りとされた物：96 本
+## 主結果ではないが、外部の査読か抜き取り検査で誤りとされた物：97 本
 
 主結果への反例と判定していたが、外部の査読か抜き取り検査で、主結果までは崩れない (自然な直しで戻る、または証明の一歩に穴がある) と判定された論文です。番号付きの主張が印刷どおりでは成り立たない点は、格下げを決めた外部の査読か抜き取り検査でも認められています。[表 (TSV)](secondary.tsv)
 
@@ -597,6 +606,7 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_6543](cases/PH2_6543.md) | Learning Chern Numbers of Multiband Topological Insulators with Gauge Equivariant Neural Networks | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
 | [PH2_6563](cases/PH2_6563.md) | AF-UMC: An Alignment-Free Fusion Framework for Unaligned Multi-View Clustering | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
 | [PH2_6664](cases/PH2_6664.md) | Geometric Median (GM) Matching for Robust k-Subset Selection from Noisy Data | ICML 2025 | 直せば戻る反例 | 外部の査読 | 高 |
+| [PH2_6776](cases/PH2_6776.md) | Flexible, Efficient, and Stable Adversarial Attacks on Machine Unlearning | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
 | [PH2_6780](cases/PH2_6780.md) | GAMMA: Gated Multi-hop Message Passing for Homophily-Agnostic Node Representation in GNNs | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
 | [PH2_6844](cases/PH2_6844.md) | Root Cause Analysis of Failures from Partial Causal Structures | UAI 2025 | 証明の穴 | 外部の査読 | 中 |
 | [PH2_6868](cases/PH2_6868.md) | HYGMA: Hypergraph Coordination Networks with Dynamic Grouping for Multi-Agent Reinforcement Learning | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |

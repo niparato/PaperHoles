@@ -74,6 +74,7 @@ PH2_6524	ICML 2026	CARE: Class-Adaptive Expert Consensus for Reliable Learning w
 PH2_6543	NeurIPS 2025	Learning Chern Numbers of Multiband Topological Insulators with Gauge Equivariant Neural Networks	REAL_SECONDARY	高	cases/PH2_6543.md	外部の査読
 PH2_6563	NeurIPS 2025	AF-UMC: An Alignment-Free Fusion Framework for Unaligned Multi-View Clustering	REAL_SECONDARY	高	cases/PH2_6563.md	外部の査読
 PH2_6664	ICML 2025	Geometric Median (GM) Matching for Robust k-Subset Selection from Noisy Data	REAL_SECONDARY	高	cases/PH2_6664.md	外部の査読
+PH2_6776	ICML 2025	Flexible, Efficient, and Stable Adversarial Attacks on Machine Unlearning	REAL_SECONDARY	中	cases/PH2_6776.md	外部の査読
 PH2_6780	NeurIPS 2025	GAMMA: Gated Multi-hop Message Passing for Homophily-Agnostic Node Representation in GNNs	REAL_SECONDARY	高	cases/PH2_6780.md	外部の査読
 PH2_6844	UAI 2025	Root Cause Analysis of Failures from Partial Causal Structures	PROOF_GAP	中	cases/PH2_6844.md	外部の査読
 PH2_6868	ICML 2025	HYGMA: Hypergraph Coordination Networks with Dynamic Grouping for Multi-Agent Reinforcement Learning	REAL_SECONDARY	中	cases/PH2_6868.md	外部の査読
