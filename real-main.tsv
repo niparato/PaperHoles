@@ -313,6 +313,7 @@ PH2_5456	NeurIPS 2025	A Cautionary Tale on Integrating Studies with Disparate Ou
 PH2_5476	ICML 2025	One Arrow, Two Hawks: Sharpness-aware Minimization for Federated Learning via Global Model Trajectory	中	高	cases/PH2_5476.md
 PH2_5508	MFCS 2026	Constructible Words Characterize Rational Languages of Words Indexed by Scattered Linear Orderings	中	高	cases/PH2_5508.md
 PH2_5521	ICML 2025	Discovering Physics Laws of Dynamical Systems via Invariant Function Learning	高	高	cases/PH2_5521.md
+PH2_5546	ICML 2026	Trajectory-Aware Certified Decentralized Unlearning via SGD Stability	高	高	cases/PH2_5546.md
 PH2_5549	ICML 2026	Is Spurious Correlation Removal Always Learnable?	高	高	cases/PH2_5549.md
 PH2_5566	NeurIPS 2025	Multiresolution Analysis and Statistical Thresholding on Dynamic Networks	高	高	cases/PH2_5566.md
 PH2_5574	NeurIPS 2025	FedIGL: Federated Invariant Graph Learning for Non-IID Graphs	高	高	cases/PH2_5574.md

@@ -1,0 +1,11 @@
+complete mixing (rho = 0)
+  t=1: S = 0.1667, bound = 0.0000 (strongly convex) VIOLATED, 0.0000 (convex) VIOLATED, 0.0000 (non-convex) VIOLATED
+  t=2: S = 0.2500, bound = 0.0000 (strongly convex) VIOLATED, 0.0000 (convex) VIOLATED, 0.0000 (non-convex) VIOLATED
+  t=5: S = 0.3229, bound = 0.0000 (strongly convex) VIOLATED, 0.0000 (convex) VIOLATED, 0.0000 (non-convex) VIOLATED
+  t=10: S = 0.3330, bound = 0.0000 (strongly convex) VIOLATED, 0.0000 (convex) VIOLATED, 0.0000 (non-convex) VIOLATED
+partial mixing (rho = 1/16)
+  t=1: S = 0.1667, bound = 0.0000 (strongly convex) VIOLATED, 0.0000 (convex) VIOLATED, 0.0000 (non-convex) VIOLATED
+  t=2: S = 0.2500, bound = 0.0417 (strongly convex) VIOLATED, 0.0417 (convex) VIOLATED, 0.0417 (non-convex) VIOLATED
+  t=5: S = 0.3229, bound = 0.1272 (strongly convex) VIOLATED, 0.1837 (convex) VIOLATED, 0.3650 (non-convex)
+  t=10: S = 0.3330, bound = 0.1755 (strongly convex) VIOLATED, 0.4218 (convex), 3.3996 (non-convex)
+S(1, c) = 1/6 and the bound at t = 1 is 0

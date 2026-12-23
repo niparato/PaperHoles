@@ -13,15 +13,15 @@ AI・強化学習・理論計算機科学の会議録と、組合せ論の雑誌
 
 This repository lists published papers whose main results appear to fail on explicit counterexamples. The search and the reviews were done by AI models, and every entry was also kept by an independent external AI review that re-read the paper. A random sample of 60 of the 463 entries listed on 2026-12-21 was re-checked by another AI from the paper text with exact computation: 54 were kept (90%, 95% interval 80% to 95%), and the other 6 were moved out of the main list. No human expert has checked these entries, so they may contain mistakes. Please check each counterexample against the paper before relying on it. Corrections from authors and readers are welcome as Issues.
 
-## 数 (2026-12-21 時点)
+## 数 (2026-12-24 時点)
 
 | 弾 | 対象にした論文 | 主結果への反例 | うち外部の査読の確信が高い物 | 主結果ではない誤り |
 |---|---:|---:|---:|---:|
 | 第 1 弾 (強化学習を中心にした会議録) | 287 | 17 | 13 | 4 |
-| 第 2 弾 (AI と理論計算機科学の会議録と雑誌) | 9,712 | 444 | 422 | 92 |
+| 第 2 弾 (AI と理論計算機科学の会議録と雑誌) | 9,712 | 445 | 423 | 92 |
 | 第 3 弾 (組合せ論の雑誌) | 890 | 1 | 1 | 1 |
 | 第 4 弾 (2025〜26 年の受賞論文と NeurIPS 2026 のオーラル) | 67 | 4 | 4 | 0 |
-| 計 | 10,956 | 466 | 440 | 97 |
+| 計 | 10,956 | 467 | 441 | 97 |
 
 ## case ファイルの見方
 
@@ -35,7 +35,7 @@ This repository lists published papers whose main results appear to fail on expl
 - 本文の「探索 A〜D」は、別々に行った AI の穴探しの印です。論文の PDF と元の資料は入れていません。
 - 一部の論文には、反例を計算し直した台本があります ([検算の台本](verification/))。
 
-## 主結果への反例：466 本
+## 主結果への反例：467 本
 
 [表 (TSV)](real-main.tsv)
 
@@ -61,7 +61,7 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH1_233](cases/PH1_233.md) | Finite-time Convergence Analysis of Actor-Critic with Evolving Reward | ICML 2026 | 高 |
 | [PH1_286](cases/PH1_286.md) | Procurement Auctions with Predictions: Improved Frugality for Facility Location | NeurIPS 2025 | 高 |
 
-### 第 2 弾 (AI と理論計算機科学の会議録と雑誌)：444 本
+### 第 2 弾 (AI と理論計算機科学の会議録と雑誌)：445 本
 
 | ID | 論文 | 掲載先 | 外部の査読の確信 |
 |---|---|---|---|
@@ -362,6 +362,7 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_5476](cases/PH2_5476.md) | One Arrow, Two Hawks: Sharpness-aware Minimization for Federated Learning via Global Model Trajectory | ICML 2025 | 高 |
 | [PH2_5508](cases/PH2_5508.md) | Constructible Words Characterize Rational Languages of Words Indexed by Scattered Linear Orderings | MFCS 2026 | 高 |
 | [PH2_5521](cases/PH2_5521.md) | Discovering Physics Laws of Dynamical Systems via Invariant Function Learning | ICML 2025 | 高 |
+| [PH2_5546](cases/PH2_5546.md) | Trajectory-Aware Certified Decentralized Unlearning via SGD Stability | ICML 2026 | 高 |
 | [PH2_5549](cases/PH2_5549.md) | Is Spurious Correlation Removal Always Learnable? | ICML 2026 | 高 |
 | [PH2_5566](cases/PH2_5566.md) | Multiresolution Analysis and Statistical Thresholding on Dynamic Networks | NeurIPS 2025 | 高 |
 | [PH2_5574](cases/PH2_5574.md) | FedIGL: Federated Invariant Graph Learning for Non-IID Graphs | NeurIPS 2025 | 高 |
