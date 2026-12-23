@@ -1,0 +1,7 @@
+same distribution, TV = 0 (counts one standard deviation away from n/2 in each direction)
+  n = 10000, k = 50: gap = 6.006871e-07, Delta = 4.400000e-07, ratio = 1.365
+  n = 1000000, k = 500: gap = 5.933846e-10, Delta = 4.400000e-11, ratio = 13.486
+  n = 100000000, k = 5000: gap = 5.926716e-13, Delta = 4.400000e-15, ratio = 134.698
+Theorem 4.3 at n = 10^6, eps = 0.5: target delta = 1e-05, delta actually needed = 0.3916
+different distributions, TV = 0.01 (P(z1) = 0.505 and 0.495)
+  n = 1000000, 3n/4 and n/4 copies of z1: gap = 5.485729e-07, Delta = 9.604438e-08, ratio = 5.712

@@ -385,6 +385,7 @@ PH2_7016	MFCS 2026	Counting Patterns in Degenerate Graphs in Constant Space	高	
 PH2_7036	SAT 2026	Bilateral Treewidth for QBF: Where Strategies and Resolution Meet	中	高	cases/PH2_7036.md
 PH2_7064	ICML 2026	Generalization and Scaling Laws for Mixture-of-ExpertsTransformers	高	高	cases/PH2_7064.md
 PH2_7100	OPODIS 2025	Distributed Download from an External Data Source in Asynchronous Faulty Settings	中	高	cases/PH2_7100.md
+PH2_7111	ICML 2025	A Certified Unlearning Approach without Access to Source Data	高	高	cases/PH2_7111.md
 PH2_7128	ICML 2026	Class-Grouped Normalized Momentum and Faster Hyperparameter Exploration to Tackle Class Imbalance in Federated Learning	中	高	cases/PH2_7128.md
 PH2_7131	AISTATS 2026	Train Less, Infer Faster: Efficient Model Finetuning and Compression via Structured Sparsity	中	高	cases/PH2_7131.md
 PH2_7144	IPEC 2025	Efficient Enumeration of k-Plexes and k-Defective Cliques	高	高	cases/PH2_7144.md

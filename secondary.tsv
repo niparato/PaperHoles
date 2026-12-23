@@ -42,11 +42,13 @@ PH2_2987	NeurIPS 2025	Structure-Aware Spectral Sparsification via Uniform Edge S
 PH2_3110	NeurIPS 2025	An Improved Algorithm for Adversarial Linear Contextual Bandits via Reduction	REAL_SECONDARY	高	cases/PH2_3110.md	外部の査読
 PH2_3153	ICML 2025	One-Pass Feature Evolvable Learning with Theoretical Guarantees	REAL_SECONDARY	高	cases/PH2_3153.md	外部の査読
 PH2_3273	NeurIPS 2025	Composing Linear Layers from Irreducibles	REAL_SECONDARY	中	cases/PH2_3273.md	外部の査読
+PH2_3505	ICML 2025	Noisy SIGNSGD Is More Differentially Private Than You (Might) Think	REAL_SECONDARY	中	cases/PH2_3505.md	外部の査読
 PH2_3762	ICML 2026	A Direct Second-Order Method for Solving Two-Player Zero-Sum Games	PROOF_GAP	高	cases/PH2_3762.md	外部の査読
 PH2_3825	JMLR 2025	Implicit vs Unfolded Graph Neural Networks	REAL_SECONDARY	-	cases/PH2_3825.md	抜き取り検査
 PH2_3949	ICML 2025	Efficient Bisection Projection to Ensure Neural-Network Solution Feasibility for Optimization over General Set	REAL_SECONDARY	高	cases/PH2_3949.md	外部の査読
 PH2_3997	ICML 2026	Harmful Overfitting in Sobolev Spaces	REAL_SECONDARY	高	cases/PH2_3997.md	外部の査読
 PH2_4025	JMLR 2026	Extrapolation-Aware Nonparametric Statistical Inference	REAL_SECONDARY	中	cases/PH2_4025.md	外部の査読
+PH2_4027	ICML 2025	CUPS: Improving Human Pose-Shape Estimators with Conformalized Deep Uncertainty	REAL_SECONDARY	中	cases/PH2_4027.md	外部の査読
 PH2_4179	ICML 2025	Diversity By Design: Leveraging Distribution Matching for Offline Model-Based Optimization	REAL_SECONDARY	中	cases/PH2_4179.md	外部の査読
 PH2_4319	ICML 2026	Formalizing Learning from Language Feedback with Provable Guarantees	REAL_SECONDARY	中	cases/PH2_4319.md	外部の査読
 PH2_4484	UAI 2026	Approximation Rates for Schrödinger Bridge Potentials via Fixed-Point ERM	PROOF_GAP	高	cases/PH2_4484.md	外部の査読

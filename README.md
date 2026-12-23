@@ -18,10 +18,10 @@ This repository lists published papers whose main results appear to fail on expl
 | 弾 | 対象にした論文 | 主結果への反例 | うち外部の査読の確信が高い物 | 主結果ではない誤り |
 |---|---:|---:|---:|---:|
 | 第 1 弾 (強化学習を中心にした会議録) | 287 | 17 | 13 | 4 |
-| 第 2 弾 (AI と理論計算機科学の会議録と雑誌) | 9,712 | 445 | 423 | 92 |
+| 第 2 弾 (AI と理論計算機科学の会議録と雑誌) | 9,712 | 446 | 424 | 94 |
 | 第 3 弾 (組合せ論の雑誌) | 890 | 1 | 1 | 1 |
 | 第 4 弾 (2025〜26 年の受賞論文と NeurIPS 2026 のオーラル) | 67 | 4 | 4 | 0 |
-| 計 | 10,956 | 467 | 441 | 97 |
+| 計 | 10,956 | 468 | 442 | 99 |
 
 ## case ファイルの見方
 
@@ -35,7 +35,7 @@ This repository lists published papers whose main results appear to fail on expl
 - 本文の「探索 A〜D」は、別々に行った AI の穴探しの印です。論文の PDF と元の資料は入れていません。
 - 一部の論文には、反例を計算し直した台本があります ([検算の台本](verification/))。
 
-## 主結果への反例：467 本
+## 主結果への反例：468 本
 
 [表 (TSV)](real-main.tsv)
 
@@ -61,7 +61,7 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH1_233](cases/PH1_233.md) | Finite-time Convergence Analysis of Actor-Critic with Evolving Reward | ICML 2026 | 高 |
 | [PH1_286](cases/PH1_286.md) | Procurement Auctions with Predictions: Improved Frugality for Facility Location | NeurIPS 2025 | 高 |
 
-### 第 2 弾 (AI と理論計算機科学の会議録と雑誌)：445 本
+### 第 2 弾 (AI と理論計算機科学の会議録と雑誌)：446 本
 
 | ID | 論文 | 掲載先 | 外部の査読の確信 |
 |---|---|---|---|
@@ -434,6 +434,7 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_7036](cases/PH2_7036.md) | Bilateral Treewidth for QBF: Where Strategies and Resolution Meet | SAT 2026 | 高 |
 | [PH2_7064](cases/PH2_7064.md) | Generalization and Scaling Laws for Mixture-of-ExpertsTransformers | ICML 2026 | 高 |
 | [PH2_7100](cases/PH2_7100.md) | Distributed Download from an External Data Source in Asynchronous Faulty Settings | OPODIS 2025 | 高 |
+| [PH2_7111](cases/PH2_7111.md) | A Certified Unlearning Approach without Access to Source Data | ICML 2025 | 高 |
 | [PH2_7128](cases/PH2_7128.md) | Class-Grouped Normalized Momentum and Faster Hyperparameter Exploration to Tackle Class Imbalance in Federated Learning | ICML 2026 | 高 |
 | [PH2_7131](cases/PH2_7131.md) | Train Less, Infer Faster: Efficient Model Finetuning and Compression via Structured Sparsity | AISTATS 2026 | 高 |
 | [PH2_7144](cases/PH2_7144.md) | Efficient Enumeration of k-Plexes and k-Defective Cliques | IPEC 2025 | 高 |
@@ -526,7 +527,7 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH4_1017](cases/PH4_1017.md) | Binding Multiple Modalities via Multimodal Wasserstein Barycenter | NeurIPS 2026 | 高 |
 | [PH4_1106](cases/PH4_1106.md) | Can In-Context Learning Support Intrinsic Curiosity? | NeurIPS 2026 | 高 |
 
-## 主結果ではないが、外部の査読か抜き取り検査で誤りとされた物：97 本
+## 主結果ではないが、外部の査読か抜き取り検査で誤りとされた物：99 本
 
 主結果への反例と判定していたが、外部の査読か抜き取り検査で、主結果までは崩れない (自然な直しで戻る、または証明の一歩に穴がある) と判定された論文です。番号付きの主張が印刷どおりでは成り立たない点は、格下げを決めた外部の査読か抜き取り検査でも認められています。[表 (TSV)](secondary.tsv)
 
@@ -575,11 +576,13 @@ This repository lists published papers whose main results appear to fail on expl
 | [PH2_3110](cases/PH2_3110.md) | An Improved Algorithm for Adversarial Linear Contextual Bandits via Reduction | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 高 |
 | [PH2_3153](cases/PH2_3153.md) | One-Pass Feature Evolvable Learning with Theoretical Guarantees | ICML 2025 | 直せば戻る反例 | 外部の査読 | 高 |
 | [PH2_3273](cases/PH2_3273.md) | Composing Linear Layers from Irreducibles | NeurIPS 2025 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_3505](cases/PH2_3505.md) | Noisy SIGNSGD Is More Differentially Private Than You (Might) Think | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
 | [PH2_3762](cases/PH2_3762.md) | A Direct Second-Order Method for Solving Two-Player Zero-Sum Games | ICML 2026 | 証明の穴 | 外部の査読 | 高 |
 | [PH2_3825](cases/PH2_3825.md) | Implicit vs Unfolded Graph Neural Networks | JMLR 2025 | 直せば戻る反例 | 抜き取り検査 | - |
 | [PH2_3949](cases/PH2_3949.md) | Efficient Bisection Projection to Ensure Neural-Network Solution Feasibility for Optimization over General Set | ICML 2025 | 直せば戻る反例 | 外部の査読 | 高 |
 | [PH2_3997](cases/PH2_3997.md) | Harmful Overfitting in Sobolev Spaces | ICML 2026 | 直せば戻る反例 | 外部の査読 | 高 |
 | [PH2_4025](cases/PH2_4025.md) | Extrapolation-Aware Nonparametric Statistical Inference | JMLR 2026 | 直せば戻る反例 | 外部の査読 | 中 |
+| [PH2_4027](cases/PH2_4027.md) | CUPS: Improving Human Pose-Shape Estimators with Conformalized Deep Uncertainty | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
 | [PH2_4179](cases/PH2_4179.md) | Diversity By Design: Leveraging Distribution Matching for Offline Model-Based Optimization | ICML 2025 | 直せば戻る反例 | 外部の査読 | 中 |
 | [PH2_4319](cases/PH2_4319.md) | Formalizing Learning from Language Feedback with Provable Guarantees | ICML 2026 | 直せば戻る反例 | 外部の査読 | 中 |
 | [PH2_4484](cases/PH2_4484.md) | Approximation Rates for Schrödinger Bridge Potentials via Fixed-Point ERM | UAI 2026 | 証明の穴 | 外部の査読 | 高 |
