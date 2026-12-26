@@ -1,0 +1,196 @@
+paper_id	venue	title	statement	pdf_page	version_checked	main_result	external_confidence	recheck_confidence	case_file
+PH1_023	AAAI 2026	VIL2C: Value-of-Information Aware Low-Latency Communication for Multi-Agent Reinforcement Learning	Proposition 1	4	AAAI 2026 proceedings	yes	高	高	cases/PH1_023.md
+PH1_108	IJCAI 2026	Counterfactual Reasoning for Responsibility Attribution in Probabilistic Multi-Agent Systems	Proposition 6	5	IJCAI 2026 proceedings (IJCAI-26)	yes	高	中	cases/PH1_108.md
+PH1_144	ICML 2025	Provably Efficient Exploration in Inverse Constrained Reinforcement Learning	Lemma 4.4	4	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH1_144.md
+PH1_158	AAAI 2026	Test-driven Reinforcement Learning in Continuous Control	Theorem 1	4	AAAI 2026 proceedings	yes	高	中	cases/PH1_158.md
+PH1_161	ICML 2026	The Value Function Semi-Algebraic Set in Partially Observable Markov Decision Processes	Theorem 4.2	7	ICML 2026 proceedings (PMLR 306, anderson26a)	yes	中	高	cases/PH1_161.md
+PH1_178	AISTATS 2026	Frequency-Based Hyperparameter Selection in Games	Theorem 1	5	AISTATS 2026 proceedings (PMLR v300, sanyal26a)	yes	高	高	cases/PH1_178.md
+PH1_233	ICML 2026	Finite-time Convergence Analysis of Actor-Critic with Evolving Reward	Proposition 4.13	7	ICML 2026 proceedings (PMLR v306, hu26f)	yes	高	高	cases/PH1_233.md
+PH1_286	NeurIPS 2025	Procurement Auctions with Predictions: Improved Frugality for Facility Location	Theorem 4.1	7	NeurIPS 2025 proceedings	yes	高	高	cases/PH1_286.md
+PH2_0300	AISTATS 2025	Protein Fitness Landscape: Spectral Graph Theory Perspective	Theorem 3	4	AISTATS 2025 proceedings (PMLR 258)	yes	中	高	cases/PH2_0300.md
+PH2_0323	AISTATS 2026	Pure Exploration with Infinite Answers	Theorem 1	4	AISTATS 2026 proceedings (PMLR v300, poiani26a)	yes	高	中	cases/PH2_0323.md
+PH2_0342	NeurIPS 2025	Small Resamples, Sharp Guarantees: Convergence Rates for Resampled Studentized Quantile Estimators	Theorem 2	6	NeurIPS 2025 conference proceedings	yes	高	中	cases/PH2_0342.md
+PH2_0385	AISTATS 2026	Optimal Local Convergence Rates of Stochastic First-Order Methods under Local Alpha-PL	Theorem 3.2	6	AISTATS 2026 proceedings (PMLR v300)	yes	高	高	cases/PH2_0385.md
+PH2_0419	UAI 2025	FDR-SVM: A Federated Distributionally Robust Support Vector Machine via a Mixture of Wasserstein Balls Ambiguity Set	Theorem 1	5	UAI 2025 proceedings (PMLR 286, pp. 1768-1793)	yes	高	中	cases/PH2_0419.md
+PH2_0483	NeurIPS 2025	Risk Bounds For Distributional Regression	Theorem 3	7	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_0483.md
+PH2_0577	ALT 2025	A Model for Combinatorial Dictionary Learning and Inference	Theorem 15	10	ALT 2025 proceedings (PMLR vol. 272)	yes	高	高	cases/PH2_0577.md
+PH2_0626	ALT 2026	Smoothed Online Optimization for Target Tracking: Robust and Learning-Augmented Algorithms	Theorem 8	10	ALT 2026 proceedings (PMLR vol. 313)	yes	高	中	cases/PH2_0626.md
+PH2_0645	AISTATS 2026	On Propagation of Chaos for the Fisher-Rao Gradient Flow in Entropic Mean-Field Optimization	Theorem 2.9	4	AISTATS 2026 proceedings (PMLR 300)	yes	高	中	cases/PH2_0645.md
+PH2_0649	AISTATS 2026	PAC-Bayesian Bounds on Constrained $f$-Entropic Risk Measures	Theorem 2	5	AISTATS 2026 proceedings (PMLR 300)	yes	高	高	cases/PH2_0649.md
+PH2_0752	STOC 2025	Omnipredicting Single-Index Models with Multi-Index Models	Theorem 5	33	Author arXiv version 2411.13083v2 (January 22, 2025), STOC 2025	yes	高	中	cases/PH2_0752.md
+PH2_0765	AISTATS 2025	On the Convergence of Continual Federated Learning Using Incrementally Aggregated Gradients	Theorem 5	5	AISTATS 2025 proceedings (PMLR 258)	yes	高	中	cases/PH2_0765.md
+PH2_0842	NeurIPS 2025	Geometry Meets Incentives: Sample-Efficient Incentivized Exploration with Linear Contexts	Theorem 13	9	NeurIPS 2025 proceedings	yes	中	高	cases/PH2_0842.md
+PH2_0913	AISTATS 2025	Learning the Pareto Front Using Bootstrapped Observation Samples	Theorem 3.3	4	AISTATS 2025 proceedings (PMLR 258)	yes	高	中	cases/PH2_0913.md
+PH2_0969	ICML 2025	Actor-Critics Can Achieve Optimal Sample Efficiency	Theorem 2	6	ICML 2025 proceedings (PMLR 267), arXiv 2505.03710v1	yes	高	高	cases/PH2_0969.md
+PH2_1100	ICML 2026	Second-Order Smooth Planning with Optimal-Transport Bellman Smoothing	Theorem 7.2	6	ICML 2026 proceedings, PMLR 306	yes	高	中	cases/PH2_1100.md
+PH2_1120	ALT 2026	Variance Reduction and Low Sample Complexity in Stochastic Optimization via Proximal Point Method	Theorem 1	10	ALT 2026 proceedings (PMLR v313, liang26a)	yes	高	高	cases/PH2_1120.md
+PH2_1140	AISTATS 2025	Offline Multi-task Transfer RL with Representational Penalization	Theorem 4.1	7	AISTATS 2025 proceedings (PMLR 258)	yes	高	中	cases/PH2_1140.md
+PH2_1210	NeurIPS 2025	Valid Selection among Conformal Sets	Theorem 2	8	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_1210.md
+PH2_1215	NeurIPS 2025	Outcome-Based Online Reinforcement Learning: Algorithms and Fundamental Limits	Theorem 2	7	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_1215.md
+PH2_1248	NeurIPS 2025	Beyond Prediction: Managing the Repercussions of Machine Learning Applications	Theorem 3	6	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_1248.md
+PH2_1254	NeurIPS 2025	Quantifying Distributional Invariance in Causal Subgraph for IRM-Free Graph Generalization	Theorem 1	5	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_1254.md
+PH2_1319	ICML 2026	Performative Policy Gradient: Optimality in Performative Reinforcement Learning	Theorem 2	5	ICML 2026 proceedings (PMLR v306, basu26a)	yes	高	高	cases/PH2_1319.md
+PH2_1338	ICML 2026	PRISM: Gauge-Invariant Tangent-Space Differentially Private LoRA	Theorem 3.4	6	ICML 2026 proceedings (PMLR 306), arXiv 2606.00944v1	yes	高	高	cases/PH2_1338.md
+PH2_1352	COLT 2025	Data-dependent Bounds with $T$-Optimal Best-of-Both-Worlds Guarantees in Multi-Armed Bandits using Stability-Penalty Matching	Theorem 7	10	COLT 2025 proceedings (PMLR 291)	yes	高	中	cases/PH2_1352.md
+PH2_1363	NeurIPS 2025	Reinforcement Learning with Imperfect Transition Predictions: A Bellman-Jensen Approach	Theorem 5.1	8	NeurIPS 2025 proceedings; arXiv 2510.18687v1 (21 October 2025)	yes	高	高	cases/PH2_1363.md
+PH2_1364	NeurIPS 2025	Efficient Safe Meta-Reinforcement Learning: Provable Near-Optimality and Anytime Safety	Theorem 1	8	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_1364.md
+PH2_1372	AISTATS 2025	Model Evaluation in the Dark: Robust Classifier Metrics with Missing Labels	Theorem 3	6	AISTATS 2025 proceedings (PMLR 258), arXiv 2504.18385v1	yes	高	高	cases/PH2_1372.md
+PH2_1376	AISTATS 2025	A Convex Relaxation Approach to Generalization Analysis for Parallel Positively Homogeneous Networks	Theorem 2	6	AISTATS 2025 proceedings (PMLR 258)	yes	高	高	cases/PH2_1376.md
+PH2_1381	AISTATS 2025	Sparse Causal Effect Estimation using Two-Sample Summary Statistics in the Presence of Unmeasured Confounding	Theorem 3.1	5	AISTATS 2025 proceedings (PMLR 258, huang25c); arXiv 2410.12300v4	yes	高	中	cases/PH2_1381.md
+PH2_1386	JMLR 2026	Bridging Rested and Restless Bandits with Graph-Triggering: Rising and Rotting	Theorem 10	19	JMLR 27 (2026), published June 2026	yes	高	高	cases/PH2_1386.md
+PH2_1392	UAI 2026	When Does Model Multiplicity Affect Prediction Intervals? A Sharp Phase Transition	Theorem 7	5	UAI 2026 proceedings (PMLR 337)	yes	高	高	cases/PH2_1392.md
+PH2_1399	AISTATS 2026	A Correlation Analysis Approach to Finding Interpretable Latent Representations via Conditional Generative Models	Theorem 3.3	5	AISTATS 2026 proceedings (PMLR v300, buenfil26a)	yes	高	中	cases/PH2_1399.md
+PH2_1417	ALT 2026	Efficient and Provable Algorithms for Covariate Shift	Theorem 5	5	ALT 2026 proceedings (PMLR v313)	yes	高	高	cases/PH2_1417.md
+PH2_1429	FSTTCS 2025	Fair Rent Division: New Budget and Rent Constraints	Theorem 10	7	FSTTCS 2025 proceedings (LIPIcs 360)	yes	高	高	cases/PH2_1429.md
+PH2_1448	NeurIPS 2025	Look-Ahead Reasoning on Learning Platforms	Theorem 5	6	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_1448.md
+PH2_1495	NeurIPS 2025	What Expressivity Theory Misses: Message Passing Complexity for GNNs	Theorem 4.6	6	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_1495.md
+PH2_1523	COLT 2025	A Fine-grained Characterization of PAC Learnability	Theorem 5	5	COLT 2025 proceedings (PMLR vol. 291)	yes	高	高	cases/PH2_1523.md
+PH2_1526	AISTATS 2026	An Information-Geometric Approach to Artificial Curiosity	Theorem 3.2	6	AISTATS 2026 proceedings (PMLR 300)	yes	高	中	cases/PH2_1526.md
+PH2_1570	NeurIPS 2025	Understanding Softmax Attention Layers: Exact Mean-Field Analysis on a Toy Problem	Proposition 2(B)	7	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_1570.md
+PH2_1677	ICML 2025	Learning multivariate Gaussians with imperfect advice	Theorem 1.2	2	ICML 2025 proceedings (PMLR 267, bhattacharyya25a)	yes	高	中	cases/PH2_1677.md
+PH2_1685	NeurIPS 2025	Coresets for Clustering Under Stochastic Noise	Theorem 3.3	6	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_1685.md
+PH2_1694	NeurIPS 2025	Balancing Positive and Negative Classification Error Rates in Positive-Unlabeled Learning	Theorem 3.3	6	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_1694.md
+PH2_1708	JMLR 2025	CAP: A General Algorithm for Online Selective Conformal Prediction with FCR Control	Theorem 14	14	JMLR 26 (2025), published November 2025	yes	高	高	cases/PH2_1708.md
+PH2_1721	COLT 2025	Low-dimensional Functions are Efficiently Learnable under Randomly Biased Distributions	Theorem 7	11	COLT 2025 proceedings (PMLR v291)	yes	高	高	cases/PH2_1721.md
+PH2_1773	NeurIPS 2025	Stochastic Regret Guarantees for Online Zeroth- and First-Order Bilevel Optimization	Theorem 2.6	5	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_1773.md
+PH2_1796	AISTATS 2026	On the Expressivity of Selective State-Space Layers: A Multivariate Polynomial Approach	Theorem 3	6	AISTATS 2026 proceedings (PMLR v300)	yes	高	高	cases/PH2_1796.md
+PH2_1807	AISTATS 2026	Noise-Free Dynamic Rank-Adaptation via Riemannian Methods in Federated Fine-Tuning	Theorem 1	5	AISTATS 2026 proceedings (PMLR v300, zhou26a)	yes	高	高	cases/PH2_1807.md
+PH2_1838	NeurIPS 2025	Strategic Hypothesis Testing	Theorem 4.2	7	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_1838.md
+PH2_1930	AISTATS 2026	Latent-IMH: Efficient Bayesian Inference for Inverse Problems with Approximate Operators	Theorem 4.3	6	AISTATS 2026 proceedings (PMLR 300, chen26g)	yes	高	高	cases/PH2_1930.md
+PH2_1934	JMLR 2025	A Random Matrix Approach to Low-Multilinear-Rank Tensor Approximation	Theorem 15	22	JMLR 26 (2025), published January 2025	yes	高	中	cases/PH2_1934.md
+PH2_1961	AISTATS 2026	Beyond Spectral Clustering: Probabilistic Cuts for Differentiable Graph Partitioning	Equation (27) following statement	5	AISTATS 2026 proceedings (PMLR 300); arXiv v3 (1 April 2026)	yes	高	高	cases/PH2_1961.md
+PH2_2021	EC 2025	Beyond Worst-Case Online Allocation via Dynamic Max-min Fairness	Theorem 4.1	18	arXiv 2310.08881v4 (2025-06-12), EC 2025	yes	高	高	cases/PH2_2021.md
+PH2_2136	NeurIPS 2025	Is Your Diffusion Model Actually Denoising?	Theorem 3	9	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_2136.md
+PH2_2193	AISTATS 2025	Ordered $\mathcalV$-information Growth: A Fresh Perspective on Shared Information	P4	4	AISTATS 2025 proceedings (PMLR volume 258)	yes	中	高	cases/PH2_2193.md
+PH2_2212	ICML 2026	Sharp Concentration Bounds for Bundle-Valued Statistics on Manifolds	Theorem 2	4	ICML 2026 proceedings (PMLR 306, das26b)	yes	高	高	cases/PH2_2212.md
+PH2_2307	NeurIPS 2025	Accelerating Model-Free Optimization via Averaging of Cost Samples	Theorem 1	4	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_2307.md
+PH2_2352	ICML 2025	On the Convergence of Continuous Single-timescale Actor-critic	Theorem 5.1	7	ICML 2025 proceedings (PMLR 267, chen25co)	yes	高	高	cases/PH2_2352.md
+PH2_2365	AISTATS 2026	Robust Generalization with Adaptive Optimal Transport Priors for Decision-Focused Learning	Theorem 4.2	5	AISTATS 2026 (arXiv:2602.01427v2, February 16, 2026)	yes	高	高	cases/PH2_2365.md
+PH2_2426	AISTATS 2026	Eliciting Truthful Feedback for Preference-Based Learning via the VCG Mechanism	Theorem 1, part 2	5	AISTATS 2026 proceedings (PMLR 300, landolt26a)	yes	高	中	cases/PH2_2426.md
+PH2_2450	NeurIPS 2025	Unlabeled Data Can Provably Enhance In-Context Learning of Transformers	Theorem 4.2	6	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_2450.md
+PH2_2491	ICML 2026	TimeLAVA: Learning-Agnostic Valuation for Time Series Data	Theorem 5.3	6	ICML 2026 proceedings (PMLR 306, liu26dh)	yes	高	高	cases/PH2_2491.md
+PH2_2516	NeurIPS 2025	Computational Efficiency under Covariate Shift in Kernel Ridge Regression	Theorem 1	7	NeurIPS 2025 proceedings (31-page PDF)	yes	高	中	cases/PH2_2516.md
+PH2_2573	AISTATS 2025	Task-Driven Discrete Representation Learning	Corollary 3.3	5	AISTATS 2025 proceedings (PMLR 258, vuong25a)	yes	高	高	cases/PH2_2573.md
+PH2_2600	UAI 2025	Probability-Raising Causality for Uncertain Parametric Markov Decision Processes with PAC Guarantees	Theorem 3	5	UAI 2025 proceedings (PMLR 286)	yes	高	中	cases/PH2_2600.md
+PH2_2627	ICML 2025	Local Identifying Causal Relations in the Presence of Latent Variables	Theorem 2	5	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_2627.md
+PH2_2661	DISC 2026	Approximating Minimum Dominating Set with Few Awake Rounds	Theorem 10	13	DISC 2026 proceedings (LIPIcs.DISC.2026.53)	yes	高	高	cases/PH2_2661.md
+PH2_2664	NeurIPS 2025	How Classifier Features Transfer to Downstream: An Asymptotic Analysis in a Two-Layer Model	Theorem 3.1	4	NeurIPS 2025 proceedings (87-page PDF)	yes	高	中	cases/PH2_2664.md
+PH2_2731	NeurIPS 2025	On Group Sufficiency Under Label Bias	Theorem 4.1	5	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_2731.md
+PH2_2745	AISTATS 2026	Provably Efficient Reinforcement Learning for Sparse Dynamical Systems with Non-Gaussian Noise	Theorem 3.4	5	AISTATS 2026 proceedings (PMLR 300)	yes	高	中	cases/PH2_2745.md
+PH2_2782	UAI 2026	Fairness Uncertainty Quantification: A Constrained Stochastic Optimization Perspective	Theorem 5.2, Part 2	7	UAI 2026 proceedings (PMLR 337, roy26b, pp. 5845–5865)	yes	高	中	cases/PH2_2782.md
+PH2_2808	UAI 2026	Single-Network Asymptotics for Causal Inference with Partial Network Data	Theorem 3.2	7	UAI 2026 proceedings (PMLR 337:7341–7369)	yes	高	高	cases/PH2_2808.md
+PH2_2823	NeurIPS 2025	Towards Straggler-Resilient Split Federated Learning: An Unbalanced Update Approach	Theorem 4.1	5	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_2823.md
+PH2_2827	EC 2026	Tell Me Why: Incentivizing Explanations	Theorem 8	13	arXiv 2502.13410v1 (EC 2026)	yes	高	中	cases/PH2_2827.md
+PH2_2843	ICML 2026	Deep sequence models tend to memorize geometrically; it is unclear why	Refutation 3d	7	ICML 2026 proceedings (PMLR 306)	yes	高	高	cases/PH2_2843.md
+PH2_3015	ICML 2026	Reflective Hamiltonian Monte Carlo: Mixing Analysis and Application to Sampling on Stiefel Manifold	Theorem 4.5	6	ICML 2026 proceedings (PMLR 306, lee26bc)	yes	高	高	cases/PH2_3015.md
+PH2_3130	NeurIPS 2025	Isotropic Noise in Stochastic and Quantum Convex Optimization	Theorem 1	3	NeurIPS 2025	yes	高	中	cases/PH2_3130.md
+PH2_3143	NeurIPS 2025	Generalized Top-k Mallows Model for Ranked Choices	Theorem 5.1	8	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_3143.md
+PH2_3169	ICALP 2026	From Sets to Points: Simplifying MSO Interpretations via Reparameterizations	Theorem 3.1	5	ICALP 2026 proceedings (LIPIcs 374, Article 189)	yes	高	中	cases/PH2_3169.md
+PH2_3188	ICML 2026	Diffusion Models Are Statistically Optimal for Learning Low-Dimensional Multi-Modal Distributions	Theorem 2	7	ICML 2026 published PDF	yes	高	高	cases/PH2_3188.md
+PH2_3203	JMLR 2026	Sliced Wasserstein Regression	Theorem 2	6	JMLR 2026, published version	yes	高	中	cases/PH2_3203.md
+PH2_3228	ICML 2026	Sharp Inequalities between Total Variation and Hellinger Distances for Gaussian Mixtures	Theorem 4.3	7	ICML 2026 proceedings (PMLR 306)	yes	高	高	cases/PH2_3228.md
+PH2_3270	ICML 2025	Improved Coresets for Vertical Federated Learning: Regularized Linear and Logistic Regressions	Lemma B.3	14	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_3270.md
+PH2_3371	ICML 2026	Risk-Bounded Distribution Reconstruction: Stable Statistic Calibration for Long-Tailed Recognition	Proposition 2.11	4	ICML 2026 proceedings (PMLR 306:75774–75803)	yes	高	中	cases/PH2_3371.md
+PH2_3438	ALT 2026	Online Covering with Multiple Experts	Theorem 3	8	ALT 2026 proceedings (PMLR 313:1–36)	yes	高	中	cases/PH2_3438.md
+PH2_3450	ICML 2025	Generative Social Choice: The Next Generation	Theorem 3.2	5	ICML 2025 proceedings (PMLR 267) and arXiv:2505.22939v1	yes	高	高	cases/PH2_3450.md
+PH2_3691	AISTATS 2025	Looped ReLU MLPs May Be All You Need as Practical Programmable Computers	Lemma D.1	26	AISTATS 2025 proceedings (PMLR 258)	yes	高	高	cases/PH2_3691.md
+PH2_3825	JMLR 2025	Implicit vs Unfolded Graph Neural Networks	Theorem 9	12	JMLR 26 (2025) 1-46, paper 22-0459, published version	yes	高	高	cases/PH2_3825.md
+PH2_3866	ICML 2026	Kernel-based Maximum-of-difference Test for Two-sample Comparison	Theorem 3.2	5	ICML 2026 proceedings (PMLR 306:99998–100020)	yes	高	中	cases/PH2_3866.md
+PH2_3932	NeurIPS 2025	Conservative classifiers do consistently well with improving agents: characterizing statistical and online learning	Theorem 6.2	10	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_3932.md
+PH2_4001	ICML 2026	Conservation Laws for Modern Neural Architectures	Theorem 4.7	7	ICML 2026 proceedings (PMLR 306:122010–122043) and arXiv:2606.17816v1	yes	高	中	cases/PH2_4001.md
+PH2_4022	ICML 2026	A Unifying Relational Perspective on Expressive Lottery Tickets	Theorem B.1	14	ICML 2026 proceedings (PMLR 306)	yes	高	高	cases/PH2_4022.md
+PH2_4080	AISTATS 2026	Secretary Problem with Predictions and Ordering	Theorem 1	4	AISTATS 2026 proceedings (PMLR 300:352–360)	yes	高	高	cases/PH2_4080.md
+PH2_4168	ICML 2025	Parametric Scaling Law of Tuning Bias in Conformal Prediction	Proposition 4.6	7	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_4168.md
+PH2_4230	ICML 2025	Contextual Bandits for Unbounded Context Distributions	Theorem 4	6	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_4230.md
+PH2_4266	JMLR 2025	Simplex Constrained Sparse Optimization via Tail Screening	Theorem 15	14	JMLR 26 (2025), 24-0010	yes	高	高	cases/PH2_4266.md
+PH2_4290	AISTATS 2025	Emergence of Globally Attracting Fixed Points in Deep Neural Networks With Nonlinear Activations	Proposition 1	3	AISTATS 2025 proceedings (PMLR 258:5212–5220)	yes	高	高	cases/PH2_4290.md
+PH2_4299	ICML 2026	Certificates for Complex-Compatible Learned Cochain Laplacians	Theorem 5.6	7	ICML 2026 proceedings (PMLR 306:3016–3055)	yes	高	中	cases/PH2_4299.md
+PH2_4306	ICML 2025	Extracting Rare Dependence Patterns via Adaptive Sample Reweighting	Theorem 3.7	5	ICML 2025 proceedings (PMLR 267)	yes	高	高	cases/PH2_4306.md
+PH2_4318	NeurIPS 2025	Stepsize anything: A unified learning rate schedule for budgeted-iteration training	Theorem 1	7	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_4318.md
+PH2_4339	ICML 2025	Sparse-pivot: Dynamic correlation clustering for node insertions	Theorem 2.1	3	ICML 2025 proceedings (PMLR 267)	yes	高	高	cases/PH2_4339.md
+PH2_4346	NeurIPS 2025	Tree-Sliced Entropy Partial Transport	Theorem 3.3	6	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_4346.md
+PH2_4386	ICML 2026	Geometric Convergence of Gauss–Newton for Neural Networks: Riemannian Geometry and Adaptive Damping	Theorem 3.8	5	ICML 2026 proceedings (PMLR 306)	yes	高	高	cases/PH2_4386.md
+PH2_4416	ICML 2025	Probabilistic Factorial Experimental Design for Combinatorial Interventions	Theorem 4.4	5	ICML 2025 proceedings (PMLR 267) and arXiv:2506.03363v1	yes	高	中	cases/PH2_4416.md
+PH2_4419	NeurIPS 2025	Bridging Arbitrary and Tree Metrics via Differentiable Gromov Hyperbolicity	Theorem 3.3	6	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_4419.md
+PH2_4420	ICML 2025	Learning Optimal Multimodal Information Bottleneck Representations	Proposition 5.7	6	ICML 2025 proceedings (PMLR 267) and arXiv:2505.19996v1	yes	高	高	cases/PH2_4420.md
+PH2_4421	NeurIPS 2025	A High-Dimensional Statistical Method for Optimizing Transfer Quantities in Multi-Source Transfer Learning	Theorem 7	6	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_4421.md
+PH2_4471	ICML 2026	Trees to Flows and Back: Unifying Decision Trees and Diffusion Models	Theorem 2.9	3	ICML 2026 proceedings (PMLR 306)	yes	高	高	cases/PH2_4471.md
+PH2_4486	NeurIPS 2025	Autoencoding Random Forests	Theorem 3.4(c)	4	NeurIPS 2025 proceedings; arXiv:2505.21441v4	yes	高	高	cases/PH2_4486.md
+PH2_4533	NeurIPS 2025	Kernel Learning with Adversarial Features: Numerical Efficiency and Adaptive Regularization	Theorem 1	6	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_4533.md
+PH2_4541	ICML 2026	The Geometry of Projection Heads: Conditioning, Invariance, and Collapse	Theorem 3.2	4	ICML 2026 proceedings (PMLR 306)	yes	高	高	cases/PH2_4541.md
+PH2_4544	ICML 2026	Multi-agent imitation learning with function approximation: linear Markov games and beyond	Theorem 3.3	4	ICML 2026 proceedings (PMLR 306)	yes	高	高	cases/PH2_4544.md
+PH2_4548	ALT 2026	Complexity of Vector-valued Prediction: From Linear Models to Stochastic Convex Optimization	Theorem 4	9	ALT 2026 proceedings (PMLR 313)	yes	高	高	cases/PH2_4548.md
+PH2_4556	ICML 2026	Convex Basins in Single-Index Model Loss Landscapes: Applications to Robust Recovery under Strong Adversarial Corruption	Theorem 4.3	8	ICML 2026 proceedings (PMLR 306); arXiv:2605.29497v2 (7 August 2026)	yes	高	高	cases/PH2_4556.md
+PH2_4561	ICML 2025	Observation Interference in Partially Observable Assistance Games	Theorem 4.7	6	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_4561.md
+PH2_4842	ICML 2025	BCE vs. CE in Deep Feature Learning	Theorem 3.2	3	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_4842.md
+PH2_4973	ICML 2025	Nonconvex Theory of $M$-estimators with Decomposable Regularizers	Theorem 4.2	5	ICML 2025 proceedings (PMLR 267)	yes	高	高	cases/PH2_4973.md
+PH2_5045	NeurIPS 2025	SONAR: Long-Range Graph Propagation Through Information Waves	Theorem 3.4	6	NeurIPS 2025 proceedings	no	高	高	cases/PH2_5045.md
+PH2_5099	ICML 2025	A Classification View on Meta Learning Bandits	Theorem 4.4	7	ICML 2025 proceedings (PMLR 267)	yes	高	高	cases/PH2_5099.md
+PH2_5173	AISTATS 2025	qPOTS: Efficient Batch Multiobjective Bayesian Optimization via Pareto Optimal Thompson Sampling	Theorem 3.4	7	AISTATS 2025 proceedings (PMLR 258)	yes	高	中	cases/PH2_5173.md
+PH2_5185	JMLR 2026	Optimising Utility Functions in Multi-Objective Markov Decision Processes	Theorem 8(2)	30	Journal of Machine Learning Research 27 (2026), published version	yes	高	高	cases/PH2_5185.md
+PH2_5298	IJCAI 2026	Stabilizing Welfare-Maximizing Decisions via Endogenous Transfers	Theorem 1	6	IJCAI 2026 proceedings, paper 20	yes	高	高	cases/PH2_5298.md
+PH2_5303	ICML 2026	Learning the Best Under Constraints: A Duality-Based Framework	Theorem 3.1	4	ICML 2026 proceedings (PMLR 306)	yes	高	中	cases/PH2_5303.md
+PH2_5309	NeurIPS 2025	Automatic Visual Instrumental Variable Learning for Confounding-Resistant Domain Generalization	Theorem 1	8	NeurIPS 2025 proceedings	no	中	高	cases/PH2_5309.md
+PH2_5360	ICML 2025	Fixed-Confidence Multiple Change Point Identification under Bandit Feedback	Theorem 5.2 (13), Theorem 5.4 and Theorem 5.5 (18)	6	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_5360.md
+PH2_5407	UAI 2026	Proximal Policy Optimization Suffices for On-Policy Reinforcement Learning	Theorem 2	4	UAI 2026 proceedings (PMLR 337)	yes	高	高	cases/PH2_5407.md
+PH2_5415	ICML 2026	In-Context Learning as Rate–Distortion Optimization	Theorem 4.1	4	ICML 2026 proceedings (PMLR 306)	no	高	高	cases/PH2_5415.md
+PH2_5546	ICML 2026	Trajectory-Aware Certified Decentralized Unlearning via SGD Stability	Theorem 4.4	5	ICML 2026 proceedings (PMLR 306)	yes	高	中	cases/PH2_5546.md
+PH2_5549	ICML 2026	Is Spurious Correlation Removal Always Learnable?	Theorem 4.15	7	ICML 2026 proceedings (PMLR 306)	yes	高	中	cases/PH2_5549.md
+PH2_5566	NeurIPS 2025	Multiresolution Analysis and Statistical Thresholding on Dynamic Networks	Theorem 4.1	6	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_5566.md
+PH2_5574	NeurIPS 2025	FedIGL: Federated Invariant Graph Learning for Non-IID Graphs	Theorem 4.1	6	NeurIPS 2025 proceedings	no	高	中	cases/PH2_5574.md
+PH2_5630	NeurIPS 2025	Graph–Smoothed Bayesian Black-Box Shift Estimator and Its Information Geometry	Theorem 2	7	NeurIPS 2025 proceedings (5630_paper.pdf)	no	高	中	cases/PH2_5630.md
+PH2_5672	NeurIPS 2025	Graph-based Symbolic Regression with Invariance and Constraint Encoding	Theorem 3.2	6	NeurIPS 2025 conference proceedings	yes	高	高	cases/PH2_5672.md
+PH2_5681	ICML 2025	Tracking Most Significant Shifts in Infinite-Armed Bandits	Corollary 5	8	ICML 2025 proceedings	yes	高	中	cases/PH2_5681.md
+PH2_5755	NeurIPS 2025	STITCH-OPE: Trajectory Stitching with Guided Diffusion for Off-Policy Evaluation	Theorem 3.3	7	NeurIPS 2025 proceedings	yes	中	高	cases/PH2_5755.md
+PH2_5822	NeurIPS 2025	Tight High-Probability Bounds for Nonconvex Heavy-Tailed Scenario under Weaker Assumptions	Theorem 3	7	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_5822.md
+PH2_5837	FORC 2026	Limitations on Accurate, Trusted, Human-Level Reasoning	Theorem 24	12	FORC 2026 proceedings	yes	高	高	cases/PH2_5837.md
+PH2_5945	ICML 2025	QuanONet: Quantum Neural Operator with Application to Differential Equation	Theorem 3.1	4	ICML 2025 proceedings	yes	高	高	cases/PH2_5945.md
+PH2_6031	ICML 2025	On the Clean Generalization and Robust Overfitting in Adversarial Training from Two Theoretical Views: Representation Complexity and Training Dynamics	Theorem 4.4	4	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_6031.md
+PH2_6050	JMLR 2026	Clustering and Pruning in Causal Data Fusion	Theorem 8	9	JMLR 27 (2026) 1-56, published August 2026	yes	高	中	cases/PH2_6050.md
+PH2_6221	ICDT 2026	Dynamic Necklace Splitting	Proposition 10	10	ICDT 2026 proceedings (LIPIcs, Article 19)	yes	高	高	cases/PH2_6221.md
+PH2_6256	NeurIPS 2025	Rethinking Gradient Step Denoiser: Towards Truly Pseudo-Contractive Operator	Theorem 4.5	8	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_6256.md
+PH2_6317	NeurIPS 2025	Semi-Supervised Regression with Heteroscedastic Pseudo-Labels	Theorem 1	6	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_6317.md
+PH2_6346	ICML 2026	Minimizing Upper Confidence Bounds: A Data-Driven Framework for Stochastic Programming	Theorem 3.4	4	ICML 2026 proceedings (PMLR 306)	yes	高	中	cases/PH2_6346.md
+PH2_6356	ICML 2025	Quantum Optimization via Gradient-Based Hamiltonian Descent	Theorem 6	7	ICML 2025 proceedings	yes	中	中	cases/PH2_6356.md
+PH2_6407	AAAI 2026	Gaussian Approximation for Two-Timescale Linear Stochastic Approximation	Theorem 2	5	AAAI 2026 proceedings	yes	高	中	cases/PH2_6407.md
+PH2_6446	ICML 2026	Efficient Diffusion Models under Nonconvex Equality and Inequality constraints via Landing	Proposition 1	4	ICML 2026	no	高	中	cases/PH2_6446.md
+PH2_6511	ICML 2026	A Time-Reparameterized Cumulative Intensity Extrapolation Sampler for Discrete Flow Matching	Equation (21)	6	ICML 2026 proceedings (PMLR 306)	yes	高	高	cases/PH2_6511.md
+PH2_6544	CONCUR 2026	Mean-Payoff-Parity and Lifting Strategies from MDPs to 2-Player Stochastic Games	Proposition 8	14	CONCUR 2026 proceedings, article 30 (also arXiv:2606.19324v1)	yes	高	高	cases/PH2_6544.md
+PH2_6551	UAI 2026	Optimal Conformal Prediction under Epistemic Uncertainty	Proposition 4.6	6	UAI 2026 proceedings (PMLR 337)	yes	高	高	cases/PH2_6551.md
+PH2_6606	UAI 2026	Beyond Bounds: Quantifying the Probability of Counterfactual Fairness	Lemma 2	5	UAI 2026 proceedings (PMLR 337)	yes	高	中	cases/PH2_6606.md
+PH2_6810	ICML 2025	Neural Representational Consistency Emerges from Probabilistic Neural-Behavioral Representation Alignment	Theorem 3.1	5	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_6810.md
+PH2_6988	ICML 2025	Conformal Prediction with Cellwise Outliers: A Detect-then-Impute Approach	Theorem 4.3	4	ICML 2025 proceedings (PMLR 267)	yes	高	高	cases/PH2_6988.md
+PH2_7016	MFCS 2026	Counting Patterns in Degenerate Graphs in Constant Space	Theorem 4	3	MFCS 2026 proceedings	yes	高	高	cases/PH2_7016.md
+PH2_7036	SAT 2026	Bilateral Treewidth for QBF: Where Strategies and Resolution Meet	Lemma 12	12	SAT 2026 proceedings, article 16	yes	高	中	cases/PH2_7036.md
+PH2_7111	ICML 2025	A Certified Unlearning Approach without Access to Source Data	Theorem 4.2	5	ICML 2025 proceedings	yes	高	中	cases/PH2_7111.md
+PH2_7128	ICML 2026	Class-Grouped Normalized Momentum and Faster Hyperparameter Exploration to Tackle Class Imbalance in Federated Learning	Theorem 3.6	5	ICML 2026 proceedings (PMLR 306)	yes	高	高	cases/PH2_7128.md
+PH2_7182	NeurIPS 2025	KeeA*: Epistemic Exploratory A* Search via Knowledge Calibration	Theorem 4.1	4	NeurIPS 2025 proceedings	yes	高	中	cases/PH2_7182.md
+PH2_7226	NeurIPS 2025	Mixture-of-Experts Meets In-Context Reinforcement Learning	Theorem 1	5	NeurIPS 2025 proceedings	yes	高	高	cases/PH2_7226.md
+PH2_7232	ICML 2026	Functional Adjoint Sampler: Scalable Sampling on Infinite Dimensional Spaces	Theorem 2	4	ICML 2026; arXiv v2 (August 12, 2026)	yes	高	高	cases/PH2_7232.md
+PH2_7386	NeurIPS 2025	Semi-infinite Nonconvex Constrained Min-Max Optimization	Theorem 4.2, part 2	8	NeurIPS 2025 (7386_paper.pdf)	yes	高	高	cases/PH2_7386.md
+PH2_7433	UAI 2025	ODD: Overlap-aware Estimation of Model Performance under Distribution Shift	Theorem 3.7	4	UAI 2025 proceedings (PMLR 286)	yes	高	中	cases/PH2_7433.md
+PH2_7460	LICS 2026	Lazy Intermediate Representations for Algebraic Effects	Lemma 6	10	LICS 2026 proceedings, full paper, article 25	yes	高	高	cases/PH2_7460.md
+PH2_7543	ICML 2025	Learning Policy Committees for Effective Personalization in MDPs with Diverse Tasks	Theorem 3.4	5	ICML 2025 proceedings (PMLR 267)	yes	高	高	cases/PH2_7543.md
+PH2_7794	FSCD 2026	Universal Properties of Petri Net Unfoldings	Theorem 20	10	FSCD 2026 proceedings (LIPIcs, Article 23)	yes	高	高	cases/PH2_7794.md
+PH2_8125	IJCAI 2026	Abstracting the Indistinguishable in ASP	Theorem 35	8	IJCAI 2026 proceedings	yes	高	高	cases/PH2_8125.md
+PH2_8154	ICDT 2025	Parallel Query Processing with Heterogeneous Machines	Theorem 1	5	ICDT 2025 proceedings (LIPIcs 328, Article 27)	yes	高	高	cases/PH2_8154.md
+PH2_8336	ICML 2025	R3DM: Enabling Role Discovery and Diversity Through Dynamics Models in Multi-agent Reinforcement Learning	Theorem 4.1	4	ICML 2025 proceedings, full paper	yes	高	中	cases/PH2_8336.md
+PH2_8342	AAAI 2026	AT-Field: Rethinking the Games in Adversarial Training	Theorem 3	3	AAAI 2026 proceedings	yes	中	中	cases/PH2_8342.md
+PH2_8345	ICML 2025	The Power of Random Features and the Limits of Distribution-Free Gradient Descent	Theorem C.7	17	ICML 2025 proceedings (PMLR 267)	no	高	中	cases/PH2_8345.md
+PH2_8441	CONCUR 2025	Expectation in Stochastic Games with Prefix-Independent Objectives	Theorem 7	9	CONCUR 2025 proceedings (LIPIcs, Article 16)	yes	高	高	cases/PH2_8441.md
+PH2_8442	AAMAS 2026	Reconstructing Network Outbreaks under Group Surveillance	Theorem 4	5	AAMAS 2026 proceedings	yes	中	中	cases/PH2_8442.md
+PH2_8476	ICML 2026	Mitigating Gradient Pathology in PINNs through Aligned Constraint	Theorem 4.1	3	ICML 2026 proceedings (PMLR 306)	yes	高	高	cases/PH2_8476.md
+PH2_8508	ICML 2026	Federated Learning with Unlabeled Clients: Personalization Can Happen in Low Dimensions	Theorem 4.1	4	ICML 2026 proceedings (PMLR 306:152957–152974)	yes	高	中	cases/PH2_8508.md
+PH2_8565	ICML 2025	Riemann Tensor Neural Networks: Learning Conservative Systems with Physics-Constrained Networks	Theorem 2.4	4	ICML 2025 proceedings (PMLR 267)	yes	高	高	cases/PH2_8565.md
+PH2_8592	ICML 2025	Hessian Geometry of Latent Space in Generative Models	Theorem 3.2	4	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_8592.md
+PH2_8697	ICML 2025	Sparse Causal Discovery with Generative Intervention for Unsupervised Graph Domain Adaptation	Theorem 3.1	5	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_8697.md
+PH2_8719	ICML 2026	Distributionally Robust Causal Abstractions	Theorem 4.1	5	ICML 2026 proceedings (PMLR 306)	yes	高	高	cases/PH2_8719.md
+PH2_9110	ICML 2025	HEAP: Hyper Extended A-PDHG Operator for Constrained High-dim PDEs	Theorem 3.2	5	ICML 2025 proceedings (PMLR 267)	yes	高	中	cases/PH2_9110.md
+PH2_9370	AISTATS 2025	Score matching for bridges without learning time-reversals	Theorem 4.1	4	AISTATS 2025 proceedings (PMLR 258)	yes	高	高	cases/PH2_9370.md
+PH2_9608	ICML 2025	When Maximum Entropy Misleads Policy Optimization	Theorem 5.5	5	ICML 2025 proceedings (PMLR 267, zhang25i)	yes	高	中	cases/PH2_9608.md
+PH2_9957	ISAAC 2025	Compressibility Measures and Succinct Data Structures for Piecewise Linear Approximations	Theorem 8	8	ISAAC 2025 proceedings (LIPIcs 359, Article 31)	yes	高	高	cases/PH2_9957.md
+PH2_9989	UAI 2026	A Sobering Look at Tabular Data Generation via Probabilistic Circuits	Theorem 2.1	4	UAI 2026 proceedings (PMLR 337)	no	高	中	cases/PH2_9989.md
+PH4_0016	UAI 2026	Gaussian Process Limit Reveals Structural Benefits of Graph Transformers	Corollary 2	8	arXiv:2603.17569v1 and UAI 2026 proceedings	yes	高	高	cases/PH4_0016.md
+PH4_0021	NeurIPS 2025	Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training	Theorem 3.1	9	arXiv 2505.17638v2 (2025-10-28) and NeurIPS 2025 proceedings	yes	高	高	cases/PH4_0021.md
+PH4_1017	NeurIPS 2026	Binding Multiple Modalities via Multimodal Wasserstein Barycenter	Theorem 3.2	5	arXiv 2609.33800v1 (September 27, 2026)	yes	高	中	cases/PH4_1017.md
+PH4_1106	NeurIPS 2026	Can In-Context Learning Support Intrinsic Curiosity?	Corollary 6.1	22	arXiv 2606.19476v1 (17 June 2026), NeurIPS 2026 oral	no	高	高	cases/PH4_1106.md
