@@ -9,6 +9,8 @@ There are two lists. They differ in what a natural repair of the claim leaves of
 - Main result refuted: 273 papers. We found no natural repair that keeps everything the abstract and the introduction announce.
 - False as printed, repairable: 195 papers. The claim is false as printed, but a corrected condition, formula or algorithm makes it true, and the abstract and the introduction can stay as they are.
 
+The [report](report/report.pdf) (PDF) gives the rates, the checks and the limits of this list. The papers of the first list are those that the report counts under "no repair found". Its tables and scripts and the instructions of the AI agents are in [report](report/).
+
 ## AI did this work
 
 - AI models searched for the counterexamples and reviewed them.

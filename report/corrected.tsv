@@ -1,0 +1,78 @@
+field	read_by_c_alone	known	repair	reported	class	in_main_before_external	false_as_printed	no_repair_found
+ML and AI	no	no	keeps the claim	a smaller error that they corrected	Secondary	no	no	no
+ML and AI	no	no	keeps the claim	no	Gap	no	no	no
+ML and AI	no	no	keeps the claim	no	Secondary	no	no	no
+ML and AI	no	no	keeps the claim	no	Secondary	no	no	no
+ML and AI	no	no	keeps the claim	no	Typo	no	no	no
+ML and AI	no	no	keeps the claim	yes	Gap	no	no	no
+ML and AI	no	no	keeps the claim	yes	Gap	no	no	no
+ML and AI	no	no	keeps the claim	yes	Secondary	no	no	no
+ML and AI	no	no	keeps the claim	yes	Secondary	no	no	no
+ML and AI	no	no	keeps the claim	yes	Secondary	no	no	no
+ML and AI	no	no	keeps the claim	yes	Secondary	no	no	no
+ML and AI	no	no	keeps the claim	yes	Secondary	no	no	no
+ML and AI	no	no	loses the claim	a smaller error that they corrected	Secondary	no	no	no
+ML and AI	no	no	loses the claim	no	Secondary	no	no	no
+ML and AI	no	no	loses the claim	yes	Secondary	no	no	no
+ML and AI	no	no	loses the claim	yes	Secondary	no	no	no
+ML and AI	no	no	loses the claim	yes	Secondary	no	no	no
+ML and AI	no	no	loses the claim	yes	Secondary	no	no	no
+ML and AI	no	no	loses the claim	yes	Secondary	no	no	no
+ML and AI	no	no	loses the claim	yes	Secondary	no	no	no
+ML and AI	no	yes	loses the claim	another false statement that they corrected	Known	yes	no	no
+ML and AI	yes	no	keeps the claim	a smaller error that they corrected	Gap	no	no	no
+ML and AI	yes	no	keeps the claim	a smaller error that they corrected	Secondary	no	no	no
+ML and AI	yes	no	keeps the claim	another false statement that they corrected	Secondary	no	no	no
+ML and AI	yes	no	keeps the claim	no		no	no	no
+ML and AI	yes	no	keeps the claim	no	Secondary	no	no	no
+ML and AI	yes	no	keeps the claim	no	Secondary	no	no	no
+ML and AI	yes	no	keeps the claim	no	Typo	no	no	no
+ML and AI	yes	no	keeps the claim	yes	Secondary	no	no	no
+ML and AI	yes	no	loses the claim	a smaller error that they corrected	Secondary	no	no	no
+ML and AI	yes	no	loses the claim	a smaller error that they corrected	Secondary	no	no	no
+ML and AI	yes	no	loses the claim	no	Invalid	no	no	no
+ML and AI	yes	no	loses the claim	no	Secondary	no	no	no
+ML and AI	yes	no	loses the claim	no	Secondary	no	no	no
+ML and AI	yes	no	loses the claim	yes	Secondary	no	no	no
+ML and AI	yes	no	loses the claim	yes	Secondary	no	no	no
+ML and AI	yes	no	loses the claim	yes	Secondary	no	no	no
+ML and AI	yes	no	loses the claim	yes	Typo	no	no	no
+ML and AI	yes	no	none known	yes	Secondary	yes	yes	no
+ML and AI	yes	yes	keeps the claim	yes	Known	yes	no	no
+learning theory	no	no	keeps the claim	yes	Gap	no	no	no
+learning theory	no	no	loses the claim	yes	Secondary	no	no	no
+learning theory	no	no	loses the claim	yes	Secondary	no	no	no
+learning theory	no	no	none known	another false statement that they corrected	Secondary	no	no	no
+learning theory	yes	no	keeps the claim	no	Gap	no	no	no
+learning theory	yes	no	keeps the claim	yes	Secondary	no	no	no
+learning theory	yes	no	loses the claim	yes	Secondary	no	no	no
+theoretical computer science	no	no	keeps the claim	no	Gap	no	no	no
+theoretical computer science	no	no	loses the claim	no		no	no	no
+theoretical computer science	no	no	loses the claim	yes	Secondary	for another error	for another error	no
+theoretical computer science	no	yes	loses the claim	yes	Known	yes	no	no
+theoretical computer science	no	yes	none known	yes	Known	yes	no	no
+theoretical computer science	yes	no	keeps the claim	no		no	no	no
+theoretical computer science	yes	no	keeps the claim	no		no	no	no
+theoretical computer science	yes	no	keeps the claim	no		no	no	no
+theoretical computer science	yes	no	keeps the claim	no		no	no	no
+theoretical computer science	yes	no	keeps the claim	no		no	no	no
+theoretical computer science	yes	no	keeps the claim	no	Gap	no	no	no
+theoretical computer science	yes	no	keeps the claim	no	Invalid	no	no	no
+theoretical computer science	yes	no	keeps the claim	no	Secondary	no	no	no
+theoretical computer science	yes	no	keeps the claim	no	Secondary	no	no	no
+theoretical computer science	yes	no	keeps the claim	no	Secondary	no	no	no
+theoretical computer science	yes	no	keeps the claim	no	Secondary	no	no	no
+theoretical computer science	yes	no	keeps the claim	no	Secondary	no	no	no
+theoretical computer science	yes	no	keeps the claim	no	Secondary	no	no	no
+theoretical computer science	yes	no	keeps the claim	no	Secondary	no	no	no
+theoretical computer science	yes	no	keeps the claim	no	Secondary	no	no	no
+theoretical computer science	yes	no	keeps the claim	no	Typo	no	no	no
+theoretical computer science	yes	no	loses the claim	another false statement that they corrected	Secondary	no	no	no
+theoretical computer science	yes	no	loses the claim	no		no	no	no
+theoretical computer science	yes	no	loses the claim	no		no	no	no
+theoretical computer science	yes	no	loses the claim	no		no	no	no
+theoretical computer science	yes	no	loses the claim	no		no	no	no
+theoretical computer science	yes	no	loses the claim	no		no	no	no
+theoretical computer science	yes	no	loses the claim	no	Secondary	no	no	no
+theoretical computer science	yes	no	loses the claim	no	Typo	no	no	no
+theoretical computer science	yes	no	loses the claim	yes	Secondary	no	no	no

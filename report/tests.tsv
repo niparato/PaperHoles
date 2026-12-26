@@ -1,0 +1,131 @@
+test	public_id	field	taken_out_by	first_class	mistake	statement	class	main_result	repair	confidence
+listed entry	PH2_0385	ML and AI		Secondary		fails	Secondary	yes	keeps the claim	medium
+listed entry	PH2_0626	learning theory		Secondary		fails	Secondary	yes	keeps the claim	medium
+listed entry	PH2_0765	ML and AI		Secondary		fails	Main	yes	loses the claim	high
+listed entry	PH2_1213	ML and AI		Main		fails	Main	yes	loses the claim	high
+listed entry	PH2_1381	ML and AI		Secondary		fails	Secondary	yes	keeps the claim	medium
+listed entry	PH2_1862	ML and AI		Main		fails	Main	yes	loses the claim	medium
+listed entry	PH2_1929	ML and AI		Main		fails	Main	yes	loses the claim	high
+listed entry	PH2_2017	ML and AI		Main		fails	Main	yes	loses the claim	high
+listed entry	PH2_2827	theoretical computer science		Secondary		fails	Main	yes	loses the claim	medium
+listed entry	PH2_2843	ML and AI		Secondary		fails	Secondary	yes	keeps the claim	high
+listed entry	PH2_4427	ML and AI		Main		fails	Main	yes	loses the claim	high
+listed entry	PH2_4946	ML and AI		Main		fails	Main	yes	loses the claim	high
+listed entry	PH2_5046	ML and AI		Main		fails	Main	yes	loses the claim	high
+listed entry	PH2_5415	ML and AI		Secondary		fails	Secondary	no	keeps the claim	medium
+listed entry	PH2_5681	ML and AI		Secondary		fails	Secondary	yes	keeps the claim	medium
+listed entry	PH2_5965	ML and AI		Main		fails	Main	yes	loses the claim	high
+listed entry	PH2_7369	ML and AI		Main		fails	Main	yes	loses the claim	high
+listed entry	PH2_7401	ML and AI		Main		fails	Main	yes	loses the claim	high
+listed entry	PH2_8008	ML and AI		Main		fails	Main	yes	loses the claim	high
+listed entry	PH2_9678	theoretical computer science		Main		fails	Main	yes	loses the claim	high
+taken out of Main		ML and AI	external review			fails	Main	yes	loses the claim	high
+taken out of Main		ML and AI	external review			fails	Main	yes	loses the claim	medium
+taken out of Main		ML and AI	external review			fails	Secondary	no	keeps the claim	high
+taken out of Main		ML and AI	external review			fails	Secondary	no	loses the claim	high
+taken out of Main		ML and AI	external review			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	external review			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	external review			fails	Secondary	yes	keeps the claim	medium
+taken out of Main		ML and AI	external review			fails	Secondary	yes	keeps the claim	medium
+taken out of Main		ML and AI	external review			fails	Typo	no	keeps the claim	medium
+taken out of Main		ML and AI	external review			fails on a new example	Secondary	no	loses the claim	high
+taken out of Main		ML and AI	second reader			example breaks an assumption	Typo	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Main	yes	loses the claim	high
+taken out of Main		ML and AI	second reader			fails	Main	yes	loses the claim	medium
+taken out of Main		ML and AI	second reader			fails	Secondary	no	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	medium
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	medium
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	medium
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	medium
+taken out of Main		ML and AI	second reader			fails	Secondary	yes	keeps the claim	medium
+taken out of Main		ML and AI	second reader			fails	Typo	yes	keeps the claim	medium
+taken out of Main		ML and AI	second reader			fails	Typo	yes	keeps the claim	medium
+taken out of Main		ML and AI	second reader			fails	Typo	yes	keeps the claim	medium
+taken out of Main		ML and AI	second reader			fails	Typo	yes	keeps the claim	medium
+taken out of Main		ML and AI	second reader			fails on a new example	Main	yes	loses the claim	medium
+taken out of Main		ML and AI	second reader			fails on a new example	Secondary	no	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails on a new example	Secondary	yes	keeps the claim	high
+taken out of Main		ML and AI	second reader			fails on a new example	Secondary	yes	keeps the claim	medium
+taken out of Main		theoretical computer science	either				Undecided			
+taken out of Main		theoretical computer science	either				Undecided			
+taken out of Main		theoretical computer science	either			example breaks an assumption	Invalid	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Main	yes	loses the claim	high
+taken out of Main		theoretical computer science	either			fails	Main	yes	loses the claim	high
+taken out of Main		theoretical computer science	either			fails	Main	yes	loses the claim	medium
+taken out of Main		theoretical computer science	either			fails	Main	yes	loses the claim	medium
+taken out of Main		theoretical computer science	either			fails	Main	yes	loses the claim	medium
+taken out of Main		theoretical computer science	either			fails	Secondary	no	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	medium
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	keeps the claim	medium
+taken out of Main		theoretical computer science	either			fails	Secondary	yes	loses the claim	medium
+taken out of Main		theoretical computer science	either			fails	Typo	yes	keeps the claim	high
+taken out of Main		theoretical computer science	either			fails	Typo	yes	keeps the claim	medium
+taken out of Main		theoretical computer science	either			fails	Typo	yes	keeps the claim	medium
+taken out of Main		theoretical computer science	either			fails	Typo	yes	keeps the claim	medium
+taken out of Main		theoretical computer science	either			fails on a new example	Secondary	yes	keeps the claim	medium
+taken out of Main		theoretical computer science	either			fails on a new example	Typo	yes	keeps the claim	medium
+wrong claim		ML and AI			assumption or convention	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong claim		ML and AI			misread symbol	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong claim		ML and AI			wrong step	not refuted	Invalid	yes	loses the claim	high
+wrong claim		combinatorics			assumption or convention	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong claim		combinatorics			misread symbol	example breaks an assumption	Invalid	no	keeps the claim	high
+wrong claim		learning theory			misread symbol	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong claim		theoretical computer science			assumption or convention	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong claim		theoretical computer science			misread symbol	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			assumption or convention	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			assumption or convention	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			assumption or convention	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			assumption or convention	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			assumption or convention	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			assumption or convention	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			assumption or convention	example breaks an assumption	Invalid	yes	none known	high
+wrong refutation		ML and AI			assumption or convention	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			assumption or convention	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			assumption or convention	not refuted	Invalid	yes	none known	high
+wrong refutation		ML and AI			misread symbol	example breaks an assumption	Invalid	yes	none known	high
+wrong refutation		ML and AI			misread symbol	example breaks an assumption	Invalid	yes	none known	high
+wrong refutation		ML and AI			misread symbol	example breaks an assumption	Invalid	yes	none known	high
+wrong refutation		ML and AI			misread symbol	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			misread symbol	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			misread symbol	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			misread symbol	not refuted	Invalid	yes	keeps the claim	medium
+wrong refutation		ML and AI			wrong step	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		ML and AI			wrong step	not refuted	Invalid	yes	none known	high
+wrong refutation		theoretical computer science			assumption or convention		Undecided			
+wrong refutation		theoretical computer science			assumption or convention	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong refutation		theoretical computer science			assumption or convention	example breaks an assumption	Invalid	yes	none known	high
+wrong refutation		theoretical computer science			assumption or convention	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		theoretical computer science			assumption or convention	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		theoretical computer science			assumption or convention	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		theoretical computer science			assumption or convention	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		theoretical computer science			misread symbol	example breaks an assumption	Invalid	yes	keeps the claim	high
+wrong refutation		theoretical computer science			misread symbol	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		theoretical computer science			misread symbol	not refuted	Invalid	yes	none known	high
+wrong refutation		theoretical computer science			misread symbol	not refuted	Invalid	yes	none known	high
+wrong refutation		theoretical computer science			wrong step		Undecided			
+wrong refutation		theoretical computer science			wrong step	not refuted	Invalid	yes	keeps the claim	high
+wrong refutation		theoretical computer science			wrong step	not refuted	Invalid	yes	none known	high

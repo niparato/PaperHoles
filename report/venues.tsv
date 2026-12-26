@@ -1,0 +1,101 @@
+field	venue	year	papers	false_as_printed	no_repair_found	papers_round_2	false_as_printed_round_2	no_repair_found_round_2
+ML and AI	AAAI	2025	1	0	0	0	0	0
+ML and AI	AAAI	2026	233	11	7	172	6	4
+ML and AI	AAMAS	2026	96	2	1	58	1	0
+ML and AI	AISTATS	2025	458	33	20	453	33	20
+ML and AI	AISTATS	2026	459	41	26	446	40	26
+ML and AI	ICLR	2026	52	3	3	0	0	0
+ML and AI	ICML	2025	1205	73	42	1181	72	42
+ML and AI	ICML	2026	1885	86	57	1850	83	56
+ML and AI	IJCAI	2026	75	5	2	60	4	2
+ML and AI	JMLR	2025	245	7	3	245	7	3
+ML and AI	JMLR	2026	183	13	9	183	13	9
+ML and AI	NeurIPS	2025	1748	111	68	1703	109	68
+ML and AI	NeurIPS	2026	39	1	0	0	0	0
+ML and AI	UAI	2025	131	12	9	130	12	9
+ML and AI	UAI	2026	229	13	6	214	11	5
+combinatorics	DM	2026	200	0	0	0	0	0
+combinatorics	DMTCS	2025	4	0	0	0	0	0
+combinatorics	DMTCS	2026	76	0	0	0	0	0
+combinatorics	EJC	2025	164	0	0	0	0	0
+combinatorics	EJC	2026	226	0	0	0	0	0
+combinatorics	EuJC	2025	11	0	0	0	0	0
+combinatorics	EuJC	2026	109	1	1	0	0	0
+combinatorics	SIDMA	2025	27	0	0	0	0	0
+combinatorics	SIDMA	2026	73	0	0	0	0	0
+learning theory	ALT	2025	43	1	0	43	1	0
+learning theory	ALT	2026	64	6	1	64	6	1
+learning theory	COLT	2025	131	4	1	129	4	1
+learning theory	COLT	2026	166	2	2	164	2	2
+theoretical computer science	AFT	2025	10	0	0	10	0	0
+theoretical computer science	AFT	2026	9	0	0	9	0	0
+theoretical computer science	AofA	2026	17	0	0	17	0	0
+theoretical computer science	CALCO	2025	7	0	0	7	0	0
+theoretical computer science	CCC	2025	27	0	0	27	0	0
+theoretical computer science	CCC	2026	33	0	0	33	0	0
+theoretical computer science	CONCUR	2025	14	1	0	14	1	0
+theoretical computer science	CONCUR	2026	20	1	0	20	1	0
+theoretical computer science	CP	2025	8	0	0	8	0	0
+theoretical computer science	CP	2026	7	1	1	7	1	1
+theoretical computer science	CPM	2025	20	0	0	20	0	0
+theoretical computer science	CPM	2026	28	0	0	28	0	0
+theoretical computer science	CSL	2025	27	0	0	27	0	0
+theoretical computer science	CSL	2026	23	1	1	23	1	1
+theoretical computer science	DISC	2025	26	1	1	26	1	1
+theoretical computer science	DISC	2026	36	1	0	36	1	0
+theoretical computer science	EC	2025	120	3	2	120	3	2
+theoretical computer science	EC	2026	151	3	2	151	3	2
+theoretical computer science	ECOOP	2025	6	0	0	6	0	0
+theoretical computer science	ECOOP	2026	1	0	0	1	0	0
+theoretical computer science	ECRTS	2025	2	0	0	2	0	0
+theoretical computer science	ECRTS	2026	5	0	0	5	0	0
+theoretical computer science	ESA	2025	64	0	0	64	0	0
+theoretical computer science	ESA	2026	100	0	0	100	0	0
+theoretical computer science	FOCS	2025	107	0	0	105	0	0
+theoretical computer science	FOCS	2026	131	0	0	130	0	0
+theoretical computer science	FORC	2025	15	0	0	15	0	0
+theoretical computer science	FORC	2026	13	1	0	13	1	0
+theoretical computer science	FSCD	2025	13	0	0	13	0	0
+theoretical computer science	FSCD	2026	12	1	0	12	1	0
+theoretical computer science	FSTTCS	2025	32	1	0	32	1	0
+theoretical computer science	FSTTCS	2026	28	0	0	28	0	0
+theoretical computer science	FUN	2026	21	0	0	21	0	0
+theoretical computer science	GD	2025	20	0	0	20	0	0
+theoretical computer science	GD	2026	18	0	0	18	0	0
+theoretical computer science	ICALP	2025	119	0	0	119	0	0
+theoretical computer science	ICALP	2026	142	3	2	142	3	2
+theoretical computer science	ICDT	2025	16	1	0	16	1	0
+theoretical computer science	ICDT	2026	12	1	0	12	1	0
+theoretical computer science	IPEC	2025	21	1	1	21	1	1
+theoretical computer science	IPEC	2026	22	0	0	22	0	0
+theoretical computer science	ISAAC	2025	37	1	0	37	1	0
+theoretical computer science	ISAAC	2026	36	0	0	36	0	0
+theoretical computer science	ITC	2025	3	0	0	3	0	0
+theoretical computer science	ITC	2026	7	0	0	7	0	0
+theoretical computer science	ITCS	2025	63	0	0	63	0	0
+theoretical computer science	ITCS	2026	79	1	1	79	1	1
+theoretical computer science	LICS	2026	46	1	0	46	1	0
+theoretical computer science	MFCS	2025	67	0	0	67	0	0
+theoretical computer science	MFCS	2026	55	2	1	55	2	1
+theoretical computer science	OPODIS	2025	17	1	1	17	1	1
+theoretical computer science	SAND	2025	8	0	0	8	0	0
+theoretical computer science	SAND	2026	8	0	0	8	0	0
+theoretical computer science	SAT	2025	9	0	0	9	0	0
+theoretical computer science	SAT	2026	13	1	0	13	1	0
+theoretical computer science	SEA	2025	3	0	0	3	0	0
+theoretical computer science	SEA	2026	6	0	0	6	0	0
+theoretical computer science	STACS	2025	56	1	1	56	1	1
+theoretical computer science	STACS	2026	63	0	0	63	0	0
+theoretical computer science	STOC	2025	167	2	1	164	2	1
+theoretical computer science	STOC	2026	161	0	0	161	0	0
+theoretical computer science	SWAT	2026	28	0	0	28	0	0
+theoretical computer science	SoCG	2025	37	0	0	37	0	0
+theoretical computer science	SoCG	2026	57	0	0	57	0	0
+theoretical computer science	TIME	2025	1	0	0	1	0	0
+theoretical computer science	TQC	2025	9	0	0	9	0	0
+theoretical computer science	TQC	2026	5	0	0	5	0	0
+theoretical computer science	TYPES	2025	3	0	0	3	0	0
+theoretical computer science	WABI	2025	6	0	0	6	0	0
+theoretical computer science	WABI	2026	11	0	0	11	0	0
+theoretical computer science	WADS	2025	33	0	0	33	0	0
+theoretical computer science	WG	2026	26	0	0	26	0	0
